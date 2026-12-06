@@ -15,15 +15,30 @@ For a local preview, open `index.html` in a modern browser.
 - Docking-interface relative motion
 - Added-mass and radiation-damping matrices
 - Explanation of the modeling workflow
+- [Robotic-arm workflow stage reports](reports/index.html), including the
+  original-engineering audit and radiation-memory acceptance checks
 
-The page is self-contained: styles, scripts, meshes, and the selected simulation data are embedded in `index.html`.
+The simulation page is self-contained: styles, scripts, meshes, and the selected simulation data are embedded in `index.html`. Stage reports in `reports/` link to their own figure exports and numerical evidence.
 
 ## Updating the public site
 
 1. Regenerate `../02_Dynamics_6DOF/REVIEW.html`.
 2. Copy it over `index.html` in this directory.
-3. Commit and push the change to the `main` branch.
-4. GitHub Pages will deploy the new version automatically.
+3. Regenerate the stage reports and their navigation using the research
+   project's `00_Workflow/build_reports.py`.
+4. Commit and push the change to the `main` branch.
+5. GitHub Pages will deploy the new version automatically.
+
+## Stage evidence
+
+Stage 0 reproduces the historical 17-frequency, 12-heading RAOs and three
+same-frequency regular-wave integrations. A separate fresh BEM discrepancy and
+provisional mass properties remain explicit.
+
+Stage 1 contains an independently verified full-matrix direct-convolution
+reference and radiation-spectrum diagnostics. Its physical spectrum is not
+accepted for the mechanical closed loop. Numerical verification does not imply
+experimental validation.
 
 ## Model scope
 

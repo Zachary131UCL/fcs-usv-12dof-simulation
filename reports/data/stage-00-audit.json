@@ -1,0 +1,276 @@
+{
+  "stage": 0,
+  "audit_date": "2026-12-06",
+  "status": "audit_complete_with_open_issues",
+  "historical_replay_status": "passed",
+  "fresh_BEM_strict_reproducibility": "discrepancy_recorded",
+  "fresh_BEM_discrepancy_note": "Strict 1e-8 relative / 1e-10 absolute array agreement is checked independently from historical replay. A small fresh-solve discrepancy is retained for investigation; no tolerance was relaxed and no historical coefficient was replaced.",
+  "experimental_validation": false,
+  "runtime": {
+    "python": "3.12.14",
+    "capytaine": "3.0.0",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "public_site_source_commit": "4d9219b81516dc45039e6f6dc5c6ea4688e25030",
+  "public_site_source_sha256": "02f1d9ed08c26d73e886b582b1de0f29083df6777e2a59949d329d2f38901021",
+  "audit_script_sha256": "db6d84908386189a3980fa955e2cd12ac1bf48f45f635c2b9fc4bc7d94ab95c6",
+  "source_inventory_file_count": 127,
+  "baseline_single_body_rao_error": {
+    "USV": 4.185187401278165e-14,
+    "FCS": 2.6417798152735526e-14
+  },
+  "frequency_count": 17,
+  "heading_count": 12,
+  "maximum_dimensionless_equation_residual": 3.4232395754843753e-14,
+  "dimensionless_scaling": "q=S*q_hat, S=diag([0.6 m,0.6 m,0.6 m,1,1,1] repeated); Z_hat=S.T*Z*S/(10.464*9.81*0.6); f_hat=S.T*f/(10.464*9.81*0.6). RAOs are evaluated at a nominal 1 m wave amplitude.",
+  "maximum_independent_scaled_direct_solve_relative_difference": 3.2092228950179714e-13,
+  "rerun_vs_historical": {
+    "bem": {
+      "omega_rad_s": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "wave_heading_deg": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "added_mass": {
+        "maximum_absolute_difference": 0.001999287883570844,
+        "relative_l2_difference": 4.0971657608098345e-05,
+        "within_tolerance": false
+      },
+      "radiation_damping": {
+        "maximum_absolute_difference": 0.015575522731964497,
+        "relative_l2_difference": 7.557390097975528e-05,
+        "within_tolerance": false
+      },
+      "excitation_force": {
+        "maximum_absolute_difference": 0.15354817694988787,
+        "relative_l2_difference": 3.2333940989131725e-05,
+        "within_tolerance": false
+      }
+    },
+    "uncoupled": {
+      "rao": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "mass_matrix": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "hydrostatic_stiffness": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      }
+    },
+    "coupled": {
+      "rao": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "relative_interface_rao": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "interface_transform": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "baseline_interface_position_m": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      }
+    },
+    "omega_5_heading_0": {
+      "displacement": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "velocity": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      }
+    },
+    "omega_5_heading_30": {
+      "displacement": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "velocity": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      }
+    },
+    "omega_7.85_heading_90": {
+      "displacement": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      },
+      "velocity": {
+        "maximum_absolute_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "within_tolerance": true
+      }
+    }
+  },
+  "public_site_export_maximum_absolute_differences": {
+    "A": 4.998713489177118e-08,
+    "B": 4.997523590680002e-08,
+    "M": 3.479999999278505e-08,
+    "C": 3.124978498192377e-08,
+    "raoReal": 4.997543234797064e-08,
+    "raoImag": 4.997241265236596e-08,
+    "relativeReal": 4.9899447462919966e-08,
+    "relativeImag": 4.998318520188505e-08
+  },
+  "regular_wave_checks": [
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 5.0,
+      "wave_heading_deg": 0.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.5551990945050775e-10,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    },
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 5.0,
+      "wave_heading_deg": 30.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.410944139301762e-10,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    },
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 7.85,
+      "wave_heading_deg": 90.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.0043579579122053e-09,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.02629247056909325,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    }
+  ],
+  "hydrodynamic_data_checks": {
+    "status": "computed_pending_review",
+    "mode": "full",
+    "body_order": [
+      "USV",
+      "FCS"
+    ],
+    "dof_labels": [
+      "USV__Surge",
+      "USV__Sway",
+      "USV__Heave",
+      "USV__Roll",
+      "USV__Pitch",
+      "USV__Yaw",
+      "FCS__Surge",
+      "FCS__Sway",
+      "FCS__Heave",
+      "FCS__Roll",
+      "FCS__Pitch",
+      "FCS__Yaw"
+    ],
+    "mesh_faces": {
+      "USV": 382,
+      "FCS": 612
+    },
+    "minimum_mesh_y_gap_m": 0.15022554860282844,
+    "configured_waterline_gap_m": 0.15,
+    "omega_rad_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.14,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      7.85,
+      8.5,
+      9.25,
+      10.0
+    ],
+    "wave_headings_deg": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0,
+      210.0,
+      240.0,
+      270.0,
+      300.0,
+      330.0
+    ],
+    "elapsed_seconds": 6.899770200019702,
+    "added_mass_reciprocity_relative_residual": 0.0036364131896681963,
+    "radiation_damping_reciprocity_relative_residual": 0.007920209756737826,
+    "minimum_radiation_damping_eigenvalue": -0.00011414552989063709,
+    "cross_added_mass_max_abs": 9.736018381752164,
+    "cross_radiation_damping_max_abs": 30.757384607521463,
+    "assumptions": "Linear zero-forward-speed potential flow; no empirical viscous damping, mooring, or propulsion."
+  },
+  "mass_ledger": {
+    "FCS_total_mass_kg": 10.464,
+    "USV_total_mass_kg": 3.0,
+    "assumed_arm_mass_already_in_FCS_total_kg": 1.0,
+    "remaining_FCS_mass_kg": 9.464,
+    "target_combined_KG_above_keel_m": 0.08,
+    "required_remaining_mass_KG_above_keel_m": 0.07577345731191885,
+    "FCS_inertia_diagonal_kg_m2": [
+      0.23544,
+      0.23544,
+      0.5906718720000002
+    ],
+    "inertia_status": "Assumed radii of gyration for the complete assembly, not a link-level inertia inventory.",
+    "unresolved": [
+      "Redistribute the 1 kg arm and its inertia before adding dynamic links; total mass must remain consistent.",
+      "The static arm load position is y=+0.10 m, whereas the arm-base installation point is y=-0.30 m. These are different quantities; reconcile them using the chosen arm posture and link CGs.",
+      "The diagonal combined inertia does not identify the arm's offset contribution or products of inertia.",
+      "Mass, CG, inertia and actuator parameters are not experimentally identified."
+    ]
+  },
+  "evidence_status": {
+    "BEM_source_meshes_and_raw_output": "located; complete multibody BEM rerun retained",
+    "single_body_mesh_convergence": "existing files located; not sufficient to certify coupled multibody mesh convergence",
+    "coupled_frequency_response": "numerically reproduced",
+    "regular_wave_time_domain": "same-frequency A/B; steady-state initialized regression passed",
+    "broadband_radiation_memory": "not accepted; separate 73-frequency radiation spectrum and A_infinity located",
+    "preliminary_PID": "kinematic screening with assumed six-axis servo; no articulated moving-base reaction/contact dynamics",
+    "mooring_propulsion_contact": "not implemented in the accepted 12DOF solver",
+    "full_physical_validation": "pending"
+  },
+  "next_stage": "Build a full-matrix direct-convolution reference and evaluate finite-band, quadrature, memory-length and time-step errors before accepting a broadband solver."
+}

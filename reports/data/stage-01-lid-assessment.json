@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-06",
+  "status": "not_accepted",
+  "probe_description": "Historical complex excitation held identical in both comparisons to isolate radiation representation; these are diagnostic RAOs.",
+  "runs": [
+    {
+      "mesh": "medium",
+      "cutoff_rad_s": 24.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.48347283312526734,
+      "rao_relative_l2_error": 0.2474735325155543
+    },
+    {
+      "mesh": "medium",
+      "cutoff_rad_s": 32.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.47715546583979385,
+      "rao_relative_l2_error": 0.24344655364195447
+    },
+    {
+      "mesh": "medium",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.47637206056351955,
+      "rao_relative_l2_error": 0.24358904368253662
+    },
+    {
+      "mesh": "medium",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 60.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.47637871671577653,
+      "rao_relative_l2_error": 0.24359289410539856
+    },
+    {
+      "mesh": "medium",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 60.0,
+      "dt_s": 0.01,
+      "dw_rad_s": 0.0125,
+      "radiation_impedance_relative_l2_error": 0.4763480470869958,
+      "rao_relative_l2_error": 0.24358468100835431
+    },
+    {
+      "mesh": "medium",
+      "spectrum_check": true,
+      "finite_frequencies": 161,
+      "minimum_normalized_damping_eigenvalue": -0.9686919899478132,
+      "tail_damping_norm_fraction": 0.08021797460402534
+    },
+    {
+      "mesh": "fine",
+      "cutoff_rad_s": 24.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.2918776782343983,
+      "rao_relative_l2_error": 0.15466910526606054
+    },
+    {
+      "mesh": "fine",
+      "cutoff_rad_s": 32.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.28716106156437887,
+      "rao_relative_l2_error": 0.14907765119330899
+    },
+    {
+      "mesh": "fine",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.28572947927319253,
+      "rao_relative_l2_error": 0.14821343884747193
+    },
+    {
+      "mesh": "fine",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 60.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "radiation_impedance_relative_l2_error": 0.2857603248132939,
+      "rao_relative_l2_error": 0.14825067447743093
+    },
+    {
+      "mesh": "fine",
+      "cutoff_rad_s": 40.0,
+      "memory_s": 60.0,
+      "dt_s": 0.01,
+      "dw_rad_s": 0.0125,
+      "radiation_impedance_relative_l2_error": 0.28572690003599255,
+      "rao_relative_l2_error": 0.14823880234962666
+    },
+    {
+      "mesh": "fine",
+      "spectrum_check": true,
+      "finite_frequencies": 161,
+      "minimum_normalized_damping_eigenvalue": -0.9026806277957456,
+      "tail_damping_norm_fraction": 0.044531567958817686
+    }
+  ],
+  "mesh_comparison": {
+    "full_band_scaled_added_mass_relative_l2": 0.16400080630857813,
+    "full_band_scaled_radiation_damping_relative_l2": 0.57689706299697,
+    "infinite_added_mass_relative_l2": 0.31154275794976294,
+    "docking_band_probe_rao_relative_l2": 0.022234873190452226
+  },
+  "gates": {
+    "radiation_impedance_error_below_2_percent": false,
+    "rao_representation_error_below_2_percent": false,
+    "full_band_damping_mesh_change_below_2_percent": false,
+    "tail_below_1_percent": false,
+    "excitation_consistently_recomputed": false
+  },
+  "numerical_lid": {
+    "z_m": -0.001,
+    "use": "Capytaine irregular-frequency suppression; no physical added surface."
+  },
+  "limitations": [
+    "Solver panel-size warnings at short wavelengths are retained in full_spectrum_run.log.",
+    "Two meshes are a sensitivity study, not an established asymptotic mesh limit.",
+    "Positive semidefiniteness at sampled frequencies does not establish continuum passivity.",
+    "The wave-excitation forcing is a common historical probe, not recomputed lid-consistent wave data.",
+    "No mechanical/contact/experimental validation is implied."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "stage": 1,
+  "date": "2026-12-06",
+  "status": "not_accepted",
+  "implemented": "Full 12x12 direct convolution; implicit current-velocity contribution; zero prehistory; prescribed external CG wrench port.",
+  "numerically_verified": {
+    "status": "passed",
+    "dimension": 12,
+    "full_cross_coupling": true,
+    "zero_prehistory": true,
+    "comparison": "Independent exponential-memory state ODE, DOP853 rtol=2e-11",
+    "runs": [
+      {
+        "dt_s": 0.04,
+        "displacement_relative_l2_error": 0.008021270579767027
+      },
+      {
+        "dt_s": 0.02,
+        "displacement_relative_l2_error": 0.0020127238142982036
+      },
+      {
+        "dt_s": 0.01,
+        "displacement_relative_l2_error": 0.0005039932109020053
+      }
+    ],
+    "observed_order": 1.9976730144325998,
+    "external_wrench_port_check": {
+      "status": "passed",
+      "dt_s": 0.01,
+      "relative_l2_displacement_error": 0.00027288334781779564,
+      "load": "Causally ramped two-frequency prescribed full-vector wrench; zero initial state."
+    }
+  },
+  "experimentally_validated": false,
+  "source_spectrum": {
+    "finite_frequencies": 73,
+    "range_rad_s": [
+      0.5,
+      18.0
+    ],
+    "independent_A_infinity": true,
+    "uses_A_at_last_frequency_as_A_infinity": false
+  },
+  "project_acceptance_gates": {
+    "scaled_radiation_impedance_relative_l2_max": 0.02,
+    "scaled_rao_relative_l2_max": 0.02,
+    "negative_damping_eigenvalue_relative_tolerance": 0.001,
+    "tail_damping_norm_fraction_max": 0.01
+  },
+  "convergence_runs": [
+    {
+      "case": "band_18_memory_15_dt_0.02_dw_0.025",
+      "band_upper_rad_s": 18.0,
+      "memory_s": 15.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "scaled_impedance_relative_l2_error": 0.08454171289513022,
+      "scaled_rao_relative_l2_error": 0.05886055540582573
+    },
+    {
+      "case": "band_18_memory_30_dt_0.02_dw_0.025",
+      "band_upper_rad_s": 18.0,
+      "memory_s": 30.0,
+      "dt_s": 0.02,
+      "dw_rad_s": 0.025,
+      "scaled_impedance_relative_l2_error": 0.08478675455984316,
+      "scaled_rao_relative_l2_error": 0.05573597820707884
+    },
+    {
+      "case": "band_18_memory_30_dt_0.01_dw_0.025",
+      "band_upper_rad_s": 18.0,
+      "memory_s": 30.0,
+      "dt_s": 0.01,
+      "dw_rad_s": 0.025,
+      "scaled_impedance_relative_l2_error": 0.08477457865165834,
+      "scaled_rao_relative_l2_error": 0.05571919690647556
+    },
+    {
+      "case": "band_18_memory_30_dt_0.01_dw_0.0125",
+      "band_upper_rad_s": 18.0,
+      "memory_s": 30.0,
+      "dt_s": 0.01,
+      "dw_rad_s": 0.0125,
+      "scaled_impedance_relative_l2_error": 0.08477923201067575,
+      "scaled_rao_relative_l2_error": 0.05571963473480301
+    },
+    {
+      "case": "band_14_memory_30_dt_0.01_dw_0.025",
+      "band_upper_rad_s": 14.0,
+      "memory_s": 30.0,
+      "dt_s": 0.01,
+      "dw_rad_s": 0.025,
+      "scaled_impedance_relative_l2_error": 0.13533607835839093,
+      "scaled_rao_relative_l2_error": 0.25568798102187124
+    }
+  ],
+  "passivity_screen": {
+    "scaling_length_m": 0.6,
+    "minimum_eigenvalue_over_scaled_Frobenius_norm": -0.15936585344665657,
+    "frequencies_below_minus_one_percent_rad_s": [
+      12.5,
+      17.25,
+      17.5,
+      18.0
+    ],
+    "symmetrisation_or_eigenvalue_clipping_applied": false
+  },
+  "tail_damping_norm_fraction": 0.14077118569694652,
+  "effective_mass_minimum_symmetric_eigenvalue": 0.0241785725923695,
+  "exploratory_free_response": {
+    "duration_s": 20.0,
+    "dt_s": 0.02,
+    "maximum_scaled_displacement_norm": 0.003396474373530667,
+    "initial_scaled_displacement_norm": 0.0019436506316151004,
+    "not_an_experimental_free_decay_validation": true
+  },
+  "assumptions": [
+    "B(w) is linearly continued to B(0)=0 below 0.5 rad/s.",
+    "B(w)=0 beyond the stated upper cutoff, with no unmeasured tail fit.",
+    "The 14 rad/s cutoff is a sensitivity test, not a repaired spectrum.",
+    "All cross-body radiation matrices are retained, including original asymmetry.",
+    "The spectrum and historical baseline have small independent-run differences; these are retained."
+  ],
+  "decision": "The integrator passes an independent 12DOF reference check. The archived physical spectrum fails the acceptance gates; this implementation is not promoted to the accepted dynamics solver.",
+  "next_required_work": [
+    "Establish mesh and numerical-lid convergence, including the mesh-sensitive A_infinity; retain short-wavelength panel warnings.",
+    "Resolve the high-frequency tail with suitable meshes before extending the kernel band further.",
+    "Check actual BEM frequency-sampling convergence separately from transform quadrature refinement.",
+    "Recompute consistent wave excitation, then repeat amplitude/phase, memory, step and free-response checks before mechanical coupling."
+  ],
+  "methods": [
+    {
+      "source": "WEC-Sim Theory Manual",
+      "section": "Convolution Integral Formulation",
+      "url": "https://wec-sim.github.io/WEC-Sim/main/theory/theory.html#convolution-integral-formulation",
+      "adaptation": "Retain the entire two-body 12x12 radiation matrix; implement explicit direct-history reference."
+    }
+  ],
+  "lid_spectrum_followup": {
+    "assessment": "lid_spectrum_assessment.json",
+    "mesh_comparison": {
+      "full_band_scaled_added_mass_relative_l2": 0.16400080630857813,
+      "full_band_scaled_radiation_damping_relative_l2": 0.57689706299697,
+      "infinite_added_mass_relative_l2": 0.31154275794976294,
+      "docking_band_probe_rao_relative_l2": 0.022234873190452226
+    },
+    "gates": {
+      "radiation_impedance_error_below_2_percent": false,
+      "rao_representation_error_below_2_percent": false,
+      "full_band_damping_mesh_change_below_2_percent": false,
+      "tail_below_1_percent": false,
+      "excitation_consistently_recomputed": false
+    },
+    "BEM_frequency_grid_refinement_status": "Not yet performed; quadrature refinement is a separate check."
+  }
+}

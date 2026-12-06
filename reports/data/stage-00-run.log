@@ -1,0 +1,195 @@
+Stage 0 full 12-DOF BEM rerun; historical inputs remain intact.
+{
+  "bem": {
+    "status": "computed_pending_review",
+    "mode": "full",
+    "body_order": [
+      "USV",
+      "FCS"
+    ],
+    "dof_labels": [
+      "USV__Surge",
+      "USV__Sway",
+      "USV__Heave",
+      "USV__Roll",
+      "USV__Pitch",
+      "USV__Yaw",
+      "FCS__Surge",
+      "FCS__Sway",
+      "FCS__Heave",
+      "FCS__Roll",
+      "FCS__Pitch",
+      "FCS__Yaw"
+    ],
+    "mesh_faces": {
+      "USV": 382,
+      "FCS": 612
+    },
+    "minimum_mesh_y_gap_m": 0.15022554860282844,
+    "configured_waterline_gap_m": 0.15,
+    "omega_rad_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.14,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      7.85,
+      8.5,
+      9.25,
+      10.0
+    ],
+    "wave_headings_deg": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0,
+      210.0,
+      240.0,
+      270.0,
+      300.0,
+      330.0
+    ],
+    "elapsed_seconds": 6.899770200019702,
+    "added_mass_reciprocity_relative_residual": 0.0036364131896681963,
+    "radiation_damping_reciprocity_relative_residual": 0.007920209756737826,
+    "minimum_radiation_damping_eigenvalue": -0.00011414552989063709,
+    "cross_added_mass_max_abs": 9.736018381752164,
+    "cross_radiation_damping_max_abs": 30.757384607521463,
+    "assumptions": "Linear zero-forward-speed potential flow; no empirical viscous damping, mooring, or propulsion."
+  },
+  "baseline": {
+    "model": "uncoupled 12-DOF integration baseline",
+    "body_order": [
+      "USV",
+      "FCS"
+    ],
+    "dof_order_per_body": [
+      "Surge",
+      "Sway",
+      "Heave",
+      "Roll",
+      "Pitch",
+      "Yaw"
+    ],
+    "reference_point": "each body's centre of gravity, matching the source BEM and inertia matrices",
+    "frequencies": 17,
+    "headings": 7,
+    "off_diagonal_hydrodynamic_blocks": "zero by construction; not a coupled BEM result",
+    "maximum_complex_rao_error_vs_source": {
+      "USV": 4.185187401278165e-14,
+      "FCS": 2.6417798152735526e-14
+    },
+    "status": "passed"
+  },
+  "frequency": {
+    "status": "computed_pending_validation",
+    "body_order": [
+      "USV",
+      "FCS"
+    ],
+    "frequencies": 17,
+    "headings_deg": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0,
+      210.0,
+      240.0,
+      270.0,
+      300.0,
+      330.0
+    ],
+    "uncoupled_comparison_headings_deg": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0
+    ],
+    "maximum_impedance_condition_number": 92643.37364310623,
+    "coupled_vs_uncoupled_rao_relative_l2_change": {
+      "USV": 1.7764026456149649,
+      "FCS": 0.5956773327926247
+    },
+    "baseline_interface_position_m": [
+      0.18,
+      -0.049439999999947914,
+      -0.009999999999999981
+    ],
+    "interface_reference": {
+      "cg_usv_global_m": [
+        0.0,
+        -0.4814399999999479,
+        0.019909185542881867
+      ],
+      "cg_fcs_global_m": [
+        0.0,
+        0.0,
+        6.938893903907228e-14
+      ],
+      "receiver_offset_from_usv_cg_m": [
+        0.18,
+        0.132,
+        0.12009081445711814
+      ],
+      "arm_offset_from_fcs_cg_m": [
+        0.0,
+        -0.3,
+        0.1499999999999306
+      ],
+      "linearization": "small rotations about each body CG; positions are relative to static equilibrium"
+    },
+    "model_limit": "Linear potential flow and small rotations; no empirical viscous damping, mooring, control, or contact."
+  },
+  "regular_wave": [
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 5.0,
+      "wave_heading_deg": 0.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.5551990945050775e-10,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    },
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 5.0,
+      "wave_heading_deg": 30.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.410944139301762e-10,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    },
+    {
+      "status": "passed",
+      "model": "12-DOF frequency-local regular-wave time-domain model",
+      "omega_rad_s": 7.85,
+      "wave_heading_deg": 90.0,
+      "wave_amplitude_m": 0.025,
+      "periods": 12,
+      "maximum_absolute_time_vs_frequency_rao_error": 1.0043579579122053e-09,
+      "effective_mass_minimum_symmetric_eigenvalue": 0.02629247056909325,
+      "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+    }
+  ]
+}
