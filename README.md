@@ -17,6 +17,9 @@ For a local preview, open `index.html` in a modern browser.
 - Explanation of the modeling workflow
 - [Robotic-arm workflow stage reports](reports/index.html), including the
   original-engineering audit and radiation-memory acceptance checks
+- [Independent Remora workflow](remora/index.html): source/current-engineering
+  audit, reference configuration, adhesion evidence, conditional single-pair
+  circuit checks and synthetic battery conservation checks
 
 The simulation page is self-contained: styles, scripts, meshes, and the selected simulation data are embedded in `index.html`. Stage reports in `reports/` link to their own figure exports and numerical evidence.
 
@@ -41,5 +44,10 @@ accepted for the mechanical closed loop. Numerical verification does not imply
 experimental validation.
 
 ## Model scope
+
+The Remora branch has its own evidence levels. Its initial P0-P4 reports do
+not establish physical attachment, battery charging performance or a complete
+coupled framework. P6 total resistance, P7 altered ship response and P8 net
+benefit remain required. Data and figures are linked from each compact report.
 
 This is a model-scale linear potential-flow simulation. It does not include experimentally calibrated viscous damping, mooring, propulsion control, arm loads, capture contact, or an operational safety envelope.

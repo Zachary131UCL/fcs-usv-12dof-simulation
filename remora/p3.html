@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P3 · Single-pair magnetic and circuit checks | Remora research</title><style>
+:root{color-scheme:dark;--bg:#07141d;--panel:#102532;--line:#315064;--ink:#e6f2f5;--muted:#a8c4cd;--aqua:#69d8e0;--orange:#ffb578}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Segoe UI',Arial,sans-serif}
+header,main,footer{max-width:1140px;margin:auto;padding:22px 24px}header{padding-top:34px}a{color:var(--aqua)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}h1{font-size:clamp(25px,3vw,38px);line-height:1.2;margin:18px 0 12px}
+h2{font-size:20px;margin:0 0 10px}p{margin:0 0 13px}.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--aqua)}
+.status{display:inline-block;border:1px solid var(--line);padding:5px 13px;border-radius:18px;font-size:13px;color:var(--orange)}
+.panel{padding:20px;margin-bottom:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}th{color:var(--aqua)}
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:20px 0}
+figure{margin:0;padding:14px;background:white;border-radius:9px;color:#172631;align-self:start}figure img{display:block;width:100%;height:auto}
+figcaption{font:13px/1.5 'Segoe UI',Arial,sans-serif;margin-top:12px}figure a{color:#175071}.downloads{font-size:12px;margin:8px 0 0}
+details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--aqua)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#07141d;padding:16px;border-radius:6px}
+.muted,footer{color:var(--muted);font-size:13px}.metrics{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.metric{background:#142e3d;border:1px solid var(--line);padding:12px 16px;border-radius:8px}.metric strong{display:block;font-size:23px;color:var(--aqua)}
+@media(max-width:600px){header,main,footer{padding:18px 16px}.panel{padding:16px}.figures{grid-template-columns:1fr}th,td{padding:8px}}
+@media print{:root{color-scheme:light}body{background:white;color:#111}.panel{background:white;border-color:#aaa}a{color:#174f6a}figure{break-inside:avoid}details{display:block}nav,.downloads{display:none}}
+
+figcaption{font-size:14px}summary{min-height:34px}h3{font-size:18px}code{overflow-wrap:anywhere}.callout{border-left:3px solid var(--orange);padding:10px 16px;margin:20px 0}.figures{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.figures img{max-height:570px;object-fit:contain}</style></head><body><header><nav aria-label="Research navigation"><a href="../index.html">Shared two-body simulation</a><a href="../reports/index.html">Robotic arm reports</a><a href="index.html">Remora overview</a><a href="p1.html">P1</a><a href="p2.html">P2</a><a href="p3.html">P3</a><a href="p4.html">P4</a></nav><p class="eyebrow">REMORA MOBILE BATTERY · 6 DECEMBER 2026</p><h1>P3 · Single-pair magnetic and circuit checks</h1><span class="status">Conditional circuit numerically checked; full P3 open</span></header><main><section class="panel"><h2>Research question</h2><p>Do the available single-pair magnetic data satisfy passive-inductor checks, and does the compensated circuit conserve real electrical power?</p></section><section class="panel"><h2>Method and source</h2><p>To model the compensated AC circuit, we adopt the series-series impedance equations from <a href="https://doi.org/10.1016/j.enconman.2025.119738">Ibrahim et al., 2025</a>, because they connect coil inductances to source and load currents. We adapt them to RMS phasors, explicit source resistance and separately accounted losses.</p></section><section class="panel"><h2>Work completed</h2><p>Three existing Maxwell magnetostatic matrices at 0, 10 and 20 mm offset are checked without altering their entries. Fixed capacitors are tuned at the aligned project case. A bounded lateral interpolation rejects unsupported gap, tilt and out-of-range inputs.</p></section><section class="panel"><h2>Key results</h2><p>All matrices pass reciprocity, positive-semidefiniteness and coupling checks. Conditional resistor-load power decreases from 58.73 to 49.37 W. AC source-to-load efficiency decreases from 39.70% to 27.72%. Power balance closes within the declared numerical tolerance.</p></section><section class="panel"><h2>Verification and limitations</h2><p>These values reproduce inherited circuit assumptions, including an unmeasured AC-resistance factor. They exclude battery charging and working-frequency field losses. Archived mesh convergence was incomplete. The original paper’s Table 1 LC/f and Q/R values are internally inconsistent and are not transferred.</p></section><section class="panel"><h2>Next step</h2><p>Verify a converged single-coil reference, acquire loss data and identify the actual medium, shielding and hull material before extending the gap/tilt domain or connecting converters and batteries.</p></section><div class="figures"><figure><img src="assets/p3-mutual_inductance.png" alt="Existing 2+2 equivalent-ring magnetostatic matrices at fixed 20 mm gap and zero tilt. No working-frequency EM solve is claimed."><figcaption>Existing 2+2 equivalent-ring magnetostatic matrices at fixed 20 mm gap and zero tilt. No working-frequency EM solve is claimed.</figcaption><p class="downloads"><a href="assets/p3-mutual_inductance.pdf">PDF</a> · <a href="assets/p3-mutual_inductance.svg">SVG</a> · <a href="assets/p3-mutual_inductance.eps">EPS</a></p></figure><figure><img src="assets/p3-circuit_load_power.png" alt="Conditional resistive-load output using 100 kHz, 12 V RMS and the stated circuit assumptions. This is not receiver battery charging power."><figcaption>Conditional resistive-load output using 100 kHz, 12 V RMS and the stated circuit assumptions. This is not receiver battery charging power.</figcaption><p class="downloads"><a href="assets/p3-circuit_load_power.pdf">PDF</a> · <a href="assets/p3-circuit_load_power.svg">SVG</a> · <a href="assets/p3-circuit_load_power.eps">EPS</a></p></figure><figure><img src="assets/p3-circuit_efficiency.png" alt="AC source-to-resistor efficiency, including source and coil resistance. Converter, battery and medium losses are outside this result."><figcaption>AC source-to-resistor efficiency, including source and coil resistance. Converter, battery and medium losses are outside this result.</figcaption><p class="downloads"><a href="assets/p3-circuit_efficiency.pdf">PDF</a> · <a href="assets/p3-circuit_efficiency.svg">SVG</a> · <a href="assets/p3-circuit_efficiency.eps">EPS</a></p></figure></div><details class="panel"><summary>Equations, parameter provenance and domain limits</summary><p>Source equations were visually checked on original PDF page 5. At L = 24 µH and f = 85 kHz, Eq.(16) requires C ≈ 0.146 µF, whereas Table 1 prints 27.55 µF. Equation (20) and the printed resistance give Q ≈ 274 rather than 20. These are unresolved source consistency issues.</p><pre>{
+  &quot;status&quot;: &quot;Numerically checked single-pair magnetostatic data and conditional AC circuit; full P3 open&quot;,
+  &quot;matrix_checks&quot;: [
+    {
+      &quot;reciprocity_relative&quot;: 0.0,
+      &quot;minimum_symmetric_eigenvalue_H&quot;: 5.621880673833385e-06,
+      &quot;symmetric_eigenvalue_relative&quot;: 0.52750519372807,
+      &quot;k_abs&quot;: 0.19799150663675819
+    },
+    {
+      &quot;reciprocity_relative&quot;: 0.0,
+      &quot;minimum_symmetric_eigenvalue_H&quot;: 5.703826683157272e-06,
+      &quot;symmetric_eigenvalue_relative&quot;: 0.5356993830338312,
+      &quot;k_abs&quot;: 0.18488114742908568
+    },
+    {
+      &quot;reciprocity_relative&quot;: 0.0,
+      &quot;minimum_symmetric_eigenvalue_H&quot;: 5.945670165079039e-06,
+      &quot;symmetric_eigenvalue_relative&quot;: 0.5574452120024738,
+      &quot;k_abs&quot;: 0.14929165091157096
+    }
+  ],
+  &quot;rows&quot;: [
+    {
+      &quot;offset_mm&quot;: 0,
+      &quot;Ltx_uH&quot;: 8.26978456914,
+      &quot;Lrx_uH&quot;: 6.40618492646,
+      &quot;M_uH&quot;: 1.44109759754,
+      &quot;k_abs&quot;: 0.19799150663675819,
+      &quot;input_W&quot;: 147.96247239502566,
+      &quot;source_loss_W&quot;: 76.01699040711365,
+      &quot;tx_loss_W&quot;: 11.442685532002006,
+      &quot;rx_loss_W&quot;: 1.7682390902282688,
+      &quot;load_W&quot;: 58.73455736568175,
+      &quot;efficiency&quot;: 0.3969557713855581,
+      &quot;energy_relative_error&quot;: 0.0,
+      &quot;I_tx_rms_A&quot;: 12.330206032918806,
+      &quot;I_rx_rms_A&quot;: 5.419158484750273
+    },
+    {
+      &quot;offset_mm&quot;: 10,
+      &quot;Ltx_uH&quot;: 8.28865340303,
+      &quot;Lrx_uH&quot;: 6.4059644344799995,
+      &quot;M_uH&quot;: 1.34718388524,
+      &quot;k_abs&quot;: 0.18488114742908568,
+      &quot;input_W&quot;: 155.98011664184153,
+      &quot;source_loss_W&quot;: 84.4924525875599,
+      &quot;tx_loss_W&quot;: 12.718479903100217,
+      &quot;rx_loss_W&quot;: 1.7175729851209507,
+      &quot;load_W&quot;: 57.05161116606048,
+      &quot;efficiency&quot;: 0.365762075284642,
+      &quot;energy_relative_error&quot;: 1.8221366955164788e-16,
+      &quot;I_tx_rms_A&quot;: 12.999419416847807,
+      &quot;I_rx_rms_A&quot;: 5.3409554934515455
+    },
+    {
+      &quot;offset_mm&quot;: 20,
+      &quot;Ltx_uH&quot;: 8.35734085279,
+      &quot;Lrx_uH&quot;: 6.443328677499999,
+      &quot;M_uH&quot;: 1.0955311254800002,
+      &quot;k_abs&quot;: 0.14929165091157096,
+      &quot;input_W&quot;: 178.07909862918245,
+      &quot;source_loss_W&quot;: 110.57813662107768,
+      &quot;tx_loss_W&quot;: 16.64510574929758,
+      &quot;rx_loss_W&quot;: 1.4863001096054096,
+      &quot;load_W&quot;: 49.36955614920179,
+      &quot;efficiency&quot;: 0.27723386140899653,
+      &quot;energy_relative_error&quot;: 1.5960160203633488e-16,
+      &quot;I_tx_rms_A&quot;: 14.871323856407518,
+      &quot;I_rx_rms_A&quot;: 4.968377811177497
+    }
+  ],
+  &quot;fixed_compensation_F&quot;: [
+    3.062993443034589e-07,
+    3.9540375748381244e-07
+  ],
+  &quot;frequency_Hz&quot;: 100000.0,
+  &quot;resistances_ohm_source_Tx_Rx_load&quot;: [
+    0.5,
+    0.07526400000000001,
+    0.060211200000000006,
+    2.0
+  ],
+  &quot;source_V_rms&quot;: 12.0,
+  &quot;archived_power_replay_max_absolute_W&quot;: 3.656817497699194e-07,
+  &quot;out_of_domain_cases_rejected&quot;: 5,
+  &quot;M_zero_load_W&quot;: 0.0,
+  &quot;resonant_analytic_power_error_W&quot;: 0.0,
+  &quot;R5_source_consistency&quot;: {
+    &quot;visually_checked&quot;: &quot;Original PDF p.5 Table 1, 120 dpi render&quot;,
+    &quot;table_f_Hz&quot;: 85000.0,
+    &quot;table_L_H&quot;: 2.4e-05,
+    &quot;table_C_F&quot;: 2.755e-05,
+    &quot;C_required_by_eq16_F&quot;: 1.4608013789264386e-07,
+    &quot;f_from_table_LC_Hz&quot;: 6189.473518959448,
+    &quot;table_Q&quot;: 20.0,
+    &quot;Q_from_eq20_and_table_R&quot;: 274.468908493498,
+    &quot;decision&quot;: &quot;Record internal consistency issue; do not copy the table into the project or invent a correction&quot;
+  },
+  &quot;lookup_domain&quot;: {
+    &quot;lateral_m&quot;: [
+      0,
+      0.02
+    ],
+    &quot;fixed_gap_m&quot;: 0.02,
+    &quot;fixed_tilt_rad&quot;: 0,
+    &quot;interpolation&quot;: &quot;Project linear interpolation of the full matrix; not independent field samples&quot;,
+    &quot;out_of_range&quot;: &quot;ValueError&quot;
+  },
+  &quot;limitations&quot;: [
+    &quot;Archived equivalent 2+2 ring Magnetostatic solutions did not meet their requested adaptive convergence condition.&quot;,
+    &quot;AC copper resistance factor 2, source resistance and resistor load are inherited unmeasured circuit assumptions.&quot;,
+    &quot;No inverter/rectifier/battery charging, ferrite/metal backing/seawater conductivity or working-frequency eddy-current thermal losses.&quot;,
+    &quot;Gap, tilt and single-coil independent field/mesh verification remain open; no new Maxwell solve or 3D pose map claimed.&quot;
+  ]
+}</pre><p><a href="data/p3-circuit.csv">Power/loss ledger</a> · <a href="data/p3-linear_interpolation.csv">Explicitly interpolated grid</a> · <a href="data/electrical_parameters.json">Electrical parameter provenance</a></p></details></main><footer>Evidence states: Planned / Implemented / Numerically checked / Experimentally validated. No module in this first batch is experimentally validated. P6 resistance, P7 ship response and P8 net benefit remain required.</footer></body></html>

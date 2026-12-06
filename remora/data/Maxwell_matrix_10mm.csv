@@ -1,0 +1,5 @@
+quantity,value_H,value_uH
+"L(TX_8turn_equivalent,TX_8turn_equivalent)",8.28865340303e-06,8.28865340
+"L(TX_8turn_equivalent,RX_8turn_equivalent)",1.34718388524e-06,1.34718389
+"L(RX_8turn_equivalent,TX_8turn_equivalent)",1.34718388524e-06,1.34718389
+"L(RX_8turn_equivalent,RX_8turn_equivalent)",6.40596443448e-06,6.40596443

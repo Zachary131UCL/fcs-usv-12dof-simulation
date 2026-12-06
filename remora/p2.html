@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P2 · Adhesion evidence and load diagnostics | Remora research</title><style>
+:root{color-scheme:dark;--bg:#07141d;--panel:#102532;--line:#315064;--ink:#e6f2f5;--muted:#a8c4cd;--aqua:#69d8e0;--orange:#ffb578}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Segoe UI',Arial,sans-serif}
+header,main,footer{max-width:1140px;margin:auto;padding:22px 24px}header{padding-top:34px}a{color:var(--aqua)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}h1{font-size:clamp(25px,3vw,38px);line-height:1.2;margin:18px 0 12px}
+h2{font-size:20px;margin:0 0 10px}p{margin:0 0 13px}.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--aqua)}
+.status{display:inline-block;border:1px solid var(--line);padding:5px 13px;border-radius:18px;font-size:13px;color:var(--orange)}
+.panel{padding:20px;margin-bottom:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}th{color:var(--aqua)}
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:20px 0}
+figure{margin:0;padding:14px;background:white;border-radius:9px;color:#172631;align-self:start}figure img{display:block;width:100%;height:auto}
+figcaption{font:13px/1.5 'Segoe UI',Arial,sans-serif;margin-top:12px}figure a{color:#175071}.downloads{font-size:12px;margin:8px 0 0}
+details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--aqua)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#07141d;padding:16px;border-radius:6px}
+.muted,footer{color:var(--muted);font-size:13px}.metrics{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.metric{background:#142e3d;border:1px solid var(--line);padding:12px 16px;border-radius:8px}.metric strong{display:block;font-size:23px;color:var(--aqua)}
+@media(max-width:600px){header,main,footer{padding:18px 16px}.panel{padding:16px}.figures{grid-template-columns:1fr}th,td{padding:8px}}
+@media print{:root{color-scheme:light}body{background:white;color:#111}.panel{background:white;border-color:#aaa}a{color:#174f6a}figure{break-inside:avoid}details{display:block}nav,.downloads{display:none}}
+
+figcaption{font-size:14px}summary{min-height:34px}h3{font-size:18px}code{overflow-wrap:anywhere}.callout{border-left:3px solid var(--orange);padding:10px 16px;margin:20px 0}.figures{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.figures img{max-height:570px;object-fit:contain}</style></head><body><header><nav aria-label="Research navigation"><a href="../index.html">Shared two-body simulation</a><a href="../reports/index.html">Robotic arm reports</a><a href="index.html">Remora overview</a><a href="p1.html">P1</a><a href="p2.html">P2</a><a href="p3.html">P3</a><a href="p4.html">P4</a></nav><p class="eyebrow">REMORA MOBILE BATTERY · 6 DECEMBER 2026</p><h1>P2 · Adhesion evidence and load diagnostics</h1><span class="status">Partial implementation; attachment prediction planned</span></header><main><section class="panel"><h2>Research question</h2><p>Which attachment and release relationships are supported by the original remora experiments, and what can presently be implemented without inventing a failure law?</p></section><section class="panel"><h2>Method and source</h2><p>To model the controlled attachment sequence, we adopt the test structure from <a href="https://doi.org/10.1109/ICRA.2019.8793703">Wang et al., 2019</a>, because preload, loading direction and deliberate lip curling were measured separately. Pressure and surface-dependence evidence from Wang et al., 2017 constrains how these observations may be interpreted.</p></section><section class="panel"><h2>Work completed</h2><p>The source protocol and reported normalized curled-release force changes are transcribed with original locations. A pressure-resultant interface is implemented and checked against an analytic manufactured field, including its eccentric moment. No chamber dynamics or mixed-load capacity is inferred from that calculation.</p></section><section class="panel"><h2>Key results</h2><p>The reported curled pull-off ratio increases from 1.000 at zero lamella angle to 2.664 at sixteen degrees. These are literature observations from a specific prototype and substrate, not predictions for the proposed package.</p></section><section class="panel"><h2>Verification and limitations</h2><p>Pressure integration alone cannot predict seal failure or peeling. A resting chamber pressure cannot replace pressure evolution during pull-off. Raw force/pressure traces, independent validation conditions and the R3 compartment supplement remain unavailable. No physical reproduction error is reported.</p></section><section class="panel"><h2>Next step</h2><p>Obtain reference traces and characterize the intended materials, seal and loading fixture. Identify compliance, friction and release mechanics before enabling an attachment-state model in P5.</p></section><div class="figures"><figure><img src="assets/p2-reported_release_ratios.png" alt="Reported relative forces during intentional curled release, R1 section III.D. The connecting line is a visual guide; it is not an identified constitutive law."><figcaption>Reported relative forces during intentional curled release, R1 section III.D. The connecting line is a visual guide; it is not an identified constitutive law.</figcaption><p class="downloads"><a href="assets/p2-reported_release_ratios.pdf">PDF</a> · <a href="assets/p2-reported_release_ratios.svg">SVG</a> · <a href="assets/p2-reported_release_ratios.eps">EPS</a></p></figure></div><details class="panel"><summary>Reference conditions and identification gaps</summary><pre>{
+  &quot;status&quot;: &quot;Implemented pressure-load diagnostic; attachment and release prediction Planned&quot;,
+  &quot;source_data_type&quot;: &quot;Exact reported ratios, no digitized error bars or invented force histories&quot;,
+  &quot;pressure_integration_manufactured_force_error_N&quot;: 0.0,
+  &quot;pressure_integration_manufactured_moment_error_Nm&quot;: 0.0,
+  &quot;failure_or_leakage_law_implemented&quot;: false,
+  &quot;literature_curve_prediction_error&quot;: null,
+  &quot;R1_reference_protocol&quot;: {
+    &quot;submergence_m&quot;: 0.2,
+    &quot;preload_N&quot;: &quot;0..25 in 5 N increments per II.D; Fig.4 first point and text include 2 N, so resolve this discrepancy before replication&quot;,
+    &quot;hold_s&quot;: 5.0,
+    &quot;pull_off_speed_mm_s&quot;: 5.0,
+    &quot;release_test_speed_mm_s&quot;: 3.0,
+    &quot;replicates&quot;: 5,
+    &quot;source_location&quot;: &quot;R1 II.D and III.C-D; p.4655-4657; Fig.4-5&quot;
+  },
+  &quot;open_identification&quot;: [
+    &quot;Sealed contact area and spatial cavity pressure&quot;,
+    &quot;Preload/contact deformation and mixed-load peel failure&quot;,
+    &quot;Normal/tangential compliance and damping&quot;,
+    &quot;Directional friction versus surface condition and lamella angle&quot;,
+    &quot;Pressure/leakage transient and curl-actuator release mechanics&quot;,
+    &quot;Independent calibration and validation traces&quot;
+  ],
+  &quot;scope_warning&quot;: &quot;Pressure integration is one load contribution. Resting -3 kPa in R2 is not a peak pull-off boundary condition or a constant holding-pressure model. R3 S1-S3 not obtained.&quot;
+}</pre><p><a href="data/p2-reported_release_ratios.csv">Reported ratios and source locations</a>. The methods describe nominal 0–25 N preload steps, while Fig.4/text include a 2 N point. Resolve this source-condition ambiguity before reproducing a preload curve.</p></details></main><footer>Evidence states: Planned / Implemented / Numerically checked / Experimentally validated. No module in this first batch is experimentally validated. P6 resistance, P7 ship response and P8 net benefit remain required.</footer></body></html>

@@ -1,0 +1,8 @@
+component,nominal_kg,lower_kg,upper_kg,origin
+Battery reservation,0.45,0.2,0.8,Project sensitivity input; unmeasured
+Enclosure,0.22,0.12,0.4,Project sensitivity input; unmeasured
+Adhesive mechanism,0.2,0.12,0.35,Project sensitivity input; unmeasured
+Hydraulic drive reservation,0.12,0.06,0.25,Project sensitivity input; unmeasured
+Converter and control,0.08,0.04,0.16,Project sensitivity input; unmeasured
+Tx and holder,0.04,0.02,0.08,Project sensitivity input; unmeasured
+Fairing and fasteners,0.05,0.02,0.12,Project sensitivity input; unmeasured

@@ -1,0 +1,23 @@
+{
+  "declared_before_first_model_run": "2026-12-06",
+  "threshold_origin": "Project numerical verification tolerances; not literature or instrument limits",
+  "kinematics_translation_absolute_m": 1e-12,
+  "kinematics_rotation_matrix_frobenius": 1e-12,
+  "wrench_power_relative": 1e-12,
+  "wrench_force_absolute_N": 1e-12,
+  "wrench_moment_absolute_Nm": 1e-12,
+  "mass_parallel_axis_absolute_kg_m2": 1e-12,
+  "inductance_reciprocity_relative": 1e-10,
+  "inductance_psd_relative": 1e-12,
+  "coupling_upper_slack": 1e-12,
+  "circuit_power_balance_relative": 1e-12,
+  "archived_rounded_power_absolute_W": 2e-6,
+  "battery_soc_absolute": 1e-12,
+  "battery_current_absolute_A": 1e-10,
+  "battery_thermal_absolute_K": 1e-10,
+  "battery_energy_relative": 1e-10,
+  "physical_attachment_error_acceptance": null,
+  "physical_battery_voltage_error_acceptance": null,
+  "physical_battery_temperature_error_acceptance": null,
+  "physical_limit_note": "Requires independent measurements, instrument uncertainties and device ratings; no physical validation pass is assigned."
+}
