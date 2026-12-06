@@ -1,0 +1,91 @@
+{"quadrature": "centroid", "omega_rad_s": 5.0, "scaled_damping_norm": 26.7511458017503, "minimum_normalized_eigenvalue": -1.551356051016674e-07, "damping_reciprocity": 0.0027558534097280197, "timing": {"green_matrix_s": 11.478315100073814, "factor_and_response_s": 2.0542330997996032}}
+[23:20:53] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=quadrature_probe) might be insufficient
+                    for omega=32.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=32.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"quadrature": "centroid", "omega_rad_s": 32.5, "scaled_damping_norm": 6.791293693678626, "minimum_normalized_eigenvalue": 0.0002134234045262301, "damping_reciprocity": 0.021391554729693195, "timing": {"green_matrix_s": 10.998284599976614, "factor_and_response_s": 1.8681910000741482}}
+[23:21:06] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=quadrature_probe) might be insufficient
+                    for omega=40.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=40.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"quadrature": "centroid", "omega_rad_s": 40.0, "scaled_damping_norm": 6.003329023480186, "minimum_normalized_eigenvalue": 0.00016694092424745786, "damping_reciprocity": 0.12063275196258477, "timing": {"green_matrix_s": 8.271420300006866, "factor_and_response_s": 1.76147329993546}}
+{"quadrature": "gauss2", "omega_rad_s": 5.0, "scaled_damping_norm": 26.7528424133924, "minimum_normalized_eigenvalue": -1.5081592080691786e-07, "damping_reciprocity": 0.0027591728621782254, "timing": {"green_matrix_s": 22.187038900097832, "factor_and_response_s": 1.834462400060147}}
+[23:21:42] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=quadrature_probe) might be insufficient
+                    for omega=32.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=32.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"quadrature": "gauss2", "omega_rad_s": 32.5, "scaled_damping_norm": 6.810915754803791, "minimum_normalized_eigenvalue": 0.00020530446271346266, "damping_reciprocity": 0.031837039578731297, "timing": {"green_matrix_s": 20.43585820007138, "factor_and_response_s": 1.9691572000738233}}
+[23:22:05] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=quadrature_probe) might be insufficient
+                    for omega=40.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=quadrature_probe), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=40.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"quadrature": "gauss2", "omega_rad_s": 40.0, "scaled_damping_norm": 5.5494198590596095, "minimum_normalized_eigenvalue": 0.0001677167957350209, "damping_reciprocity": 0.15144670511505157, "timing": {"green_matrix_s": 18.909999399911612, "factor_and_response_s": 1.8298579000402242}}
+[
+  {
+    "omega_rad_s": 5.0,
+    "added_mass_relative_difference": 9.858007877076035e-05,
+    "damping_relative_difference": 7.35624277071104e-05
+  },
+  {
+    "omega_rad_s": 32.5,
+    "added_mass_relative_difference": 0.002194240870650057,
+    "damping_relative_difference": 0.07976944313939663
+  },
+  {
+    "omega_rad_s": 40.0,
+    "added_mass_relative_difference": 0.0024125430589202134,
+    "damping_relative_difference": 0.08708394860149081
+  }
+]

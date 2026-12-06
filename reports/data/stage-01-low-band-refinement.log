@@ -1,0 +1,21 @@
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 8/106 frequencies, elapsed 52.3s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 16/106 frequencies, elapsed 83.5s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 24/106 frequencies, elapsed 125.2s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 32/106 frequencies, elapsed 167.3s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 40/106 frequencies, elapsed 199.9s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 48/106 frequencies, elapsed 242.1s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 56/106 frequencies, elapsed 242.1s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 64/106 frequencies, elapsed 242.1s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 72/106 frequencies, elapsed 242.1s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 80/106 frequencies, elapsed 242.2s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 88/106 frequencies, elapsed 242.2s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 96/106 frequencies, elapsed 242.2s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 104/106 frequencies, elapsed 242.2s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025: checkpoint 106/106 frequencies, elapsed 242.2s
+{
+  "case": "fine_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+  "elapsed_s": 443.17307089990936,
+  "minimum_scaled_damping_eigenvalue_over_norm": -1.6584112748357235e-06,
+  "tail_scaled_damping_norm_fraction": 0.11220610631333015,
+  "damping_reciprocity_relative_residual": 0.016173183636205166
+}

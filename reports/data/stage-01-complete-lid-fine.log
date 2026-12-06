@@ -1,0 +1,161 @@
+{"omega_rad_s": 7.85, "scaled_damping_norm": 44.401265682222764, "minimum_normalized_damping_eigenvalue": -1.76980084460352e-08, "damping_reciprocity": 0.004723929135768202, "timing": {"K_assembly_s": 13.81158720003441, "total_s": 30.55431989999488, "retained_matrix_bytes": 649638144, "block_size": 256}}
+{"omega_rad_s": 15.5, "scaled_damping_norm": 60.99631696794023, "minimum_normalized_damping_eigenvalue": 1.8267520675475496e-05, "damping_reciprocity": 0.01464390770023808, "timing": {"K_assembly_s": 13.531993200071156, "total_s": 33.97814780008048, "retained_matrix_bytes": 649638144, "block_size": 256}}
+[23:48:17] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=32.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=32.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"omega_rad_s": 32.5, "scaled_damping_norm": 9.771414197624722, "minimum_normalized_damping_eigenvalue": 0.00013337705668836102, "damping_reciprocity": 0.11213246720037418, "timing": {"K_assembly_s": 16.52684809989296, "total_s": 35.838435699930415, "retained_matrix_bytes": 649638144, "block_size": 256}}
+[23:48:53] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=40.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=40.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"omega_rad_s": 40.0, "scaled_damping_norm": 7.4747751033748075, "minimum_normalized_damping_eigenvalue": 0.00012365229995558953, "damping_reciprocity": 0.033244527758113714, "timing": {"K_assembly_s": 13.92062780004926, "total_s": 32.44251450011507, "retained_matrix_bytes": 649638144, "block_size": 256}}
+[23:49:26] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=inf, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0��1.0 m (omega=�ޡ�1.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0��5.0).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"omega_rad_s": "infinity", "scaled_damping_norm": 0.0, "minimum_normalized_damping_eigenvalue": 0.0, "damping_reciprocity": 0.0, "timing": {"K_assembly_s": 8.703551099868491, "total_s": 21.20175620005466, "retained_matrix_bytes": 649638144, "block_size": 256}}
+{
+  "status": "coverage_probe_only",
+  "mesh": {
+    "usv": {
+      "hull_faces": 1780,
+      "lid_faces": 728,
+      "maximum_hull_radius_m": 0.019666640621341876,
+      "maximum_lid_radius_m": 0.0073145081510344765,
+      "cap_refinement": {
+        "original_faces": 930,
+        "refined_faces": 1780,
+        "target_cap_radius_m": 0.005,
+        "bisections": 441,
+        "relative_volume_change": 5.826222669029343e-16,
+        "relative_surface_area_change": 1.1737348127572856e-16,
+        "edge_conformity_check": "passed"
+      }
+    },
+    "fcs": {
+      "hull_faces": 1456,
+      "lid_faces": 1041,
+      "maximum_hull_radius_m": 0.014804493559626845,
+      "maximum_lid_radius_m": 0.00882927926778662
+    }
+  },
+  "complete_lids": {
+    "USV": {
+      "waterplane_area_m2": 0.0951705504273597,
+      "lid_area_m2": 0.09517055042735968,
+      "coverage_fraction": 0.9999999999999999,
+      "maximum_lid_radius_m": 0.00869723592225327,
+      "faces": 1176,
+      "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+      "automatic_lid_coverage_fraction": 0.8184285742944746
+    },
+    "FCS": {
+      "waterplane_area_m2": 0.17639999999995631,
+      "lid_area_m2": 0.1763999999999563,
+      "coverage_fraction": 0.9999999999999999,
+      "maximum_lid_radius_m": 0.007075485849041241,
+      "faces": 1960,
+      "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+      "automatic_lid_coverage_fraction": 0.9200949598244613
+    }
+  },
+  "checks": [
+    {
+      "omega_rad_s": 7.85,
+      "scaled_damping_norm": 44.401265682222764,
+      "minimum_normalized_damping_eigenvalue": -1.76980084460352e-08,
+      "damping_reciprocity": 0.004723929135768202,
+      "timing": {
+        "K_assembly_s": 13.81158720003441,
+        "total_s": 30.55431989999488,
+        "retained_matrix_bytes": 649638144,
+        "block_size": 256
+      }
+    },
+    {
+      "omega_rad_s": 15.5,
+      "scaled_damping_norm": 60.99631696794023,
+      "minimum_normalized_damping_eigenvalue": 1.8267520675475496e-05,
+      "damping_reciprocity": 0.01464390770023808,
+      "timing": {
+        "K_assembly_s": 13.531993200071156,
+        "total_s": 33.97814780008048,
+        "retained_matrix_bytes": 649638144,
+        "block_size": 256
+      }
+    },
+    {
+      "omega_rad_s": 32.5,
+      "scaled_damping_norm": 9.771414197624722,
+      "minimum_normalized_damping_eigenvalue": 0.00013337705668836102,
+      "damping_reciprocity": 0.11213246720037418,
+      "timing": {
+        "K_assembly_s": 16.52684809989296,
+        "total_s": 35.838435699930415,
+        "retained_matrix_bytes": 649638144,
+        "block_size": 256
+      }
+    },
+    {
+      "omega_rad_s": 40.0,
+      "scaled_damping_norm": 7.4747751033748075,
+      "minimum_normalized_damping_eigenvalue": 0.00012365229995558953,
+      "damping_reciprocity": 0.033244527758113714,
+      "timing": {
+        "K_assembly_s": 13.92062780004926,
+        "total_s": 32.44251450011507,
+        "retained_matrix_bytes": 649638144,
+        "block_size": 256
+      }
+    },
+    {
+      "omega_rad_s": "infinity",
+      "scaled_damping_norm": 0.0,
+      "minimum_normalized_damping_eigenvalue": 0.0,
+      "damping_reciprocity": 0.0,
+      "timing": {
+        "K_assembly_s": 8.703551099868491,
+        "total_s": 21.20175620005466,
+        "retained_matrix_bytes": 649638144,
+        "block_size": 256
+      }
+    }
+  ],
+  "elapsed_s": 154.71346089988947,
+  "hull_geometry_changed": false,
+  "spacing_m": 0.012,
+  "blocked_solver": true,
+  "source": "https://capytaine.org/v3.0.0/user_manual/body.html#lid-mesh"
+}

@@ -1,0 +1,1856 @@
+{
+  "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+  "status": "not_accepted",
+  "assessment": {
+    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "status": "not_accepted",
+    "reconstruction_checks": [
+      {
+        "cutoff_rad_s": 24.0,
+        "memory_s": 30.0,
+        "dt_s": 0.02,
+        "quadrature_dw_rad_s": 0.025,
+        "scaled_impedance_relative_l2_error": 0.016636500050511958,
+        "scaled_rao_relative_l2_error": 0.02713298388584131
+      },
+      {
+        "cutoff_rad_s": 32.0,
+        "memory_s": 30.0,
+        "dt_s": 0.02,
+        "quadrature_dw_rad_s": 0.025,
+        "scaled_impedance_relative_l2_error": 0.010139314606139035,
+        "scaled_rao_relative_l2_error": 0.018128474087032786
+      },
+      {
+        "cutoff_rad_s": 40.0,
+        "memory_s": 30.0,
+        "dt_s": 0.02,
+        "quadrature_dw_rad_s": 0.025,
+        "scaled_impedance_relative_l2_error": 0.010166243307827217,
+        "scaled_rao_relative_l2_error": 0.020141601029782952
+      },
+      {
+        "cutoff_rad_s": 40.0,
+        "memory_s": 60.0,
+        "dt_s": 0.02,
+        "quadrature_dw_rad_s": 0.025,
+        "scaled_impedance_relative_l2_error": 0.010159117352486683,
+        "scaled_rao_relative_l2_error": 0.02023468129522732
+      },
+      {
+        "cutoff_rad_s": 40.0,
+        "memory_s": 60.0,
+        "dt_s": 0.01,
+        "quadrature_dw_rad_s": 0.0125,
+        "scaled_impedance_relative_l2_error": 0.010183655565146709,
+        "scaled_rao_relative_l2_error": 0.02027137708971782
+      }
+    ],
+    "causal_regular_wave_checks": [
+      {
+        "omega_rad_s": 5.0,
+        "heading_deg": 0.0,
+        "duration_s": 50.27,
+        "dt_s": 0.005,
+        "scaled_complex_rao_relative_error": 0.004599696008278152,
+        "maximum_relevant_phase_error_deg": 0.2715831102258717,
+        "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
+      },
+      {
+        "omega_rad_s": 7.85,
+        "heading_deg": 90.0,
+        "duration_s": 32.02,
+        "dt_s": 0.005,
+        "scaled_complex_rao_relative_error": 0.028059609691300096,
+        "maximum_relevant_phase_error_deg": 1.8563725822689963,
+        "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
+      }
+    ],
+    "free_response": {
+      "maximum_body_energy_over_initial": 1.0,
+      "final_body_energy_over_initial": 1.4125462916869395e-07,
+      "duration_s": 30.0
+    },
+    "minimum_normalized_damping_eigenvalue": -1.710177958528156e-06,
+    "minimum_complete_impedance_Hermitian_eigenvalue_over_damping_norm": -0.0005121012957795453,
+    "infinite_frequency_mass_reciprocity_residual": 0.0007759925184849432,
+    "tail_damping_norm_fraction": 0.08770028139157149,
+    "gates": {
+      "radiation_impedance_error_below_2_percent": true,
+      "rao_error_below_2_percent": false,
+      "symmetric_damping_screen_within_1e_minus3": true,
+      "complete_radiation_impedance_screen_within_1e_minus3": true,
+      "tail_damping_below_1_percent": false,
+      "free_response_energy_bounded_within_1_percent": true,
+      "regular_wave_complex_error_below_2_percent": false,
+      "coupled_mesh_convergence_established": false,
+      "BEM_frequency_sampling_convergence_established": false
+    },
+    "experimental_validation": false,
+    "historical_excitation_used": false,
+    "notes": [
+      "Physical passivity is screened at computed frequencies; no continuum proof is claimed.",
+      "Complete B+i*w*A uses the Hermitian-part test; normalisation is the work-scaled damping Frobenius norm.",
+      "The symmetric-damping test alone does not establish energy consistency when added-mass reciprocity residuals remain.",
+      "All 12x12 cross-body terms and the same CG/mass convention are retained.",
+      "Mesh and source-frequency sampling are separate from quadrature and time-step checks."
+    ]
+  },
+  "finite_band_causality": {
+    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "formula_verification": {
+      "status": "passed",
+      "maximum_absolute_error": 2.9976021664879227e-15,
+      "queries_rad_s": [
+        0.5,
+        0.8,
+        2.0,
+        7.85,
+        9.0,
+        17.0
+      ],
+      "reference": "Independent adaptive vector quadrature after singularity subtraction"
+    },
+    "finite_band_scaled_impedance_error": 0.010179730087319185,
+    "finite_band_scaled_rao_error": 0.02031826175569167,
+    "frequency_checks": [
+      {
+        "omega_rad_s": 0.5,
+        "scaled_rao_error": 0.0016430914623301687,
+        "FCS_heave_added_mass_residual_kg": -0.02852931539216641,
+        "minimum_scaled_mass_residual_eigenvalue": -0.0532660648374686
+      },
+      {
+        "omega_rad_s": 1.0,
+        "scaled_rao_error": 0.001577000822310698,
+        "FCS_heave_added_mass_residual_kg": -0.02377257472476657,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05279584501819954
+      },
+      {
+        "omega_rad_s": 2.0,
+        "scaled_rao_error": 0.0014669283945124823,
+        "FCS_heave_added_mass_residual_kg": -0.02278205084708418,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05276133267136123
+      },
+      {
+        "omega_rad_s": 3.14,
+        "scaled_rao_error": 0.0018478773749880753,
+        "FCS_heave_added_mass_residual_kg": -0.02002131933910789,
+        "minimum_scaled_mass_residual_eigenvalue": -0.052457434573950315
+      },
+      {
+        "omega_rad_s": 3.5,
+        "scaled_rao_error": 0.002161804733935699,
+        "FCS_heave_added_mass_residual_kg": -0.020201787055940557,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05266830941965387
+      },
+      {
+        "omega_rad_s": 4.0,
+        "scaled_rao_error": 0.002738819633760309,
+        "FCS_heave_added_mass_residual_kg": -0.01781650811894231,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05224711727522169
+      },
+      {
+        "omega_rad_s": 4.5,
+        "scaled_rao_error": 0.003452157862982025,
+        "FCS_heave_added_mass_residual_kg": -0.01717183867272709,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05202187768380291
+      },
+      {
+        "omega_rad_s": 5.0,
+        "scaled_rao_error": 0.00425149776392612,
+        "FCS_heave_added_mass_residual_kg": -0.016007392691154365,
+        "minimum_scaled_mass_residual_eigenvalue": -0.051876890455312644
+      },
+      {
+        "omega_rad_s": 5.5,
+        "scaled_rao_error": 0.005125304094366774,
+        "FCS_heave_added_mass_residual_kg": -0.01587988545683583,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05211960065005832
+      },
+      {
+        "omega_rad_s": 6.0,
+        "scaled_rao_error": 0.00607739620745335,
+        "FCS_heave_added_mass_residual_kg": -0.018162254823858248,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05279223826195657
+      },
+      {
+        "omega_rad_s": 6.5,
+        "scaled_rao_error": 0.007150067524195942,
+        "FCS_heave_added_mass_residual_kg": -0.018782580478904354,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053509284482503576
+      },
+      {
+        "omega_rad_s": 7.0,
+        "scaled_rao_error": 0.008531527805867842,
+        "FCS_heave_added_mass_residual_kg": -0.020481277923499963,
+        "minimum_scaled_mass_residual_eigenvalue": -0.054041533811947616
+      },
+      {
+        "omega_rad_s": 7.5,
+        "scaled_rao_error": 0.011550124934154624,
+        "FCS_heave_added_mass_residual_kg": -0.020982848861933023,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053952730767064805
+      },
+      {
+        "omega_rad_s": 7.85,
+        "scaled_rao_error": 0.015093047325468328,
+        "FCS_heave_added_mass_residual_kg": -0.019601200860297433,
+        "minimum_scaled_mass_residual_eigenvalue": -0.0533342522887276
+      },
+      {
+        "omega_rad_s": 8.5,
+        "scaled_rao_error": 0.02145688342081918,
+        "FCS_heave_added_mass_residual_kg": -0.01944161830178892,
+        "minimum_scaled_mass_residual_eigenvalue": -0.051728221528955634
+      },
+      {
+        "omega_rad_s": 9.25,
+        "scaled_rao_error": 0.02678241327721861,
+        "FCS_heave_added_mass_residual_kg": -0.04815700140456869,
+        "minimum_scaled_mass_residual_eigenvalue": -0.06439888169078745
+      },
+      {
+        "omega_rad_s": 10.0,
+        "scaled_rao_error": 0.027292240816046632,
+        "FCS_heave_added_mass_residual_kg": -0.03219759134561562,
+        "minimum_scaled_mass_residual_eigenvalue": -0.06405910574395632
+      }
+    ],
+    "minimum_work_scaled_diagonal_mass_residual_kg_m2": -0.062098052944669385,
+    "interpretation": "Negative diagonal residuals cannot be repaired by simply adding a positive diagonal damping tail above the cutoff.",
+    "correction_applied": false
+  },
+  "mesh_assembly": {
+    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "status": "candidate_pending_acceptance",
+    "mesh_level": "graded",
+    "meshes": {
+      "usv": {
+        "hull_faces": 1780,
+        "lid_faces": 728,
+        "maximum_hull_radius_m": 0.019666640621341876,
+        "maximum_lid_radius_m": 0.0073145081510344765,
+        "cap_refinement": {
+          "original_faces": 930,
+          "refined_faces": 1780,
+          "target_cap_radius_m": 0.005,
+          "bisections": 441,
+          "relative_volume_change": 5.826222669029343e-16,
+          "relative_surface_area_change": 1.1737348127572856e-16,
+          "edge_conformity_check": "passed"
+        }
+      },
+      "fcs": {
+        "hull_faces": 2880,
+        "lid_faces": 1041,
+        "maximum_hull_radius_m": 0.016003618940469696,
+        "maximum_lid_radius_m": 0.00882927926778662
+      }
+    },
+    "omega_count": 105,
+    "omega_range_rad_s": [
+      0.5,
+      40.0
+    ],
+    "lid_z_m": 0.0,
+    "elapsed_s": 1114.699147199979,
+    "internal_Green_expansion_mse": 1e-08,
+    "minimum_scaled_damping_eigenvalue_over_norm": -1.710177958528156e-06,
+    "tail_scaled_damping_norm_fraction": 0.08770028139157149,
+    "damping_reciprocity_relative_residual": 0.009740353451337596,
+    "independent_Green_expansion_checks": {
+      "0.14327129561717264": {
+        "dense_mse": 7.605994157040067e-09,
+        "maximum_error": 0.000890588792850977,
+        "terms": 44,
+        "maximum_amplitude": 849.3192270077312,
+        "rates_min": -117.3168891915377
+      },
+      "0.21582774296237092": {
+        "dense_mse": 9.078869746394411e-09,
+        "maximum_error": 0.0006079127757494529,
+        "terms": 18,
+        "maximum_amplitude": 2063687.6643912147,
+        "rates_min": -35.40959184057476
+      },
+      "0.2895084962611971": {
+        "dense_mse": 1.8623846293064691e-09,
+        "maximum_error": 0.00023508567955632387,
+        "terms": 20,
+        "maximum_amplitude": 6772692.658396195,
+        "rates_min": -35.543978547858714
+      },
+      "0.3647210293934757": {
+        "dense_mse": 4.470559429286124e-09,
+        "maximum_error": 0.00032395194373702196,
+        "terms": 16,
+        "maximum_amplitude": 302596.52308687114,
+        "rates_min": -26.12097098652522
+      },
+      "0.4419017358982573": {
+        "dense_mse": 8.745942419508612e-09,
+        "maximum_error": 0.00042613411818542835,
+        "terms": 15,
+        "maximum_amplitude": 218642.71433024455,
+        "rates_min": -23.10244120519927
+      },
+      "0.5215241734997685": {
+        "dense_mse": 4.5558319226239065e-09,
+        "maximum_error": 0.0003039051481071864,
+        "terms": 15,
+        "maximum_amplitude": 17750.42775790123,
+        "rates_min": -21.561179096827402
+      },
+      "0.6041078033003658": {
+        "dense_mse": 8.234269949957047e-09,
+        "maximum_error": 0.0003522932217940866,
+        "terms": 13,
+        "maximum_amplitude": 362.74999150112296,
+        "rates_min": -16.03680633896789
+      },
+      "0.6902270702323173": {
+        "dense_mse": 4.251443536239899e-09,
+        "maximum_error": 0.00024316417344860675,
+        "terms": 12,
+        "maximum_amplitude": 1.5750549644182854,
+        "rates_min": -15.35676849401173
+      },
+      "0.7805204340951049": {
+        "dense_mse": 1.0094894457876855e-10,
+        "maximum_error": 4.1400320203170866e-05,
+        "terms": 12,
+        "maximum_amplitude": 160.21054321725885,
+        "rates_min": -17.406653801424707
+      },
+      "0.8756985913794545": {
+        "dense_mse": 3.119637039206805e-10,
+        "maximum_error": 5.506296087554041e-05,
+        "terms": 8,
+        "maximum_amplitude": 1.24057807021167,
+        "rates_min": -10.514942252474702
+      },
+      "0.9765505885616422": {
+        "dense_mse": 2.3659698310186784e-09,
+        "maximum_error": 0.00014667527325562535,
+        "terms": 11,
+        "maximum_amplitude": 11.357578594575044,
+        "rates_min": -8.920278178464944
+      },
+      "1.0358268770004835": {
+        "dense_mse": 2.367448011169135e-09,
+        "maximum_error": 0.00014559678878184323,
+        "terms": 11,
+        "maximum_amplitude": 2.115884289219153,
+        "rates_min": -7.887043725170031
+      },
+      "1.0839458046701544": {
+        "dense_mse": 7.365325119841743e-09,
+        "maximum_error": 0.00023451602951224393,
+        "terms": 9,
+        "maximum_amplitude": 1.1077678119068775,
+        "rates_min": -9.514309250905324
+      },
+      "1.198828939319032": {
+        "dense_mse": 2.0201343107939446e-09,
+        "maximum_error": 0.00013595155115792013,
+        "terms": 10,
+        "maximum_amplitude": 1.1931661606681654,
+        "rates_min": -7.023304307499362
+      },
+      "1.3222044116202882": {
+        "dense_mse": 3.491785472331143e-10,
+        "maximum_error": 4.1418223052147596e-05,
+        "terms": 8,
+        "maximum_amplitude": 1.3382185101877146,
+        "rates_min": -4.2936594794449645
+      },
+      "1.4551064528602033": {
+        "dense_mse": 7.820527531552595e-10,
+        "maximum_error": 7.376697396775656e-05,
+        "terms": 9,
+        "maximum_amplitude": 1.4775162160235293,
+        "rates_min": -4.3368807413473
+      },
+      "1.5985524542187874": {
+        "dense_mse": 2.1949442685664018e-09,
+        "maximum_error": 0.00013112994581834791,
+        "terms": 9,
+        "maximum_amplitude": 2.113238358278524,
+        "rates_min": -5.167968546569236
+      },
+      "1.7534806526844275": {
+        "dense_mse": 4.069638237783532e-09,
+        "maximum_error": 0.00018360026629798964,
+        "terms": 9,
+        "maximum_amplitude": 2.864197693400412,
+        "rates_min": -6.036455898304618
+      },
+      "1.9206791683534297": {
+        "dense_mse": 1.7372562386066348e-09,
+        "maximum_error": 0.00012160477403788672,
+        "terms": 10,
+        "maximum_amplitude": 6.445923144105979,
+        "rates_min": -6.366557042443757
+      },
+      "2.293916875171965": {
+        "dense_mse": 3.7138144213263956e-10,
+        "maximum_error": 5.7829924382191145e-05,
+        "terms": 9,
+        "maximum_amplitude": 3.908308041381766,
+        "rates_min": -4.578053415451733
+      },
+      "2.5003179189632174": {
+        "dense_mse": 3.516381377847429e-10,
+        "maximum_error": 3.34162866049148e-05,
+        "terms": 10,
+        "maximum_amplitude": 2.27416104054415,
+        "rates_min": -5.376316481294356
+      },
+      "2.719742941350603": {
+        "dense_mse": 1.0771622144981145e-10,
+        "maximum_error": 2.4493710058415274e-05,
+        "terms": 10,
+        "maximum_amplitude": 2.023319573527628,
+        "rates_min": -5.644631639386729
+      },
+      "2.9518491131597013": {
+        "dense_mse": 7.185437601235154e-10,
+        "maximum_error": 8.453057483914783e-05,
+        "terms": 10,
+        "maximum_amplitude": 1.9695214005341997,
+        "rates_min": -6.009863828053451
+      },
+      "3.196209287529537": {
+        "dense_mse": 1.7502413036847675e-10,
+        "maximum_error": 3.83900849189045e-05,
+        "terms": 10,
+        "maximum_amplitude": 1.9648418530730636,
+        "rates_min": -6.118509618775309
+      },
+      "3.452382318434031": {
+        "dense_mse": 1.457017309391361e-10,
+        "maximum_error": 3.297633514154352e-05,
+        "terms": 10,
+        "maximum_amplitude": 1.9559645580216394,
+        "rates_min": -6.324743771398762
+      },
+      "3.7199634437449363": {
+        "dense_mse": 2.6438325428403387e-10,
+        "maximum_error": 5.188406031264581e-05,
+        "terms": 11,
+        "maximum_amplitude": 8.014504610811466,
+        "rates_min": -12.828559441780111
+      },
+      "3.998611851550164": {
+        "dense_mse": 7.924782718004532e-09,
+        "maximum_error": 0.0002477150826342145,
+        "terms": 9,
+        "maximum_amplitude": 2.147538161538967,
+        "rates_min": -5.753836694731468
+      },
+      "4.288059174842162": {
+        "dense_mse": 5.785871111564519e-09,
+        "maximum_error": 0.00021292018825191938,
+        "terms": 9,
+        "maximum_amplitude": 2.067525203429962,
+        "rates_min": -5.921118139458738
+      },
+      "4.588105344823986": {
+        "dense_mse": 3.418060346872685e-09,
+        "maximum_error": 0.00016278365122301963,
+        "terms": 9,
+        "maximum_amplitude": 2.4394757186596325,
+        "rates_min": -6.085902469572565
+      },
+      "4.898607956438109": {
+        "dense_mse": 3.1207438776591554e-09,
+        "maximum_error": 0.00018648309082824888,
+        "terms": 9,
+        "maximum_amplitude": 1.8751709745790643,
+        "rates_min": -7.449667653435196
+      },
+      "5.2194696595439005": {
+        "dense_mse": 5.966835386171408e-10,
+        "maximum_error": 6.132584243467853e-05,
+        "terms": 9,
+        "maximum_amplitude": 4.872781483490483,
+        "rates_min": -6.364147434753858
+      },
+      "5.550626268789207": {
+        "dense_mse": 1.550097603150772e-10,
+        "maximum_error": 3.1580057894498026e-05,
+        "terms": 11,
+        "maximum_amplitude": 3.1867528867208943,
+        "rates_min": -6.194125629659175
+      },
+      "5.8920368461494155": {
+        "dense_mse": 8.793187231392038e-10,
+        "maximum_error": 0.00010049941408740715,
+        "terms": 9,
+        "maximum_amplitude": 11.471517322373568,
+        "rates_min": -6.6169624833482175
+      },
+      "6.24367607822194": {
+        "dense_mse": 2.4099576959134253e-09,
+        "maximum_error": 0.00016290426174925265,
+        "terms": 9,
+        "maximum_amplitude": 6.297003114435032,
+        "rates_min": -6.726682535306807
+      },
+      "6.605528766660765": {
+        "dense_mse": 8.554805488853626e-11,
+        "maximum_error": 2.1344186590832592e-05,
+        "terms": 10,
+        "maximum_amplitude": 1.9458624925027257,
+        "rates_min": -7.504015582300194
+      },
+      "6.977586040319746": {
+        "dense_mse": 3.17635394719164e-09,
+        "maximum_error": 0.00019527501720162377,
+        "terms": 10,
+        "maximum_amplitude": 1.9291551065295178,
+        "rates_min": -8.13040277295728
+      },
+      "7.359842860762005": {
+        "dense_mse": 1.1718493303495514e-09,
+        "maximum_error": 0.00012116175801923923,
+        "terms": 10,
+        "maximum_amplitude": 1.9502367527837061,
+        "rates_min": -7.897828528628253
+      },
+      "7.752296441507804": {
+        "dense_mse": 2.3951694042445174e-11,
+        "maximum_error": 1.5547660556780585e-05,
+        "terms": 11,
+        "maximum_amplitude": 9.252379561615134,
+        "rates_min": -6.7812420097034645
+      },
+      "8.567788590916042": {
+        "dense_mse": 1.829194162188651e-10,
+        "maximum_error": 4.768094548124324e-05,
+        "terms": 8,
+        "maximum_amplitude": 3.866415736114504,
+        "rates_min": -7.062730532657975
+      },
+      "9.424057207531302": {
+        "dense_mse": 1.4063308337071299e-09,
+        "maximum_error": 0.00013411045138100874,
+        "terms": 11,
+        "maximum_amplitude": 1.9859069461138152,
+        "rates_min": -8.04541261612893
+      },
+      "10.321100939816429": {
+        "dense_mse": 3.588637826069233e-10,
+        "maximum_error": 6.849542229447891e-05,
+        "terms": 11,
+        "maximum_amplitude": 3.939566156999691,
+        "rates_min": -7.138897651786914
+      },
+      "11.258919473671073": {
+        "dense_mse": 3.9005699829274235e-10,
+        "maximum_error": 7.319016196394301e-05,
+        "terms": 10,
+        "maximum_amplitude": 2.023933205583637,
+        "rates_min": -7.854414856030901
+      },
+      "2.100720173429184": {
+        "dense_mse": 7.072744288841977e-11,
+        "maximum_error": 2.4449105261670212e-05,
+        "terms": 10,
+        "maximum_amplitude": 342070.4477867655,
+        "rates_min": -4.706408649450225
+      },
+      "5.025713766713782": {
+        "dense_mse": 1.2432474236711125e-09,
+        "maximum_error": 9.430737029458847e-05,
+        "terms": 9,
+        "maximum_amplitude": 3.702477569499235,
+        "rates_min": -6.284726304157449
+      },
+      "8.154945281102899": {
+        "dense_mse": 1.364481883662458e-09,
+        "maximum_error": 0.00013123717385465916,
+        "terms": 11,
+        "maximum_amplitude": 1.981005326881636,
+        "rates_min": -8.025112097262179
+      }
+    },
+    "wave_excitation_recomputed": true,
+    "matrix_adapter": true,
+    "frequency_cache_key": "e680a30dc6f5f5da8cba49c811faeb8c67e86d471028c3bdb21cf7e6f20dfdc6",
+    "cache_context": {
+      "migrated_verified_baseline_frequencies": 0,
+      "baseline_file_unchanged": true
+    },
+    "notes": [
+      "Internal scalar Green-function approximation is not a radiation-memory fit.",
+      "Exact frequency coordinate selection replaces positional assumptions.",
+      "Short-wavelength panel warnings are retained; candidate status does not imply convergence."
+    ]
+  },
+  "diagnostics": {
+    "complete_mesh_comparison": {
+      "coefficient_checks": [
+        {
+          "quantity": "added_mass",
+          "full_band_scaled_change": 0.010159902226750697,
+          "band_10_to_40_scaled_change": 0.01600744461544288,
+          "at_40_rad_s_scaled_change": 0.018532172076004463
+        },
+        {
+          "quantity": "radiation_damping",
+          "full_band_scaled_change": 0.04333090600403888,
+          "band_10_to_40_scaled_change": 0.06874746983628395,
+          "at_40_rad_s_scaled_change": 0.30050341565065447
+        }
+      ],
+      "infinite_frequency_mass_change": 0.002057407155969751,
+      "wave_rao_mesh_change": 0.015586527074441298,
+      "per_frequency_wave_rao_change": [
+        2.7028092529218682e-05,
+        5.66060648167101e-05,
+        0.00015941980558132251,
+        0.000570525177594634,
+        0.000844158420201964,
+        0.0013998021943284339,
+        0.002187129936555688,
+        0.003167920405941109,
+        0.004230349864006697,
+        0.0052796505355217046,
+        0.006584682094569965,
+        0.009246423163330702,
+        0.016783310337567612,
+        0.02521397998112637,
+        0.017185048078119873,
+        0.013784670493476377,
+        0.01928438102291515
+      ],
+      "per_frequency_twelve_input_admittance_change": [
+        0.00013641121831440756,
+        0.00013720007674737826,
+        0.00014047726415968316,
+        0.00014932435547132755,
+        0.0001553348673208368,
+        0.0001705714198806997,
+        0.00020292248005435547,
+        0.00027117151899189385,
+        0.00041168350908514094,
+        0.0006995142850921955,
+        0.0013249241738985751,
+        0.0028817721796729006,
+        0.007276767828997482,
+        0.01093144679742654,
+        0.003068750237041527,
+        0.0034651426379584487,
+        0.004380827707262241
+      ],
+      "validation_omega_rad_s": [
+        0.5,
+        1.0,
+        2.0,
+        3.14,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        7.85,
+        8.5,
+        9.25,
+        10.0
+      ],
+      "note": "Matching radiation and excitation on each complete mesh; no symmetry correction or fitted coefficients."
+    },
+    "green_scalar_verification.json": {
+      "status": "passed",
+      "comparison": "80-digit direct evaluation with x=kh+1e-20, independent of the floating-point Taylor limit",
+      "checks": [
+        {
+          "kh": 0.143,
+          "absolute_error_vs_80_digit_reference": 2.7755575615628914e-16
+        },
+        {
+          "kh": 0.218,
+          "absolute_error_vs_80_digit_reference": 2.7755575615628914e-16
+        },
+        {
+          "kh": 0.437,
+          "absolute_error_vs_80_digit_reference": 1.1102230246251565e-16
+        },
+        {
+          "kh": 2.04,
+          "absolute_error_vs_80_digit_reference": 1.3322676295501878e-15
+        },
+        {
+          "kh": 12.3,
+          "absolute_error_vs_80_digit_reference": 4.9516143800354994e-14
+        },
+        {
+          "kh": 80.0,
+          "absolute_error_vs_80_digit_reference": 5.684341886080802e-14
+        }
+      ]
+    },
+    "matrix_adapter_verification.json": {
+      "status": "passed",
+      "comparison": "All 12x12 entries against native Capytaine RadiationProblem solves",
+      "checks": [
+        {
+          "omega": "5.0",
+          "max_added_mass_difference": 3.552713678800501e-15,
+          "max_damping_difference": 1.4210854715202004e-14,
+          "timing": {
+            "green_matrix_s": 10.131742600118741,
+            "factor_and_response_s": 1.802701500011608
+          }
+        },
+        {
+          "omega": "32.5",
+          "max_added_mass_difference": 5.329070518200751e-15,
+          "max_damping_difference": 4.0190073491430667e-14,
+          "timing": {
+            "green_matrix_s": 8.693236500024796,
+            "factor_and_response_s": 1.6712269999552518
+          }
+        },
+        {
+          "omega": "inf",
+          "max_added_mass_difference": 3.552713678800501e-15,
+          "max_damping_difference": 0.0,
+          "timing": {
+            "green_matrix_s": 4.1977639000397176,
+            "factor_and_response_s": 1.609769199974835
+          }
+        }
+      ]
+    },
+    "blocked_adapter_verification.json": {
+      "status": "passed",
+      "reference": "All entries compared with native Capytaine solves",
+      "checks": [
+        {
+          "omega": "5.0",
+          "max_A_difference": 7.105427357601002e-15,
+          "max_B_difference": 1.4210854715202004e-14,
+          "timing": {
+            "K_assembly_s": 3.1924589998088777,
+            "total_s": 6.2152340998873115,
+            "retained_matrix_bytes": 43718544,
+            "block_size": 256
+          }
+        },
+        {
+          "omega": "inf",
+          "max_A_difference": 8.881784197001252e-16,
+          "max_B_difference": 0.0,
+          "timing": {
+            "K_assembly_s": 1.4764660000801086,
+            "total_s": 3.1839276999235153,
+            "retained_matrix_bytes": 43718544,
+            "block_size": 256
+          }
+        }
+      ]
+    },
+    "medium_no_lid_fingreen200.json": {
+      "elapsed_s": 11.757218800019473,
+      "source": "https://capytaine.org/v3.0.0/user_manual/resolution.html",
+      "green_function": "FinGreen3D",
+      "dispersion_roots": 200,
+      "lid_z_m": null,
+      "frequencies_rad_s": [
+        5.0,
+        7.85
+      ],
+      "comparison_added_mass_relative_l2": 0.0013830457933144656,
+      "comparison_damping_relative_l2": 0.0014847913849407503,
+      "added_mass_diagonals": [
+        [
+          0.4549979456854847,
+          1.201543874543449,
+          10.739911420090605,
+          0.009183093843039187,
+          0.09767842022953456,
+          0.01298472348289905,
+          4.196594626084213,
+          4.158669237670864,
+          22.177658998381904,
+          0.1473130630393341,
+          0.14850502723465886,
+          0.036196165111417586
+        ],
+        [
+          0.4815995306202104,
+          1.5324518182396434,
+          7.396517227345584,
+          0.010765201080173575,
+          0.09179860032930286,
+          0.015327943814129932,
+          3.677281380825906,
+          4.400590387695744,
+          14.800874157819432,
+          0.14649519032388766,
+          0.12524734036993304,
+          0.03845756041288134
+        ]
+      ],
+      "damping_eigenvalue_minima": [
+        -5.3400859555278324e-05,
+        -7.209549650657543e-05
+      ]
+    },
+    "medium_no_lid_fingreen200_full_validation.json": {
+      "elapsed_s": 80.73344790004194,
+      "source": "https://capytaine.org/v3.0.0/user_manual/resolution.html",
+      "green_function": "FinGreen3D",
+      "dispersion_roots": 200,
+      "lid_z_m": null,
+      "frequencies_rad_s": [
+        0.5,
+        1.0,
+        2.0,
+        3.14,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        7.85,
+        8.5,
+        9.25,
+        10.0
+      ],
+      "comparison_added_mass_relative_l2": 0.0010011757566749525,
+      "comparison_damping_relative_l2": 0.001719150567954369,
+      "per_frequency_added_mass_error": [
+        0.0007958831514922511,
+        0.0007985071854755336,
+        0.0007180235134766069,
+        0.0003931925382014401,
+        0.0006020640589380624,
+        0.0010204081544928417,
+        0.0013728752298896522,
+        0.001583269604109986,
+        0.0015703065566401277,
+        0.0013687670262069272,
+        0.001128359715606841,
+        0.0009795799919795965,
+        0.0008728909223766081,
+        0.0008335250519658216,
+        0.0008031330161395358,
+        0.0009685909484707842,
+        0.0012684809444417963
+      ],
+      "per_frequency_damping_error": [
+        0.0009210598913372826,
+        0.001318409184767072,
+        0.002352855242929114,
+        0.0031003278988677345,
+        0.003019608138575638,
+        0.0026035070658494567,
+        0.001846845065691917,
+        0.0010881387832008353,
+        0.0008855525665538321,
+        0.0011612041316886358,
+        0.0013797224974800223,
+        0.0015035623552606516,
+        0.0015620921316869532,
+        0.0016040949379427585,
+        0.0017542784746481693,
+        0.0019375522653420766,
+        0.0021818258606832236
+      ],
+      "added_mass_diagonals": [
+        [
+          0.37987732896612336,
+          1.0462333759465097,
+          14.42727769947541,
+          0.008398258079206892,
+          0.09203523494335568,
+          0.012095257227426347,
+          3.498737154091467,
+          3.5065258788282776,
+          36.97898455154453,
+          0.12655758846732446,
+          0.12640461647874232,
+          0.035232229995469544
+        ],
+        [
+          0.3815138262631168,
+          1.0497079263924634,
+          13.220888687144354,
+          0.008414956204520686,
+          0.09146425658846498,
+          0.012114729324327837,
+          3.516619372791885,
+          3.523510309494698,
+          32.677377346206356,
+          0.1271330341239914,
+          0.1270111862676365,
+          0.035240212567388914
+        ],
+        [
+          0.38909797670266266,
+          1.0645643308161064,
+          12.152180842452522,
+          0.008490707754830054,
+          0.09163973114937958,
+          0.012202928184397256,
+          3.5913974754903615,
+          3.593836317421668,
+          28.530514828905844,
+          0.12944858374905627,
+          0.12948027618791536,
+          0.035351674524375036
+        ],
+        [
+          0.4050285005379165,
+          1.0962170878838433,
+          11.605925711205959,
+          0.008649138487234347,
+          0.09312049204618701,
+          0.012384208786147207,
+          3.7518683534969264,
+          3.7405015124541925,
+          25.878963444769145,
+          0.13425480787014935,
+          0.13475440576993125,
+          0.03552797437717154
+        ],
+        [
+          0.41249510252900445,
+          1.1106320214260594,
+          11.484373230717189,
+          0.008722740641408343,
+          0.09387098183279091,
+          0.012466836711095556,
+          3.8244182532198745,
+          3.805448686884032,
+          25.192321859941,
+          0.13634570774503965,
+          0.13709817039257943,
+          0.03562972436504458
+        ],
+        [
+          0.42483759605422844,
+          1.1348066230395686,
+          11.307179146564435,
+          0.008845836606951112,
+          0.09509877676605405,
+          0.012604448830821294,
+          3.9420427113748073,
+          3.910160400956444,
+          24.253153757517328,
+          0.13968207542917443,
+          0.14085144401910732,
+          0.03578672609258879
+        ],
+        [
+          0.43930454827362375,
+          1.1646902400798138,
+          11.07468801486983,
+          0.008997174974424357,
+          0.09643872788526045,
+          0.012774590244685797,
+          4.07234667773438,
+          4.029391841749779,
+          23.265025252402257,
+          0.14340148090054897,
+          0.1448889404864957,
+          0.03597654408104532
+        ],
+        [
+          0.4549979456854847,
+          1.201543874543449,
+          10.739911420090605,
+          0.009183093843039187,
+          0.09767842022953456,
+          0.01298472348289905,
+          4.196594626084213,
+          4.158669237670864,
+          22.177658998381904,
+          0.1473130630393341,
+          0.14850502723465886,
+          0.036196165111417586
+        ],
+        [
+          0.47021747005014614,
+          1.2472571848327005,
+          10.282353612838785,
+          0.009412558151019039,
+          0.09851752546115172,
+          0.013244556010569737,
+          4.284455310541014,
+          4.293251144631298,
+          20.98078822953148,
+          0.1512193551287997,
+          0.1506212179042212,
+          0.03645265628677305
+        ],
+        [
+          0.4828433297172218,
+          1.3035659411444085,
+          9.724408989116982,
+          0.009693008185697249,
+          0.09867850551120506,
+          0.013563618907068305,
+          4.30448793895314,
+          4.426534313358646,
+          19.70386166808975,
+          0.1548485438375692,
+          0.1501924874337731,
+          0.036751551016606716
+        ],
+        [
+          0.4909101436745308,
+          1.369611588840951,
+          9.11515196823097,
+          0.010017019461738512,
+          0.09798462764904677,
+          0.013949769683384029,
+          4.237355769867011,
+          4.539102421022359,
+          18.387930224751926,
+          0.15746029871604134,
+          0.1466936130698021,
+          0.03710731320699232
+        ],
+        [
+          0.49295858794681546,
+          1.4393094565216178,
+          8.49581842389155,
+          0.010349879343436235,
+          0.09637464020753585,
+          0.014406991859675113,
+          4.0833387205722,
+          4.591159048842098,
+          17.06077810595733,
+          0.15753331477931634,
+          0.14031345534763764,
+          0.03752848258587887
+        ],
+        [
+          0.4884185121845939,
+          1.5016278852055065,
+          7.869383563928577,
+          0.010634774764261784,
+          0.09391895263360872,
+          0.014931107057321067,
+          3.8597332252523686,
+          4.531892621042869,
+          15.734737943962104,
+          0.1531428104840566,
+          0.13183835982511014,
+          0.03803654327333681
+        ],
+        [
+          0.4815995306202104,
+          1.5324518182396434,
+          7.396517227345584,
+          0.010765201080173575,
+          0.09179860032930286,
+          0.015327943814129932,
+          3.677281380825906,
+          4.400590387695744,
+          14.800874157819432,
+          0.14649519032388766,
+          0.12524734036993304,
+          0.03845756041288134
+        ],
+        [
+          0.46229741465428364,
+          1.509821964148205,
+          6.254584881662213,
+          0.010616960983203218,
+          0.08727651117323228,
+          0.016076658444840474,
+          3.324510763083806,
+          3.8820500817255694,
+          12.981641507607751,
+          0.12370661022112996,
+          0.11297997463815822,
+          0.039429978937988504
+        ],
+        [
+          0.42966890333328883,
+          1.1163928658408757,
+          4.329580183861347,
+          0.008713690401483506,
+          0.08145383643683315,
+          0.01678400834885064,
+          2.952780633522716,
+          2.5943746146005333,
+          10.974027035750273,
+          0.07826792551998461,
+          0.10053012982767066,
+          0.04099512542480769
+        ],
+        [
+          0.39179081355770184,
+          0.5943868947732895,
+          3.689899778950655,
+          0.0061106100466939706,
+          0.0755278161976241,
+          0.01681120960554798,
+          2.6336623324225226,
+          1.4794469964793728,
+          10.766619956689626,
+          0.055791007524966636,
+          0.09059775188858721,
+          0.043345234693414586
+        ]
+      ],
+      "damping_eigenvalue_minima": [
+        -1.129175419228226e-05,
+        -2.100544458631927e-05,
+        -2.2990570855842108e-05,
+        -2.704169807057144e-05,
+        -3.006071724535402e-05,
+        -3.56945786051025e-05,
+        -4.327063335140835e-05,
+        -5.3400859555278324e-05,
+        -6.6280713441211e-05,
+        -8.133720222902623e-05,
+        -9.619799411399424e-05,
+        -0.0001060062505863442,
+        -9.658790116444244e-05,
+        -7.209549650657543e-05,
+        -7.071623773276928e-06,
+        6.503558156893737e-06,
+        6.068813687005708e-05
+      ]
+    },
+    "fine_infinite_frequency_no_lid.json": {
+      "status": "comparison_complete",
+      "no_lid_diagonal": [
+        0.13049843760401414,
+        0.46997308088482226,
+        6.4069256194668185,
+        0.006143023738804568,
+        0.06843213821353665,
+        0.006381216453487846,
+        1.829949904122925,
+        1.8310257970436392,
+        14.693804107049578,
+        0.07662091909143255,
+        0.07657780422183696,
+        0.02483693316784274
+      ],
+      "surface_lid_diagonal": [
+        0.13049843818884868,
+        0.46997308293159146,
+        6.406933061387212,
+        0.006143023756868528,
+        0.06843214437239069,
+        0.006381216461596129,
+        1.8299499164707953,
+        1.8310258093420746,
+        14.69382483855182,
+        0.07662091951565846,
+        0.0765778046497024,
+        0.024836933169077608
+      ],
+      "relative_scaled_difference": 1.7374756865249122e-06,
+      "timing": {
+        "green_matrix_s": 4.141008599894121,
+        "factor_and_response_s": 1.1640167001169175
+      }
+    },
+    "medium_panel_quadrature.json": {
+      "status": "diagnostic_only",
+      "level": "medium",
+      "mesh": {
+        "usv": {
+          "hull_faces": 575,
+          "lid_faces": 170,
+          "maximum_hull_radius_m": 0.030646885149798422,
+          "maximum_lid_radius_m": 0.013695777283571704,
+          "cap_refinement": {
+            "original_faces": 382,
+            "refined_faces": 575,
+            "target_cap_radius_m": 0.01,
+            "bisections": 104,
+            "relative_volume_change": 0.0,
+            "relative_surface_area_change": 0.0,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 612,
+          "lid_faces": 296,
+          "maximum_hull_radius_m": 0.022376474622652517,
+          "maximum_lid_radius_m": 0.013611805537837704
+        }
+      },
+      "checks": [
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 5.0,
+          "scaled_damping_norm": 26.776015563770734,
+          "minimum_normalized_eigenvalue": -3.547794928208441e-07,
+          "damping_reciprocity": 0.0043473792390018775,
+          "timing": {
+            "green_matrix_s": 2.5654062000103295,
+            "factor_and_response_s": 0.19472230016253889
+          }
+        },
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 5.910900535264165,
+          "minimum_normalized_eigenvalue": 0.00026599570085926645,
+          "damping_reciprocity": 0.10125076716965957,
+          "timing": {
+            "green_matrix_s": 2.2594763000961393,
+            "factor_and_response_s": 0.1758451999630779
+          }
+        },
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 7.8047649903006215,
+          "minimum_normalized_eigenvalue": -0.39447478424788085,
+          "damping_reciprocity": 0.7437123990746892,
+          "timing": {
+            "green_matrix_s": 2.678602800006047,
+            "factor_and_response_s": 0.17689330014400184
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 5.0,
+          "scaled_damping_norm": 26.780396570472384,
+          "minimum_normalized_eigenvalue": -3.720117133410478e-07,
+          "damping_reciprocity": 0.004344275810198478,
+          "timing": {
+            "green_matrix_s": 7.5534565998241305,
+            "factor_and_response_s": 0.24739140016026795
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 5.991864949931794,
+          "minimum_normalized_eigenvalue": 0.00024275942310775152,
+          "damping_reciprocity": 0.03905398440647025,
+          "timing": {
+            "green_matrix_s": 5.8001854999456555,
+            "factor_and_response_s": 0.17158700013533235
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 8.59162351090606,
+          "minimum_normalized_eigenvalue": -0.5193801195247894,
+          "damping_reciprocity": 0.9626890761233632,
+          "timing": {
+            "green_matrix_s": 3.8274894000496715,
+            "factor_and_response_s": 0.1531000998802483
+          }
+        }
+      ],
+      "differences": [
+        {
+          "omega_rad_s": 5.0,
+          "added_mass_relative_difference": 0.00022821102268894857,
+          "damping_relative_difference": 0.00018487086126219173
+        },
+        {
+          "omega_rad_s": 32.5,
+          "added_mass_relative_difference": 0.006276804927479069,
+          "damping_relative_difference": 0.13946179994247773
+        },
+        {
+          "omega_rad_s": 40.0,
+          "added_mass_relative_difference": 0.0835288306242675,
+          "damping_relative_difference": 1.0509778764274373
+        }
+      ],
+      "elapsed_s": 27.412918200017884,
+      "source_sha256": "667f7130bd90a8a83554819d60e5716cb3cbaf62af843308934ab002981ecc23",
+      "source": "https://capytaine.org/v3.0.0/user_manual/mesh.html#defining-an-integration-quadrature"
+    },
+    "fine_panel_quadrature.json": {
+      "status": "diagnostic_only",
+      "level": "fine",
+      "mesh": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 1456,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.014804493559626845,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "checks": [
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 5.0,
+          "scaled_damping_norm": 26.7511458017503,
+          "minimum_normalized_eigenvalue": -1.551356051016674e-07,
+          "damping_reciprocity": 0.0027558534097280197,
+          "timing": {
+            "green_matrix_s": 11.478315100073814,
+            "factor_and_response_s": 2.0542330997996032
+          }
+        },
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 6.791293693678626,
+          "minimum_normalized_eigenvalue": 0.0002134234045262301,
+          "damping_reciprocity": 0.021391554729693195,
+          "timing": {
+            "green_matrix_s": 10.998284599976614,
+            "factor_and_response_s": 1.8681910000741482
+          }
+        },
+        {
+          "quadrature": "centroid",
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 6.003329023480186,
+          "minimum_normalized_eigenvalue": 0.00016694092424745786,
+          "damping_reciprocity": 0.12063275196258477,
+          "timing": {
+            "green_matrix_s": 8.271420300006866,
+            "factor_and_response_s": 1.76147329993546
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 5.0,
+          "scaled_damping_norm": 26.7528424133924,
+          "minimum_normalized_eigenvalue": -1.5081592080691786e-07,
+          "damping_reciprocity": 0.0027591728621782254,
+          "timing": {
+            "green_matrix_s": 22.187038900097832,
+            "factor_and_response_s": 1.834462400060147
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 6.810915754803791,
+          "minimum_normalized_eigenvalue": 0.00020530446271346266,
+          "damping_reciprocity": 0.031837039578731297,
+          "timing": {
+            "green_matrix_s": 20.43585820007138,
+            "factor_and_response_s": 1.9691572000738233
+          }
+        },
+        {
+          "quadrature": "gauss2",
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 5.5494198590596095,
+          "minimum_normalized_eigenvalue": 0.0001677167957350209,
+          "damping_reciprocity": 0.15144670511505157,
+          "timing": {
+            "green_matrix_s": 18.909999399911612,
+            "factor_and_response_s": 1.8298579000402242
+          }
+        }
+      ],
+      "differences": [
+        {
+          "omega_rad_s": 5.0,
+          "added_mass_relative_difference": 9.858007877076035e-05,
+          "damping_relative_difference": 7.35624277071104e-05
+        },
+        {
+          "omega_rad_s": 32.5,
+          "added_mass_relative_difference": 0.002194240870650057,
+          "damping_relative_difference": 0.07976944313939663
+        },
+        {
+          "omega_rad_s": 40.0,
+          "added_mass_relative_difference": 0.0024125430589202134,
+          "damping_relative_difference": 0.08708394860149081
+        }
+      ],
+      "elapsed_s": 107.4681698998902,
+      "source_sha256": "667f7130bd90a8a83554819d60e5716cb3cbaf62af843308934ab002981ecc23",
+      "source": "https://capytaine.org/v3.0.0/user_manual/mesh.html#defining-an-integration-quadrature"
+    },
+    "source_frequency_sampling.json": {
+      "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+      "status": "sensitivity_screen_complete",
+      "checks": [
+        {
+          "screen": "low_band_0.5_to_0.25",
+          "scaled_impedance_change": 0.003497895115714837,
+          "scaled_rao_change": 0.0042447933788451854,
+          "maximum_validation_frequency_rao_change": 0.006714234078754236,
+          "frequencies": 83
+        },
+        {
+          "screen": "high_band_1.0_to_0.5",
+          "scaled_impedance_change": 0.002554764961983634,
+          "scaled_rao_change": 0.012325125974696833,
+          "maximum_validation_frequency_rao_change": 0.01855667785709667,
+          "frequencies": 77
+        }
+      ],
+      "refinement_boundary_rad_s": 12.0,
+      "all_response_changes_below_project_2_percent_screen": true,
+      "full_BEM_sampling_convergence_established": false,
+      "notes": [
+        "Exact finite-band principal value avoids confounding this test with time and quadrature errors.",
+        "A single refinement comparison does not rule out narrow unsampled high-frequency features.",
+        "Coarser grids are exact subsets of the completed BEM grid; validation forcing, target samples and infinite-frequency mass are identical.",
+        "No tail or mesh gate is altered by this sampling screen."
+      ]
+    },
+    "low_band_mesh_probe.json": {
+      "status": "two_frequency_mesh_probe_only",
+      "checks": [
+        {
+          "omega_rad_s": 5.0,
+          "added_mass_mesh_change": 0.00413945064488296,
+          "damping_mesh_change": 0.005552905723835412,
+          "scaled_admittance_mesh_change": 0.00027117151899189385,
+          "candidate_admittance_error_vs_graded_BEM": 0.0012711557368290628,
+          "FCS_heave_added_mass_mesh_change_kg": 0.0008900918245089429,
+          "FCS_heave_finite_band_mass_residual_kg": -0.08411282428261657
+        },
+        {
+          "omega_rad_s": 7.85,
+          "added_mass_mesh_change": 0.00882691895266757,
+          "damping_mesh_change": 0.012594446637798063,
+          "scaled_admittance_mesh_change": 0.010931446797426542,
+          "candidate_admittance_error_vs_graded_BEM": 0.009708349876300502,
+          "FCS_heave_added_mass_mesh_change_kg": 0.10422727958070332,
+          "FCS_heave_finite_band_mass_residual_kg": 0.019469403883102587
+        }
+      ],
+      "mesh": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 2880,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.016003618940469696,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "notes": [
+        "Full twelve-input admittance is compared; no excitation fit is used.",
+        "The candidate still uses the earlier fine low-band damping; this is an error-source diagnostic, not an accepted corrected model."
+      ]
+    },
+    "fine_complete_lids_spacing0.012.json": {
+      "status": "coverage_probe_only",
+      "mesh": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 1456,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.014804493559626845,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "complete_lids": {
+        "USV": {
+          "waterplane_area_m2": 0.0951705504273597,
+          "lid_area_m2": 0.09517055042735968,
+          "coverage_fraction": 0.9999999999999999,
+          "maximum_lid_radius_m": 0.00869723592225327,
+          "faces": 1176,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.8184285742944746
+        },
+        "FCS": {
+          "waterplane_area_m2": 0.17639999999995631,
+          "lid_area_m2": 0.1763999999999563,
+          "coverage_fraction": 0.9999999999999999,
+          "maximum_lid_radius_m": 0.007075485849041241,
+          "faces": 1960,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.9200949598244613
+        }
+      },
+      "checks": [
+        {
+          "omega_rad_s": 7.85,
+          "scaled_damping_norm": 44.401265682222764,
+          "minimum_normalized_damping_eigenvalue": -1.76980084460352e-08,
+          "damping_reciprocity": 0.004723929135768202,
+          "timing": {
+            "K_assembly_s": 13.81158720003441,
+            "total_s": 30.55431989999488,
+            "retained_matrix_bytes": 649638144,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 15.5,
+          "scaled_damping_norm": 60.99631696794023,
+          "minimum_normalized_damping_eigenvalue": 1.8267520675475496e-05,
+          "damping_reciprocity": 0.01464390770023808,
+          "timing": {
+            "K_assembly_s": 13.531993200071156,
+            "total_s": 33.97814780008048,
+            "retained_matrix_bytes": 649638144,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 9.771414197624722,
+          "minimum_normalized_damping_eigenvalue": 0.00013337705668836102,
+          "damping_reciprocity": 0.11213246720037418,
+          "timing": {
+            "K_assembly_s": 16.52684809989296,
+            "total_s": 35.838435699930415,
+            "retained_matrix_bytes": 649638144,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 7.4747751033748075,
+          "minimum_normalized_damping_eigenvalue": 0.00012365229995558953,
+          "damping_reciprocity": 0.033244527758113714,
+          "timing": {
+            "K_assembly_s": 13.92062780004926,
+            "total_s": 32.44251450011507,
+            "retained_matrix_bytes": 649638144,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": "infinity",
+          "scaled_damping_norm": 0.0,
+          "minimum_normalized_damping_eigenvalue": 0.0,
+          "damping_reciprocity": 0.0,
+          "timing": {
+            "K_assembly_s": 8.703551099868491,
+            "total_s": 21.20175620005466,
+            "retained_matrix_bytes": 649638144,
+            "block_size": 256
+          }
+        }
+      ],
+      "elapsed_s": 154.71346089988947,
+      "hull_geometry_changed": false,
+      "spacing_m": 0.012,
+      "blocked_solver": true,
+      "source": "https://capytaine.org/v3.0.0/user_manual/body.html#lid-mesh"
+    },
+    "graded_complete_lids_spacing0.012.json": {
+      "status": "coverage_probe_only",
+      "mesh": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 2880,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.016003618940469696,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "complete_lids": {
+        "USV": {
+          "waterplane_area_m2": 0.0951705504273597,
+          "lid_area_m2": 0.09517055042735968,
+          "coverage_fraction": 0.9999999999999999,
+          "maximum_lid_radius_m": 0.00869723592225327,
+          "faces": 1176,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.8184285742944746
+        },
+        "FCS": {
+          "waterplane_area_m2": 0.17639999999995626,
+          "lid_area_m2": 0.17639999999995626,
+          "coverage_fraction": 1.0,
+          "maximum_lid_radius_m": 0.007972609359549916,
+          "faces": 1400,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.9200949598244617
+        }
+      },
+      "checks": [
+        {
+          "omega_rad_s": 7.85,
+          "scaled_damping_norm": 44.534263533317336,
+          "minimum_normalized_damping_eigenvalue": -2.201941409727354e-08,
+          "damping_reciprocity": 0.004965957669641062,
+          "timing": {
+            "K_assembly_s": 22.380770199932158,
+            "total_s": 50.756973000010476,
+            "retained_matrix_bytes": 837755136,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 15.5,
+          "scaled_damping_norm": 58.84125015194135,
+          "minimum_normalized_damping_eigenvalue": 1.929160324281592e-05,
+          "damping_reciprocity": 0.014312606774407119,
+          "timing": {
+            "K_assembly_s": 25.44799689995125,
+            "total_s": 62.90047989995219,
+            "retained_matrix_bytes": 837755136,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 8.078114658469524,
+          "minimum_normalized_damping_eigenvalue": 0.00016869701238054729,
+          "damping_reciprocity": 0.02280368666290565,
+          "timing": {
+            "K_assembly_s": 28.91125910007395,
+            "total_s": 61.87949620001018,
+            "retained_matrix_bytes": 837755136,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 4.954909408705587,
+          "minimum_normalized_damping_eigenvalue": 0.00018622136043068278,
+          "damping_reciprocity": 0.025781000166504274,
+          "timing": {
+            "K_assembly_s": 20.78869410022162,
+            "total_s": 48.85542280017398,
+            "retained_matrix_bytes": 837755136,
+            "block_size": 256
+          }
+        },
+        {
+          "omega_rad_s": "infinity",
+          "scaled_damping_norm": 0.0,
+          "minimum_normalized_damping_eigenvalue": 0.0,
+          "damping_reciprocity": 0.0,
+          "timing": {
+            "K_assembly_s": 12.896627299953252,
+            "total_s": 28.31796110002324,
+            "retained_matrix_bytes": 837755136,
+            "block_size": 256
+          }
+        }
+      ],
+      "elapsed_s": 253.94608639995568,
+      "hull_geometry_changed": false,
+      "spacing_m": 0.012,
+      "blocked_solver": true,
+      "source": "https://capytaine.org/v3.0.0/user_manual/body.html#lid-mesh"
+    },
+    "medium_complete_lids_spacing0.024.json": {
+      "status": "coverage_probe_only",
+      "mesh": {
+        "usv": {
+          "hull_faces": 575,
+          "lid_faces": 170,
+          "maximum_hull_radius_m": 0.030646885149798422,
+          "maximum_lid_radius_m": 0.013695777283571704,
+          "cap_refinement": {
+            "original_faces": 382,
+            "refined_faces": 575,
+            "target_cap_radius_m": 0.01,
+            "bisections": 104,
+            "relative_volume_change": 0.0,
+            "relative_surface_area_change": 0.0,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 612,
+          "lid_faces": 296,
+          "maximum_hull_radius_m": 0.022376474622652517,
+          "maximum_lid_radius_m": 0.013611805537837704
+        }
+      },
+      "complete_lids": {
+        "USV": {
+          "waterplane_area_m2": 0.09501232201549856,
+          "lid_area_m2": 0.09501232201549853,
+          "coverage_fraction": 0.9999999999999997,
+          "maximum_lid_radius_m": 0.015633861816600102,
+          "faces": 330,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.6708693154995949
+        },
+        "FCS": {
+          "waterplane_area_m2": 0.17639999999995626,
+          "lid_area_m2": 0.1763999999999563,
+          "coverage_fraction": 1.0000000000000002,
+          "maximum_lid_radius_m": 0.016499158227919794,
+          "faces": 324,
+          "boundary": "Exact piecewise-linear baseline hull waterline; full coverage",
+          "automatic_lid_coverage_fraction": 0.6218055555554017
+        }
+      },
+      "checks": [
+        {
+          "omega_rad_s": 5.0,
+          "scaled_damping_norm": 26.576062639320966,
+          "minimum_normalized_damping_eigenvalue": -3.50282264058001e-07,
+          "damping_reciprocity": 0.0042835200122090305,
+          "timing": {
+            "green_matrix_s": 3.5558623000979424,
+            "factor_and_response_s": 0.28506739996373653
+          }
+        },
+        {
+          "omega_rad_s": 15.5,
+          "scaled_damping_norm": 61.573394672079594,
+          "minimum_normalized_damping_eigenvalue": 1.8893417789736943e-05,
+          "damping_reciprocity": 0.024150687310294256,
+          "timing": {
+            "green_matrix_s": 3.068869899958372,
+            "factor_and_response_s": 0.23928500013425946
+          }
+        },
+        {
+          "omega_rad_s": 32.5,
+          "scaled_damping_norm": 7.7923780944360574,
+          "minimum_normalized_damping_eigenvalue": 0.00012909450659141797,
+          "damping_reciprocity": 0.034427216995125215,
+          "timing": {
+            "green_matrix_s": 3.411312700016424,
+            "factor_and_response_s": 0.2393162997905165
+          }
+        },
+        {
+          "omega_rad_s": 40.0,
+          "scaled_damping_norm": 4.038493071577738,
+          "minimum_normalized_damping_eigenvalue": -0.0044781320098242474,
+          "damping_reciprocity": 0.4323266159595864,
+          "timing": {
+            "green_matrix_s": 2.9312909999862313,
+            "factor_and_response_s": 0.2370684000197798
+          }
+        }
+      ],
+      "elapsed_s": 14.194002800155431,
+      "hull_geometry_changed": false,
+      "spacing_m": 0.024,
+      "blocked_solver": false,
+      "source": "https://capytaine.org/v3.0.0/user_manual/body.html#lid-mesh"
+    },
+    "native_finite_depth_randomness": [
+      {
+        "lid": "none",
+        "controlled_seeds": [
+          1301,
+          1302
+        ],
+        "scaled_infinite_frequency_mass_difference": 0.0002690336354834622
+      },
+      {
+        "lid": "minus0p001",
+        "controlled_seeds": [
+          1301,
+          1302
+        ],
+        "scaled_infinite_frequency_mass_difference": 0.008111015508715255
+      },
+      {
+        "lid": "0p0",
+        "controlled_seeds": [
+          1301,
+          1302
+        ],
+        "scaled_infinite_frequency_mass_difference": 0.0003703996041185013
+      }
+    ]
+  },
+  "physical_time_step_study": {
+    "case": "fine_w40_dw0.5_tol1e-08_accurate_caps_matrix",
+    "omega_rad_s": 7.85,
+    "heading_deg": 90.0,
+    "duration_periods": 40,
+    "checks": [
+      {
+        "dt_s": 0.02,
+        "error_vs_continuous_kernel_frequency_model": 0.03535274634158979,
+        "error_vs_BEM_frequency_model": 0.045916322030465355
+      },
+      {
+        "dt_s": 0.01,
+        "error_vs_continuous_kernel_frequency_model": 0.008901058083910505,
+        "error_vs_BEM_frequency_model": 0.029152442823180708
+      },
+      {
+        "dt_s": 0.005,
+        "error_vs_continuous_kernel_frequency_model": 0.0024065687219203937,
+        "error_vs_BEM_frequency_model": 0.02743422145778905
+      }
+    ],
+    "note": "Both errors are retained: a converged integrator does not establish a converged BEM spectrum."
+  },
+  "source_grid_count": 105,
+  "source_files_sha256": {
+    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025.npz": "6ca8611d2fca57edf04bd4f5c022f53ca0ee43865e1c400f5512473af9eb31cd",
+    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025_excitation.npz": "a38f7a70cc2be8e43a69fa4bd18f3eed4315d0034a6669f14b1e4cb5888d68f7",
+    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025_assessment.json": "b606348af963af9e32dd0d67e6284b999d8c9a1e87d04908ea907e6fd7e061e2"
+  },
+  "plot_data_sha256": "fde264cc39f726e5f0e6ffb56841595c79c78a2d2feb168866e609173a4fbc4f",
+  "coefficient_MAT_sha256": "4968e4be30885a839fa236baa139423a426406d02f02c693c0787c692abab911",
+  "experimental_validation": false
+}

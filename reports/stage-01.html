@@ -15,23 +15,117 @@ details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer
 @media(max-width:600px){header,main,footer{padding:18px 16px}.panel{padding:16px}.figures{grid-template-columns:1fr}th,td{padding:8px}}
 @media print{:root{color-scheme:light}body{background:white;color:#111}.panel{background:white;border-color:#aaa}a{color:#174f6a}figure{break-inside:avoid}details{display:block}nav,.downloads{display:none}}
 </style></head><body>
-<header><nav aria-label="Stage report navigation"><a href="../index.html">Simulation overview</a><a href="index.html">Workflow progress</a><a href="stage-00.html">Stage 0 audit</a><a href="stage-01.html">Stage 1 hydrodynamics</a></nav><p class="eyebrow">FCS-USV ROBOTIC ARM CHARGING · 06 DECEMBER 2026</p><h1>Stage 1 · Radiation-memory reference</h1><span class="status">Integrator verified; physical spectrum not accepted</span></header><main><section class="panel"><h2>Problem addressed</h2><p>Arbitrary arm and contact loads require radiation memory. The previous fixed-frequency model and rejected exponential fit do not establish a broadband time-domain solver.</p></section><section class="panel"><h2>Methods and sources</h2><div class="table-wrap"><table><thead><tr><th>Problem</th><th>Source and method</th><th>Implementation / adaptation</th></tr></thead><tbody><tr><td>Radiation memory</td><td><a href="https://wec-sim.github.io/WEC-Sim/main/theory/theory.html#convolution-integral-formulation">Cummins formulation, as documented in WEC-Sim Theory Manual</a>.</td><td>Integrate the complete 12×12 damping spectrum; retain independently computed infinite-frequency added mass.</td></tr><tr><td>Time integration</td><td><a href="https://doi.org/10.1061/JMCEA3.0000098">Newmark (1959), <i>A Method of Computation for Structural Dynamics</i></a>.</td><td>Average-acceleration update plus trapezoidal history; verify against an independent exponential-memory ODE.</td></tr><tr><td>Suspected internal resonances</td><td><a href="https://capytaine.org/stable/user_manual/body.html#lid">Capytaine documentation, numerical lid method</a>.</td><td>Repeat two-body radiation with a numerical lid on each hull; compare medium and fine meshes.</td></tr></tbody></table></div></section><section class="panel"><h2>Implementation</h2><p>The reference keeps all cross-body matrices and zero prehistory. No symmetrisation or eigenvalue clipping is applied. Separate runs vary the frequency cutoff, quadrature, memory duration and time step.</p></section><section class="panel"><h2>Key results</h2><p>The independent 12DOF check converges at order 1.998; its finest error is 0.0504%. Archived-spectrum RAO reconstruction differs by 5.57%. Numerical lids remove large negative-damping anomalies at the sampled suspect frequencies. However, two 161-frequency lid spectra to 40 rad/s still show a 57.7% damping mesh difference and 14.8% fine-mesh probe RAO reconstruction error.</p></section><div class="figures"><figure><img src="assets/stage01_numerical_convergence.png" alt="Independent exponential-memory reference: the direct-convolution integration shows second-order time-step convergence."><figcaption>Independent exponential-memory reference: the direct-convolution integration shows second-order time-step convergence.</figcaption><p class="downloads"><a href="assets/stage01_numerical_convergence.pdf">PDF</a> · <a href="assets/stage01_numerical_convergence.svg">SVG</a> · <a href="assets/stage01_numerical_convergence.eps">EPS</a></p></figure><figure><img src="assets/stage01_physical_reconstruction.png" alt="Radiation-representation error at each frequency, using all body DOFs and headings. Each reconstruction is compared with its own BEM matrices under a common historical excitation probe. The 2% line denotes the project aggregate target, not a universal standard."><figcaption>Radiation-representation error at each frequency, using all body DOFs and headings. Each reconstruction is compared with its own BEM matrices under a common historical excitation probe. The 2% line denotes the project aggregate target, not a universal standard.</figcaption><p class="downloads"><a href="assets/stage01_physical_reconstruction.pdf">PDF</a> · <a href="assets/stage01_physical_reconstruction.svg">SVG</a> · <a href="assets/stage01_physical_reconstruction.eps">EPS</a></p></figure><figure><img src="assets/stage01_lid_diagnostic.png" alt="Sampled passivity diagnostic under a work-conjugate 0.6 m coordinate scaling. Markers show only computed frequencies; no between-sample passivity claim is made."><figcaption>Sampled passivity diagnostic under a work-conjugate 0.6 m coordinate scaling. Markers show only computed frequencies; no between-sample passivity claim is made.</figcaption><p class="downloads"><a href="assets/stage01_lid_diagnostic.pdf">PDF</a> · <a href="assets/stage01_lid_diagnostic.svg">SVG</a> · <a href="assets/stage01_lid_diagnostic.eps">EPS</a></p></figure></div><section class="panel"><h2>Checks and limitations</h2><p>The physical solver remains unaccepted. Mesh refinement and a converged high-frequency tail are required. A shared historical excitation probe does not validate new wave forcing. Experimental evidence and mechanical coupling remain pending.</p><details><summary>Acceptance results, source locations and reproducibility</summary><p><a href="data/stage-01-memory.json">Archived-spectrum assessment</a> · <a href="data/stage-01-convergence.csv">Convergence data</a> · <a href="data/stage-01-plot-data.mat">Figure data</a></p><p>Implementation entry points: <code>convolution_reference.py</code>, <code>check_radiation_memory.py</code>, <code>run_lid_diagnostic.py</code> and <code>assess_lid_spectra.py</code>. Source spectrum, kernels, new BEM arrays and solver warnings remain in <code>00_Workflow/stage_01/</code>.</p><pre>{
-  &quot;scaled_radiation_impedance_relative_l2_max&quot;: 0.02,
-  &quot;scaled_rao_relative_l2_max&quot;: 0.02,
-  &quot;negative_damping_eigenvalue_relative_tolerance&quot;: 0.001,
-  &quot;tail_damping_norm_fraction_max&quot;: 0.01
-}</pre><h3>Extended lid spectra</h3><p>Complete medium and fine radiation spectra were computed to 40 rad/s. The acceptance assessment is retained below; historical excitation is a shared diagnostic probe.</p><p><a href="data/stage-01-lid-assessment.json">Full assessment and gate results</a></p><pre>{
-  &quot;mesh_comparison&quot;: {
-    &quot;full_band_scaled_added_mass_relative_l2&quot;: 0.16400080630857813,
-    &quot;full_band_scaled_radiation_damping_relative_l2&quot;: 0.57689706299697,
-    &quot;infinite_added_mass_relative_l2&quot;: 0.31154275794976294,
-    &quot;docking_band_probe_rao_relative_l2&quot;: 0.022234873190452226
-  },
-  &quot;gates&quot;: {
-    &quot;radiation_impedance_error_below_2_percent&quot;: false,
-    &quot;rao_representation_error_below_2_percent&quot;: false,
-    &quot;full_band_damping_mesh_change_below_2_percent&quot;: false,
-    &quot;tail_below_1_percent&quot;: false,
-    &quot;excitation_consistently_recomputed&quot;: false
-  }
-}</pre><h3>Figure provenance</h3><p>Parameters were extracted from the actual project manuscript Figure 15 and its MATLAB source: Times New Roman, 8.5 pt ticks, 9 pt labels, 6.25 pt legend, 8.6 × 6.6 cm nominal canvas, original RGB palette and 600 dpi PNG. The reference page and all report figures were visually inspected. MATLAB failed before execution while loading its settings plugin; current exports use the documented Python fallback. Exact MATLAB rendering and native .fig outputs remain unverified. Native helpers, regeneration code, data and vector exports are retained.</p></details></section></main><footer>Model-scale SI units. Implemented, numerically verified and experimentally validated are separate evidence states. These reports do not define an operational capture or safety envelope.</footer></body></html>
+<header><nav aria-label="Stage report navigation"><a href="../index.html">Simulation overview</a><a href="index.html">Workflow progress</a><a href="stage-00.html">Stage 0 audit</a><a href="stage-01.html">Stage 1 hydrodynamics</a></nav><p class="eyebrow">FCS-USV ROBOTIC ARM CHARGING · 06 DECEMBER 2026</p><h1>Stage 1 · Radiation-memory reference</h1><span class="status">Integrator verified; physical spectrum not accepted</span></header><main><section class="panel"><h2>Problem addressed</h2><p>Arbitrary arm and contact loads require radiation memory. The previous fixed-frequency model and rejected exponential fit do not establish a broadband time-domain solver.</p></section><section class="panel"><h2>Methods and sources</h2><div class="table-wrap"><table><thead><tr><th>Problem</th><th>Source and method</th><th>Implementation / adaptation</th></tr></thead><tbody><tr><td>Radiation memory</td><td><a href="https://wec-sim.github.io/WEC-Sim/main/theory/theory.html#convolution-integral-formulation">WEC-Sim Theory Manual, Cummins formulation</a>.</td><td>Full-matrix cosine transform and causal direct convolution; independently computed infinite-frequency added mass.</td></tr><tr><td>Time integration</td><td><a href="https://doi.org/10.1061/JMCEA3.0000098">Newmark (1959), <i>A Method of Computation for Structural Dynamics</i></a>.</td><td>Average acceleration and trapezoidal history, checked against an independent memory-state ODE.</td></tr><tr><td>BEM accuracy</td><td>Capytaine developers (v3.0), <a href="https://capytaine.org/v3.0.0/theory_manual/fin_depth_green_function.html">finite-depth Green function</a> and <a href="https://capytaine.org/v3.0.0/user_manual/body.html#lid-mesh">numerical lids</a>.</td><td>Deterministic scalar approximation; surface lids, conforming end-cap subdivision and waterline mesh refinement.</td></tr></tbody></table></div></section><section class="panel"><h2>Implementation</h2><p>The candidate retains every 12×12 cross-body term and zero prehistory. Wave forces use matching meshes. Damping is neither symmetrised nor eigenvalue-clipped.</p></section><section class="panel"><h2>Key results</h2><p>The independent integrator retains second-order convergence. The latest spectrum gives 1.02% impedance and 2.03% RAO reconstruction error. A causal beam-wave run at 7.85 rad/s gives 2.81% complex-response error with a 5 ms step.</p></section><div class="figures"><figure><img src="assets/stage01_numerical_convergence.png" alt="Independent exponential-memory benchmark: the full-matrix direct-convolution integrator converges at second order."><figcaption>Independent exponential-memory benchmark: the full-matrix direct-convolution integrator converges at second order.</figcaption><p class="downloads"><a href="assets/stage01_numerical_convergence.pdf">PDF</a> · <a href="assets/stage01_numerical_convergence.svg">SVG</a> · <a href="assets/stage01_numerical_convergence.eps">EPS</a></p></figure><figure><img src="assets/stage01_physical_reconstruction.png" alt="RAO representation error over all 12 DOFs and 12 headings at each validation frequency. Each curve uses its own BEM reference. The corrected candidate uses recomputed, matching-mesh wave forces. The 2% line is the project aggregate target, not a per-frequency acceptance claim."><figcaption>RAO representation error over all 12 DOFs and 12 headings at each validation frequency. Each curve uses its own BEM reference. The corrected candidate uses recomputed, matching-mesh wave forces. The 2% line is the project aggregate target, not a per-frequency acceptance claim.</figcaption><p class="downloads"><a href="assets/stage01_physical_reconstruction.pdf">PDF</a> · <a href="assets/stage01_physical_reconstruction.svg">SVG</a> · <a href="assets/stage01_physical_reconstruction.eps">EPS</a></p></figure><figure><img src="assets/stage01_mesh_spectrum.png" alt="High-frequency damping for the same hull geometry, body arrangement and CG references. Waterline mesh refinement still changes the spectrum; frequency coverage and sampled passivity alone do not establish convergence."><figcaption>High-frequency damping for the same hull geometry, body arrangement and CG references. Waterline mesh refinement still changes the spectrum; frequency coverage and sampled passivity alone do not establish convergence.</figcaption><p class="downloads"><a href="assets/stage01_mesh_spectrum.pdf">PDF</a> · <a href="assets/stage01_mesh_spectrum.svg">SVG</a> · <a href="assets/stage01_mesh_spectrum.eps">EPS</a></p></figure></div><section class="panel"><h2>Checks and limitations</h2><p>Stage 1 remains unaccepted: high-frequency mesh, frequency sampling and tail convergence are unresolved. Symmetric-damping screens and bounded free response do not establish complete passivity or experimental validation.</p><details><summary>Convergence evidence, complete matrices, logs and figure provenance</summary><p><a href="data/stage-01-followup.json">Current assessment, checks and source hashes</a> · <a href="data/stage-01-hydrodynamics.mat">Complete candidate A/B/A∞, excitation and body matrices (MAT)</a> · <a href="data/stage-01-plot-data.mat">Figure data (MAT)</a></p><p>Scientific run logs: <a href="data/stage-01-fine-spectrum.log">fine spectrum</a> · <a href="data/stage-01-low-band-refinement.log">low band refinement</a> · <a href="data/stage-01-graded-high-band.log">graded high band</a> · <a href="data/stage-01-panel-quadrature.log">panel quadrature</a> · <a href="data/stage-01-uniform-graded-spectrum.log">uniform graded spectrum</a> · <a href="data/stage-01-complete-lid-fine.log">complete lid fine</a> · <a href="data/stage-01-complete-lid-graded.log">complete lid graded</a></p><h3>Current convergence investigation</h3><p>The internal scalar Green-function expansion is deterministic and checked independently; it is not a fitted radiation-memory model. A separate FinGreen3D comparison at 17 validation frequencies differs by 0.100% in added mass and 0.172% in damping. FinGreen3D follows Liu et al. (2018), <i>A reliable open-source package for performance evaluation of floating renewable energy systems in coastal and offshore regions</i>, as cited in the <a href="https://capytaine.org/v3.0.0/user_manual/resolution.html#green-function">Capytaine Green-function documentation</a>. The shared matrix solver and its memory-bounded variant match native Capytaine results to roundoff. The original USV end-cap fans were found not to shrink with nominal mesh level; conforming subdivision preserves hull area and volume.</p><p>The current data contain 105 finite frequencies, an independent infinite-frequency solve and matching excitation at all 17 validation frequencies and 12 headings. Below the first point, damping is continued linearly to zero; above 40 rad/s it is set to zero. These are explicit candidate assumptions. A single waterline-graded mesh is used throughout the radiation spectrum, at infinite frequency and for wave excitation.</p><p>An exact piecewise-linear principal-value check separates spectral inconsistency from time-memory and quadrature errors. No empirical tail correction is applied.</p><p>The energy screen also evaluates the Hermitian part of the complete impedance B + iωA, retaining numerical reciprocity residuals. Checking the symmetric part of B alone would assume reciprocal added mass. This screen is frequency-sampled and does not certify a continuous positive-real model.</p><p>Some diagonal added-mass residuals remain negative. A positive diagonal damping tail above the cutoff alone cannot remove those residuals.</p><h3>Complete-mesh comparison</h3><p>Both meshes use freshly computed, matching wave excitation. These changes are separate from radiation-representation error within a mesh.</p><pre>{
+  &quot;coefficient_checks&quot;: [
+    {
+      &quot;quantity&quot;: &quot;added_mass&quot;,
+      &quot;full_band_scaled_change&quot;: 0.010159902226750697,
+      &quot;band_10_to_40_scaled_change&quot;: 0.01600744461544288,
+      &quot;at_40_rad_s_scaled_change&quot;: 0.018532172076004463
+    },
+    {
+      &quot;quantity&quot;: &quot;radiation_damping&quot;,
+      &quot;full_band_scaled_change&quot;: 0.04333090600403888,
+      &quot;band_10_to_40_scaled_change&quot;: 0.06874746983628395,
+      &quot;at_40_rad_s_scaled_change&quot;: 0.30050341565065447
+    }
+  ],
+  &quot;infinite_frequency_mass_change&quot;: 0.002057407155969751,
+  &quot;wave_rao_mesh_change&quot;: 0.015586527074441298,
+  &quot;per_frequency_wave_rao_change&quot;: [
+    2.7028092529218682e-05,
+    5.66060648167101e-05,
+    0.00015941980558132251,
+    0.000570525177594634,
+    0.000844158420201964,
+    0.0013998021943284339,
+    0.002187129936555688,
+    0.003167920405941109,
+    0.004230349864006697,
+    0.0052796505355217046,
+    0.006584682094569965,
+    0.009246423163330702,
+    0.016783310337567612,
+    0.02521397998112637,
+    0.017185048078119873,
+    0.013784670493476377,
+    0.01928438102291515
+  ],
+  &quot;per_frequency_twelve_input_admittance_change&quot;: [
+    0.00013641121831440756,
+    0.00013720007674737826,
+    0.00014047726415968316,
+    0.00014932435547132755,
+    0.0001553348673208368,
+    0.0001705714198806997,
+    0.00020292248005435547,
+    0.00027117151899189385,
+    0.00041168350908514094,
+    0.0006995142850921955,
+    0.0013249241738985751,
+    0.0028817721796729006,
+    0.007276767828997482,
+    0.01093144679742654,
+    0.003068750237041527,
+    0.0034651426379584487,
+    0.004380827707262241
+  ],
+  &quot;validation_omega_rad_s&quot;: [
+    0.5,
+    1.0,
+    2.0,
+    3.14,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    7.85,
+    8.5,
+    9.25,
+    10.0
+  ],
+  &quot;note&quot;: &quot;Matching radiation and excitation on each complete mesh; no symmetry correction or fitted coefficients.&quot;
+}</pre><h3>Numerical-lid coverage</h3><p>Automatically generated lids do not cover the complete interior waterplane. On the fine hull, coverage is approximately 82% for the USV and 92% for the FCS. Exact strip lids were built from the original hull waterline, with full area coverage and downward normals. Their sparse comparisons isolate coverage from hull geometry; they do not constitute an accepted replacement spectrum. Complete-lid point results, panel sizes and reciprocity checks are included in the current assessment download.</p><h3>BEM frequency-sampling screen</h3><p>Transform quadrature is held separate from source sampling. Exact subsets of the computed grid retain the same validation samples, excitation and infinite-frequency matrix.</p><pre>{
+  &quot;case&quot;: &quot;graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025&quot;,
+  &quot;status&quot;: &quot;sensitivity_screen_complete&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;screen&quot;: &quot;low_band_0.5_to_0.25&quot;,
+      &quot;scaled_impedance_change&quot;: 0.003497895115714837,
+      &quot;scaled_rao_change&quot;: 0.0042447933788451854,
+      &quot;maximum_validation_frequency_rao_change&quot;: 0.006714234078754236,
+      &quot;frequencies&quot;: 83
+    },
+    {
+      &quot;screen&quot;: &quot;high_band_1.0_to_0.5&quot;,
+      &quot;scaled_impedance_change&quot;: 0.002554764961983634,
+      &quot;scaled_rao_change&quot;: 0.012325125974696833,
+      &quot;maximum_validation_frequency_rao_change&quot;: 0.01855667785709667,
+      &quot;frequencies&quot;: 77
+    }
+  ],
+  &quot;refinement_boundary_rad_s&quot;: 12.0,
+  &quot;all_response_changes_below_project_2_percent_screen&quot;: true,
+  &quot;full_BEM_sampling_convergence_established&quot;: false,
+  &quot;notes&quot;: [
+    &quot;Exact finite-band principal value avoids confounding this test with time and quadrature errors.&quot;,
+    &quot;A single refinement comparison does not rule out narrow unsampled high-frequency features.&quot;,
+    &quot;Coarser grids are exact subsets of the completed BEM grid; validation forcing, target samples and infinite-frequency mass are identical.&quot;,
+    &quot;No tail or mesh gate is altered by this sampling screen.&quot;
+  ]
+}</pre><div class="table-wrap"><table><thead><tr><th>Frequency [rad/s]</th><th>Heading [deg]</th><th>Step [ms]</th><th>Complex RAO error</th><th>Largest relevant phase error [deg]</th></tr></thead><tbody><tr><td>5</td><td>0</td><td>5</td><td>0.460%</td><td>0.272</td></tr><tr><td>7.85</td><td>90</td><td>5</td><td>2.806%</td><td>1.856</td></tr></tbody></table></div><pre>{
+  &quot;radiation_impedance_error_below_2_percent&quot;: true,
+  &quot;rao_error_below_2_percent&quot;: false,
+  &quot;symmetric_damping_screen_within_1e_minus3&quot;: true,
+  &quot;complete_radiation_impedance_screen_within_1e_minus3&quot;: true,
+  &quot;tail_damping_below_1_percent&quot;: false,
+  &quot;free_response_energy_bounded_within_1_percent&quot;: true,
+  &quot;regular_wave_complex_error_below_2_percent&quot;: false,
+  &quot;coupled_mesh_convergence_established&quot;: false,
+  &quot;BEM_frequency_sampling_convergence_established&quot;: false
+}</pre><p>Regeneration: <code>run_convergent_radiation.py</code>, <code>assemble_refined_band.py</code>, <code>assess_convergent_candidate.py</code>, <code>causality_diagnostic.py</code> and <code>generate_followup_figures.py</code>. Full source and intermediate arrays remain in the research workspace.</p><h3>Earlier trials</h3><p>The original archived spectrum, sparse lid probes and earlier submerged-lid spectra remain retained as unsuccessful trials: <a href="data/stage-01-memory.json">archived-spectrum assessment</a>, <a href="data/stage-01-lid-assessment.json">earlier lid-spectrum assessment</a>, <a href="data/stage-01-convergence.csv">independent integration check</a>.</p><h3>Figure provenance</h3><p>Parameters were extracted from the actual project manuscript Figure 15 and its MATLAB source: Times New Roman, 8.5 pt ticks, 9 pt labels, 6.25 pt legend, 8.6 × 6.6 cm nominal canvas, original RGB palette and 600 dpi PNG. The reference page and all report figures were visually inspected. MATLAB failed before execution while loading its settings plugin; current exports use the documented Python fallback. Exact MATLAB rendering and native .fig outputs remain unverified. Native helpers, regeneration code, data and vector exports are retained.</p></details></section></main><footer>Model-scale SI units. Implemented, numerically verified and experimentally validated are separate evidence states. These reports do not define an operational capture or safety envelope.</footer></body></html>

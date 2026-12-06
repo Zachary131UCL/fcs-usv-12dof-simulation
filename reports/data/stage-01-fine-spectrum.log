@@ -1,0 +1,676 @@
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 8/84 frequencies, elapsed 99.6s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 16/84 frequencies, elapsed 182.9s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 24/84 frequencies, elapsed 261.5s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 32/84 frequencies, elapsed 345.6s
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 40/84 frequencies, elapsed 430.4s
+[22:37:47] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=20.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.2 m (omega=20.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.8).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:37:58] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=20.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=20.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.7).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:38:08] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=21.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=21.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.7).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:38:19] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=21.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=21.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.7).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:38:29] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=22.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=22.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.6).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:38:39] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=22.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=22.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.6).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 48/84 frequencies, elapsed 513.1s
+[22:38:49] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=23.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=23.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.015 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=23.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=23.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.6).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:38:59] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=23.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=23.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.014 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=23.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=23.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.6).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:39:11] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=24.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=24.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.013 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=24.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=24.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.5).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:39:22] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=24.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=24.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.013 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=24.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=24.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.5).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:39:33] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=25.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=25.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.012 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=25.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=25.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.5).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:39:43] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=25.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=25.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.012 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=25.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=25.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.5).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:39:53] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=26.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=26.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.011 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=26.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=26.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.5).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:40:03] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=26.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=26.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.011 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=26.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=26.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 56/84 frequencies, elapsed 597.7s
+[22:40:13] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=27.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=27.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.011 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=27.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=27.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:40:25] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=27.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=27.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.010 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=27.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=27.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:40:34] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=28.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=28.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.010 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=28.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=28.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:40:44] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=28.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=28.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.009 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=28.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=28.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:40:55] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=29.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=29.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.009 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=29.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=29.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:41:04] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=29.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=29.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.009 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=29.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=29.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.4).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:41:13] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=30.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=30.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.009 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=30.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=30.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:41:23] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=30.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=30.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.008 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=30.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=30.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 64/84 frequencies, elapsed 677.2s
+[22:41:33] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=31.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=31.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.008 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=31.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=31.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:41:44] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=31.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=31.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.008 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=31.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=31.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:00] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=32.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.008 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=32.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:13] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=32.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=32.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=32.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:24] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=33.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=33.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=33.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=33.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:35] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=33.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=33.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=33.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=33.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:46] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=34.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=34.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.007 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=34.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=34.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:42:57] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=34.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=34.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=34.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=34.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 72/84 frequencies, elapsed 772.8s
+[22:43:08] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=35.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=35.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=35.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=35.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.3).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:43:19] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=35.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=35.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=35.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=35.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:43:30] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=36.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=36.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=36.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=36.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:43:40] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=36.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=36.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=36.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=36.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:43:51] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=37.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=37.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.006 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=37.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=37.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:44:01] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=37.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=37.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=37.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=37.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:44:12] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=38.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=38.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=38.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=38.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:44:22] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=38.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=38.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=38.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=38.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 80/84 frequencies, elapsed 856.4s
+[22:44:32] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=39.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=39.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=39.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=39.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:44:43] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=39.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=39.5.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=39.500, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=39.5).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:44:53] WARNING  Mesh resolution for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    The resolution of the mesh or lid_mesh of body
+                    Multibody(..., name=USV_FCS) might be insufficient for
+                    omega=40.0.
+                    This warning appears because the largest panel of the mesh
+                    or lid_mesh has radius (0.020 m) > wavelength/8 (0.005 m).
+           WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=40.000, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.0 m (omega=40.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.2).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+[22:45:03] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=inf, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0��1.0 m (omega=�ޡ�1.0).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0��5.0).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+fine_w40_dw0.5_tol1e-08_accurate_caps_matrix: checkpoint 84/84 frequencies, elapsed 893.5s
+{
+  "case": "fine_w40_dw0.5_tol1e-08_accurate_caps_matrix",
+  "elapsed_s": 1105.8362304000184,
+  "minimum_scaled_damping_eigenvalue_over_norm": -1.6584112748357235e-06,
+  "tail_scaled_damping_norm_fraction": 0.11220610631333015,
+  "damping_reciprocity_relative_residual": 0.0192630179544836
+}
