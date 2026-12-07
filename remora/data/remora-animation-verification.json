@@ -1,0 +1,33 @@
+{
+  "status": "Geometry and prescribed-motion replay numerically checked",
+  "scenes": {
+    "waves": {
+      "frames": 901,
+      "duration_s": 18.0,
+      "rotation_error": 1.1102230246251565e-15,
+      "min_FCS_hull_clearance_m": 0.07509356546688728,
+      "min_USV_hull_clearance_m": 0.039909185767173665,
+      "final_coil_distance_mm": 19.999999999999993,
+      "final_conditional_AC_load_W": 59.56730928649548
+    },
+    "transfer": {
+      "frames": 1701,
+      "duration_s": 34.0,
+      "rotation_error": 1.1102230246251565e-15,
+      "min_FCS_hull_clearance_m": 0.020000001788139266,
+      "min_USV_hull_clearance_m": 0.039909185767173665,
+      "final_coil_distance_mm": 19.999999999999986,
+      "final_conditional_AC_load_W": 59.567309286495494
+    }
+  },
+  "source_review_data_sha256": "5065f3b774f075aa5bc452005c3c6af18eb5b22c5ef67c708051afa4816e3861",
+  "phase_corrected_baseline_sha256": "a10e10b45eb5cd3b482ce3aca3824dc4293cb61567e8a8770b21dac470c07970",
+  "selected_corrected_RAO_independent_impedance_error": 0.0,
+  "source_geometry": "Existing FCS full mesh and USV closed display hull from review_data.mat; waterline topsides remain display geometry",
+  "new_geometry": "Reference Remora enclosure, disc, battery reservation, electronics and actual representative-ring coil centrelines; proposed FCS cradle and USV nonconductive landing insert",
+  "phase_join_position_error_m": 0.0,
+  "phase_join_rotation_error": 2.7323959815587937e-16,
+  "boat_motion": "Phase-corrected coupled 12DOF steady-state regular-wave RAOs in exp(+i omega t), with native Capytaine excitation conjugated at import. Original archived legacy RAOs are superseded; hull geometry and A/B/M/C are unchanged.",
+  "transfer_motion": "Project quintic position blends and SO(3) interpolation between moving FCS and USV frames; prescribed trajectory, not an autonomous guidance/controller result",
+  "limits": "No propulsion, contact/capture dynamics, adhesion failure, added package mass feedback or updated hull hydrodynamics. Constant aligned power after prescribed rigid attachment is expected. AC resistor-load estimate excludes seawater/converter/battery losses."
+}

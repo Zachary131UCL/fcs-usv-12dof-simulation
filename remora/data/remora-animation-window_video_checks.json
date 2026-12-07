@@ -1,0 +1,16 @@
+{
+  "transfer": {
+    "play_pause_scrub_camera": "passed",
+    "decoded_video_duration_s": 34.04,
+    "video_width": 1920,
+    "video_height": 1080,
+    "video_fps": 25
+  },
+  "waves": {
+    "play_pause_scrub_camera": "passed",
+    "decoded_video_duration_s": 18.04,
+    "video_width": 1920,
+    "video_height": 1080,
+    "video_fps": 25
+  }
+}
