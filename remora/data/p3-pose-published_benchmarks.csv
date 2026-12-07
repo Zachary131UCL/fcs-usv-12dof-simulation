@@ -1,0 +1,15 @@
+case,reference_nH,KZ_nH,Neumann_nH,published_error_nH,independent_relative_error,published_value_gate_pass,source
+Ex1 coaxial,248.7874,248.78735904218917,248.7873590421894,4.09578108246933e-05,8.511615607353471e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex2 coaxial,18.3811,18.381133121957685,18.38113312195778,3.3121957685011694e-05,5.040180493294395e-15,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex3 coaxial,135.0739,135.07388739483764,135.07388739483767,1.2605162368117817e-05,1.9596518699667276e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex4 far coaxial,1.4106,1.4105994222636666,1.4105994222635947,5.777363334402708e-07,5.101711524639032e-14,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex13 concentric tilted,6.0431,6.043123194388052,6.043123194388058,2.3194388051983594e-05,9.581575787249081e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex14 concentric tilted,47.4431,47.44309847424463,47.443098474244636,1.5257553727110462e-06,1.3948171837926277e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex15 shifted tilted,15.5435,15.543507153847377,15.543507153847393,7.153847377594502e-06,1.064342306232066e-15,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex16 shifted tilted,29.4365,29.436496701301028,29.436496701301042,3.2986989708660985e-06,5.620102289661852e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex17 tilted,24.3794,44.82843036334334,44.828430363343344,20.449030363343336,1.4761714489640868e-16,False,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex18 tilted and shifted,13.6113,13.611296245870252,13.61129624587027,3.7541297484011693e-06,1.336975784484006e-15,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex20 perpendicular signed M,-10.7272,-10.727151678661127,-10.727151678661128,4.832133887333612e-05,1.542218544739118e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex19 eta=0.5 pi,20.0534,20.053412427789922,20.053412427789933,1.2427789922497823e-05,4.949864461412409e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex19 eta=1 pi,26.6433,26.643298387348874,26.643298387348892,1.612651125526554e-06,7.451155038183711e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values
+Ex19 eta=1.5 pi,20.0534,20.053412427789926,20.05341242778994,1.2427789926050536e-05,6.59981928188321e-16,True,Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values

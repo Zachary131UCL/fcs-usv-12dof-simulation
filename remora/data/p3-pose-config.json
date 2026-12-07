@@ -1,0 +1,57 @@
+{
+  "declared_before_calculation": "2026-12-06",
+  "geometry": {
+    "type": "Exact centreline geometry of the archived 2+2 representative-ring Maxwell model",
+    "tx_radii_m": [0.02775, 0.04225],
+    "rx_radii_m": [0.02225, 0.03375],
+    "turn_weight_per_ring": 4,
+    "wire_radius_m": 0.0005,
+    "mu_H_m": 1.2566370614359173e-6,
+    "medium": "Unbounded, homogeneous, nonmagnetic, lossless medium; no ferrite, shield or hull metal"
+  },
+  "sweep": {
+    "gaps_mm": [10, 12.5, 15, 17.5, 20, 22.5, 25, 27.5, 30],
+    "lateral_mm_start_stop_step": [-40, 40, 1],
+    "pitch_deg_start_stop_step": [-20, 20, 2],
+    "rotation": "Active rotation about the secondary coil's y axis, through its centre; positive pitch is right-handed",
+    "minimum_conservative_surface_clearance_mm": 1,
+    "quadrature_points": 256
+  },
+  "circuit": {
+    "frequency_Hz": 100000,
+    "source_V_rms": 12,
+    "source_resistance_ohm": 0.5,
+    "load_resistance_ohm": 2,
+    "copper_resistivity_ohm_m": 1.68e-8,
+    "AC_to_DC_resistance_factor": 2,
+    "self_inductance_source": "New converged coaxial Maxwell RZ reference, g20_pad225; held fixed for rigid coils in the unbounded nonmagnetic pose model",
+    "fixed_self_inductances_H": [7.90142984649765e-6, 6.07802933896918e-6],
+    "compensation": "Fixed series-series capacitors tuned to the new converged reference self-inductances at 100 kHz",
+    "parameter_revision": {
+      "date": "2026-12-06",
+      "initial_self_inductances_H": [8.26978456914e-6, 6.40618492646e-6],
+      "initial_capacitances_F": [3.062993443034589e-7, 3.954037574838125e-7],
+      "reason": "Replace the unconverged archived self-inductances with the accepted RZ reference after independent domain and adaptive-mesh checks. Retune once at the aligned reference, then keep the capacitors fixed across all poses. Numerical tolerances remain unchanged. Exact-resonance power versus M is independent of the individual self-inductances, so the power-optimal gap is unchanged."
+    },
+    "scope": "Conditional AC source-to-resistor estimate; losses assumed; converter/battery limits and frequency-dependent field loss absent"
+  },
+  "verification": {
+    "origin": "Project numerical tolerances; published-value gate uses the source's four-decimal nH rounding",
+    "published_reference_absolute_nH": 0.00006,
+    "KZ_vs_Neumann_relative": 1e-7,
+    "quadrature_refinement_relative": 5e-7,
+    "reciprocity_relative": 1e-10,
+    "zero_mutual_absolute_H": 1e-16,
+    "coil_frame_rigid_motion_absolute_m": 1e-12,
+    "PSD_relative_slack": 1e-12,
+    "power_balance_relative": 1e-12,
+    "LUT_independent_relative": 0.01,
+    "archived_Maxwell_mutual_difference_relative": 0.03,
+    "Maxwell_gate_note": "A conditional comparison with unconverged finite-domain archived FEM, not experimental validation or an accepted field error bound"
+  },
+  "sources": [
+    {"author": "Poletkin and Korvink", "year": 2019, "url": "https://arxiv.org/abs/1903.10207", "location": "Section 3 Eq.(5); Section 4 Eqs.(13)-(15); Section 5 Examples 1-4, 17-20", "adaptation": "Evaluate Eq.(5) in Cartesian coordinates along the actual circular filament; use stable complete-elliptic-integral evaluation. Sum the four weighted filament pairs."},
+    {"author": "Grover", "year": 1928, "url": "https://nvlpubs.nist.gov/nistpubs/jres/1/jresv1n4p487_A1b.pdf", "location": "Section II.1 pp.488-491; II.2 discusses small-modulus cancellation", "adaptation": "Coaxial Maxwell kernel and independent two-contour Neumann quadrature; no method for seawater eddy-current loss inferred."},
+    {"author": "Ibrahim et al.", "year": 2025, "doi": "10.1016/j.enconman.2025.119738", "location": "Section 2.1 Eqs.(1)-(13)", "adaptation": "Reuse the already checked RMS series-series circuit and its explicit power ledger."}
+  ]
+}

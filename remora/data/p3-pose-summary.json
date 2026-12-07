@@ -1,0 +1,100 @@
+{
+  "status": "Finite-filament pose calculation and conditional AC circuit numerically checked",
+  "published_checks": {
+    "cases": 14,
+    "matched_published_values": 13,
+    "unresolved_source_cases": [
+      {
+        "case": "Ex17 tilted",
+        "reference_nH": 24.3794,
+        "KZ_nH": 44.82843036334334,
+        "Neumann_nH": 44.828430363343344,
+        "published_error_nH": 20.449030363343336,
+        "independent_relative_error": 1.4761714489640868e-16,
+        "published_value_gate_pass": false,
+        "source": "Poletkin and Korvink 2019 Section 5; rounded four-decimal nH values"
+      }
+    ],
+    "max_matched_published_absolute_nH": 4.832133887333612e-05,
+    "max_KZ_Neumann_relative": 5.101711524639032e-14,
+    "perpendicular_centred_zero_H": 2.9203891456026333e-24
+  },
+  "geometry_checks": {
+    "max_refinement_relative": 5.194544370305102e-16,
+    "max_reciprocity_relative": 5.139450597187601e-16,
+    "max_independent_contour_relative": 9.845756548237698e-16,
+    "archived_Maxwell_max_difference_relative": 0.055403058927397136,
+    "archived_Maxwell_comparison_all_within_declared_gate": false
+  },
+  "poses_attempted": 15309,
+  "supported_poses": 14499,
+  "rejected_geometry_poses": 810,
+  "maximum_k_abs": 0.35586389570606725,
+  "maximum_power_balance_relative_error": 5.123126184134577e-16,
+  "max_LUT_independent_relative_error": 0.002896713543355295,
+  "LUT_validation": {
+    "attempted_probes": 1040,
+    "accepted_probes": 979,
+    "clearance_guard_rejections": 28,
+    "unsupported_cell_rejections": 33,
+    "note": "Points outside the conservative geometry guard or inside a cell containing an invalid vertex are rejected; error applies to accepted queries"
+  },
+  "out_of_domain_queries_rejected": 6,
+  "nominal_20mm": {
+    "M_uH": 1.5055294638179384,
+    "load_W": 59.56730928649548,
+    "AC_efficiency": 0.41763330696570106
+  },
+  "aligned_gap_best_grid_point": {
+    "gap_mm": 17.05,
+    "M_uH": 1.730866609098754,
+    "load_W": 60.750953384777866,
+    "AC_efficiency": 0.4848886573509152,
+    "I_tx_rms_A": 10.440705040183456
+  },
+  "independent_optimum_mutual_uH": 1.7326450489839782,
+  "independent_optimum_load_W": 60.7510174553187,
+  "aligned_optimum": {
+    "condition": "fixed-voltage optimum",
+    "gap_mm": 17.028535599448343,
+    "M_uH": 1.732645048983977,
+    "load_W": 60.751017455318724,
+    "source_input_W": 125.15992657284316,
+    "AC_efficiency": 0.4853871292418951,
+    "I_tx_rms_A": 10.429993881070263,
+    "I_rx_rms_A": 5.511398073779407,
+    "source_loss_W": 54.39238617958157,
+    "tx_loss_W": 8.187577106840056,
+    "rx_loss_W": 1.8289458311028435
+  },
+  "fixed_self_inductances_H": [
+    7.90142984649765e-06,
+    6.07802933896918e-06
+  ],
+  "fixed_capacitances_F": [
+    3.205786345342575e-07,
+    4.1675178742852873e-07
+  ],
+  "resistances_source_Tx_Rx_load_ohm": [
+    0.5,
+    0.07526400000000001,
+    0.060211200000000006,
+    2
+  ],
+  "source_records": [
+    {
+      "file": "Poletkin_Korvink_2019.pdf",
+      "url": "https://arxiv.org/pdf/1903.10207",
+      "sha256": "d8422cc7dc7b2d4b2b66df3cc0b8df28e64d3bf5fe56c22711d6eded127d1249",
+      "record": "Full text inspected and hashed during the source audit; PDF not redistributed in the reproduction bundle"
+    },
+    {
+      "file": "Grover_1928.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/1/jresv1n4p487_A1b.pdf",
+      "sha256": "23fb3b6cc8f09dc3d76e3b4a01b39f86b78817bdc09fb69a82a8a05a87133981",
+      "record": "Full text inspected and hashed during the source audit; PDF not redistributed in the reproduction bundle"
+    }
+  ],
+  "runtime_s": 10.361927000107244,
+  "scope": "Free-space/nonmagnetic finite-filament calculation, prescribed coil poses. No full package collision model, working-frequency EM loss, adhesion deformation map or battery power claim."
+}

@@ -1,0 +1,88 @@
+{
+  "status": "Three coaxial RZ references numerically checked; one additional reference hit the Student mesh limit",
+  "cases": [
+    {
+      "case_id": "g20_pad150",
+      "gap_mm": 20,
+      "padding_mm": 150,
+      "adaptive_passes": 7,
+      "final_convergence_triangles": 1858,
+      "exported_mesh_elements": 1757,
+      "final_energy_error_percent": 0.13155,
+      "final_delta_energy_percent": 0.012686,
+      "two_converged_passes": true,
+      "Ltx_uH": 7.901398421458331,
+      "Lrx_uH": 6.078277023025881,
+      "FEM_mutual_uH": 1.5054881881411,
+      "filament_mutual_uH": 1.5055294638179384,
+      "mutual_difference_relative": 2.741605384038015e-05,
+      "reciprocity_relative": 0.0,
+      "k_abs": 0.21723766546579867
+    },
+    {
+      "case_id": "g20_pad225",
+      "gap_mm": 20,
+      "padding_mm": 225,
+      "adaptive_passes": 7,
+      "final_convergence_triangles": 1844,
+      "exported_mesh_elements": 1762,
+      "final_energy_error_percent": 0.10759,
+      "final_delta_energy_percent": 0.010559,
+      "two_converged_passes": true,
+      "Ltx_uH": 7.901429846497651,
+      "Lrx_uH": 6.07802933896918,
+      "FEM_mutual_uH": 1.5055422209704998,
+      "filament_mutual_uH": 1.5055294638179384,
+      "mutual_difference_relative": 8.473532314206969e-06,
+      "reciprocity_relative": 0.0,
+      "k_abs": 0.21724945664229814
+    },
+    {
+      "case_id": "g10_pad150",
+      "gap_mm": 10,
+      "padding_mm": 150,
+      "adaptive_passes": 7,
+      "final_convergence_triangles": 1738,
+      "exported_mesh_elements": 1636,
+      "final_energy_error_percent": 0.11707,
+      "final_delta_energy_percent": 0.016664,
+      "two_converged_passes": true,
+      "Ltx_uH": 7.90154899974911,
+      "Lrx_uH": 6.0786187859066105,
+      "FEM_mutual_uH": 2.4428449488647397,
+      "filament_mutual_uH": 2.4429141068000604,
+      "mutual_difference_relative": 2.830960578106034e-05,
+      "reciprocity_relative": 0.0,
+      "k_abs": 0.35248231304874555
+    }
+  ],
+  "failed_cases": [
+    {
+      "case_id": "g30_pad150",
+      "gap_mm": 30,
+      "reason": "Student surface-mesh limit at 2112 elements; no accepted matrix exported"
+    }
+  ],
+  "requested_energy_error_percent": 0.2,
+  "requested_two_converged_passes": true,
+  "mutual_comparison_gate_relative": 0.03,
+  "domain_change_gate_relative": 0.01,
+  "observed_domain_mutual_change_relative": 3.588928204552989e-05,
+  "maximum_filament_FEM_mutual_difference_relative": 2.830960578106034e-05,
+  "selected_self_inductance_reference": "g20_pad225",
+  "selected_self_inductances_H": [
+    7.90142984649765e-06,
+    6.07802933896918e-06
+  ],
+  "scope": "RZ is the exact symmetry reduction for coaxial rings only. Finite 0.5 mm-radius copper cross-sections in vacuum; outer balloon boundary. Neither offset/tilt FEM nor 100 kHz field losses are verified.",
+  "full_3D_attempts": {
+    "completed_solutions": 0,
+    "mesh_limit_failures": 2,
+    "observed_volume_elements_at_failure": [
+      66551,
+      66406
+    ],
+    "tilted_case": "Aborted after the same Student mesh-limit failure was established",
+    "source_Example17": "Not run; requires non-axisymmetric reference"
+  }
+}

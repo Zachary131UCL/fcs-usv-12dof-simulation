@@ -1,0 +1,4 @@
+offset_mm,gap_mm,Maxwell_M_uH,finite_filament_M_uH,relative_difference,Ltx_uH,Lrx_uH,comparison_gate_pass,note
+0,20,1.44109759754,1.5055294638179384,0.04471027249502436,8.26978456914,6.40618492646,False,Unconverged archived finite-domain magnetostatic FEM; no fitted scale factor
+10,20,1.34718388524,1.4109442829716987,0.04732865233192696,8.28865340303,6.4059644344799995,False,Unconverged archived finite-domain magnetostatic FEM; no fitted scale factor
+20,20,1.0955311254800002,1.1562269009817663,0.055403058927397136,8.35734085279,6.443328677499999,False,Unconverged archived finite-domain magnetostatic FEM; no fitted scale factor

@@ -1,0 +1,24 @@
+{
+  "shared_profile": "00_Workflow/paper_style.py; Fig.15 MATLAB exporter",
+  "color_map_source": "Native Fig13 axes.Colormap, not the figure-level default map",
+  "color_map_shape": [
+    272,
+    3
+  ],
+  "source_fig_sha256": "99ca9996eab7de5fd21c7ef0c2d709b3ff1a01576b7e1ed80b2d1c3b2fda7a67",
+  "color_map_float64_sha256": "946c77d55fe85add59eca47ba438ddeaccc93c73055224c30584c8053283d9a9",
+  "heatmap_axes_position": [
+    0.10362009182581262,
+    0.12306666666666666,
+    0.6177351628077291,
+    0.8019333333333334
+  ],
+  "colorbar_position": [
+    0.7766928623739507,
+    0.12266666666666666,
+    0.06168032786885247,
+    0.8026666666666666
+  ],
+  "adaptations": "New axis labels, computed result series, open comparison markers and twin y axis; original 8.6 x 6.6 cm canvas, fonts, line styles, colors and 600 dpi exports retained",
+  "native_MATLAB_equivalence": "Unverified; source-profile Matplotlib rendering"
+}
