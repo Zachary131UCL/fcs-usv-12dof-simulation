@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -15,11 +16,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -29,6 +29,40 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for uploaded Pages artifact
+        uses: actions/github-script@v9
+        env:
+          PAGES_ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+        with:
+          script: |
+            const expected = process.env.PAGES_ARTIFACT_NAME;
+            for (let attempt = 0; attempt < 12; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+                per_page: 100
+              });
+              const matching = data.artifacts.filter(a => a.name === expected && !a.expired);
+              if (matching.length === 1) {
+                core.info(`Pages artifact is available: ${expected}`);
+                return;
+              }
+              if (matching.length > 1) throw new Error(`Duplicate Pages artifact: ${expected}`);
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            throw new Error(`Pages artifact was not visible within 60 seconds: ${expected}`);
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
