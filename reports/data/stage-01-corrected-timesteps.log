@@ -1,0 +1,24 @@
+{
+  "case": "graded_holdout2",
+  "omega_rad_s": 7.85,
+  "heading_deg": 90.0,
+  "duration_periods": 40,
+  "checks": [
+    {
+      "dt_s": 0.02,
+      "error_vs_continuous_kernel_frequency_model": 0.04723927706635175,
+      "error_vs_BEM_frequency_model": 0.05275027813427908
+    },
+    {
+      "dt_s": 0.01,
+      "error_vs_continuous_kernel_frequency_model": 0.011721110339947166,
+      "error_vs_BEM_frequency_model": 0.019062132529536292
+    },
+    {
+      "dt_s": 0.005,
+      "error_vs_continuous_kernel_frequency_model": 0.002988424524890079,
+      "error_vs_BEM_frequency_model": 0.012544409373125892
+    }
+  ],
+  "note": "Both errors are retained: a converged integrator does not establish a converged BEM spectrum."
+}

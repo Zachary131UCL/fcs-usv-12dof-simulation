@@ -272,5 +272,7 @@
     "mooring_propulsion_contact": "not implemented in the accepted 12DOF solver",
     "full_physical_validation": "pending"
   },
-  "next_stage": "Build a full-matrix direct-convolution reference and evaluate finite-band, quadrature, memory-length and time-step errors before accepting a broadband solver."
+  "next_stage": "Build a full-matrix direct-convolution reference and evaluate finite-band, quadrature, memory-length and time-step errors before accepting a broadband solver.",
+  "legacy_wave_response_status": "Superseded: native exp(-iwt) excitation was used with exp(+iwt) dynamics. Independent synthetic integration checks remain valid.",
+  "current_wave_evidence": "stage-00-phase-correction.json and stage-01-followup.json"
 }

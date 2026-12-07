@@ -1,0 +1,110 @@
+{"omega_rad_s": 15.375, "elapsed_s": 18.359314299887046, "origin": "new_BEM_solve"}
+{"omega_rad_s": 15.125, "elapsed_s": 16.253715900005773, "origin": "new_BEM_solve"}
+{"omega_rad_s": 16.75, "elapsed_s": 17.13023420004174, "origin": "new_BEM_solve"}
+[00:46:14] WARNING  Water depth for RadiationProblem(body=Multibody(...,
+                    name=USV_FCS), omega=21.750, water_depth=0.8,
+                    radiating_dof='USV__Surge'):
+                    Deep finite water depth has been set (`water_depth=0.8`)
+                    for wavelength=0.1 m (omega=21.75).
+                    This warning appears because water_depth > 5*wavelength
+                    (0.8 > 0.7).
+                    Computation might be faster by using the infinite water
+                    depth instead: `water_depth=np.inf`.
+{"omega_rad_s": 21.75, "elapsed_s": 20.37967609986663, "origin": "new_BEM_solve"}
+{"omega_rad_s": 14.875, "elapsed_s": 20.622064600000158, "origin": "new_BEM_solve"}
+{"omega_rad_s": 13.75, "elapsed_s": 17.499932400183752, "origin": "new_BEM_solve"}
+{
+  "parent_sampling_tag": "2",
+  "status": "native_holdouts_completed",
+  "omega_rad_s": [
+    15.375,
+    15.125,
+    16.75,
+    21.75,
+    14.875,
+    13.75
+  ],
+  "scaled_damping_prediction_relative_error": {
+    "linear": [
+      0.05761559149836222,
+      0.022449572091474298,
+      0.04557985704389851,
+      0.05313712022422971,
+      0.02376502326216017,
+      0.01298105403216099
+    ],
+    "cubic": [
+      0.010720675968197094,
+      0.0064640255976734,
+      0.0019020427275002478,
+      0.07945198657332692,
+      0.0011176955589593106,
+      0.0006124151611649815
+    ],
+    "pchip": [
+      0.04013308137238076,
+      0.016463071865212377,
+      0.009217108391724129,
+      0.011468837998718685,
+      0.008565529989684332,
+      0.003793618464017125
+    ]
+  },
+  "frequency_cache_key": "e680a30dc6f5f5da8cba49c811faeb8c67e86d471028c3bdb21cf7e6f20dfdc6",
+  "meshes": {
+    "usv": {
+      "hull_faces": 1780,
+      "lid_faces": 728,
+      "maximum_hull_radius_m": 0.019666640621341876,
+      "maximum_lid_radius_m": 0.0073145081510344765,
+      "cap_refinement": {
+        "original_faces": 930,
+        "refined_faces": 1780,
+        "target_cap_radius_m": 0.005,
+        "bisections": 441,
+        "relative_volume_change": 5.826222669029343e-16,
+        "relative_surface_area_change": 1.1737348127572856e-16,
+        "edge_conformity_check": "passed"
+      }
+    },
+    "fcs": {
+      "hull_faces": 2880,
+      "lid_faces": 1041,
+      "maximum_hull_radius_m": 0.016003618940469696,
+      "maximum_lid_radius_m": 0.00882927926778662
+    }
+  },
+  "timings": [
+    {
+      "omega_rad_s": 15.375,
+      "elapsed_s": 18.359314299887046,
+      "origin": "new_BEM_solve"
+    },
+    {
+      "omega_rad_s": 15.125,
+      "elapsed_s": 16.253715900005773,
+      "origin": "new_BEM_solve"
+    },
+    {
+      "omega_rad_s": 16.75,
+      "elapsed_s": 17.13023420004174,
+      "origin": "new_BEM_solve"
+    },
+    {
+      "omega_rad_s": 21.75,
+      "elapsed_s": 20.37967609986663,
+      "origin": "new_BEM_solve"
+    },
+    {
+      "omega_rad_s": 14.875,
+      "elapsed_s": 20.622064600000158,
+      "origin": "new_BEM_solve"
+    },
+    {
+      "omega_rad_s": 13.75,
+      "elapsed_s": 17.499932400183752,
+      "origin": "new_BEM_solve"
+    }
+  ],
+  "note": "Independent frequencies validate interpolation of the same discrete BEM mesh, not mesh convergence or experimental validity."
+}

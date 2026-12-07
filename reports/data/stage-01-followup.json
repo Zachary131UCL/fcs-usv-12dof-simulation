@@ -1,8 +1,8 @@
 {
-  "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+  "case": "graded_holdout2",
   "status": "not_accepted",
   "assessment": {
-    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "case": "graded_holdout2",
     "status": "not_accepted",
     "reconstruction_checks": [
       {
@@ -10,40 +10,40 @@
         "memory_s": 30.0,
         "dt_s": 0.02,
         "quadrature_dw_rad_s": 0.025,
-        "scaled_impedance_relative_l2_error": 0.016636500050511958,
-        "scaled_rao_relative_l2_error": 0.02713298388584131
+        "scaled_impedance_relative_l2_error": 0.016404661152916247,
+        "scaled_rao_relative_l2_error": 0.026479476947558263
       },
       {
         "cutoff_rad_s": 32.0,
         "memory_s": 30.0,
         "dt_s": 0.02,
         "quadrature_dw_rad_s": 0.025,
-        "scaled_impedance_relative_l2_error": 0.010139314606139035,
-        "scaled_rao_relative_l2_error": 0.018128474087032786
+        "scaled_impedance_relative_l2_error": 0.010212797388928767,
+        "scaled_rao_relative_l2_error": 0.018496006169536533
       },
       {
         "cutoff_rad_s": 40.0,
         "memory_s": 30.0,
         "dt_s": 0.02,
         "quadrature_dw_rad_s": 0.025,
-        "scaled_impedance_relative_l2_error": 0.010166243307827217,
-        "scaled_rao_relative_l2_error": 0.020141601029782952
+        "scaled_impedance_relative_l2_error": 0.010374237408625595,
+        "scaled_rao_relative_l2_error": 0.020790468382143785
       },
       {
         "cutoff_rad_s": 40.0,
         "memory_s": 60.0,
         "dt_s": 0.02,
         "quadrature_dw_rad_s": 0.025,
-        "scaled_impedance_relative_l2_error": 0.010159117352486683,
-        "scaled_rao_relative_l2_error": 0.02023468129522732
+        "scaled_impedance_relative_l2_error": 0.01036952794368111,
+        "scaled_rao_relative_l2_error": 0.020888452562477514
       },
       {
         "cutoff_rad_s": 40.0,
         "memory_s": 60.0,
         "dt_s": 0.01,
         "quadrature_dw_rad_s": 0.0125,
-        "scaled_impedance_relative_l2_error": 0.010183655565146709,
-        "scaled_rao_relative_l2_error": 0.02027137708971782
+        "scaled_impedance_relative_l2_error": 0.010395509797365554,
+        "scaled_rao_relative_l2_error": 0.020926765155110928
       }
     ],
     "causal_regular_wave_checks": [
@@ -52,8 +52,8 @@
         "heading_deg": 0.0,
         "duration_s": 50.27,
         "dt_s": 0.005,
-        "scaled_complex_rao_relative_error": 0.004599696008278152,
-        "maximum_relevant_phase_error_deg": 0.2715831102258717,
+        "scaled_complex_rao_relative_error": 0.004584947983160759,
+        "maximum_relevant_phase_error_deg": 2.8203690110450195,
         "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
       },
       {
@@ -61,20 +61,20 @@
         "heading_deg": 90.0,
         "duration_s": 32.02,
         "dt_s": 0.005,
-        "scaled_complex_rao_relative_error": 0.028059609691300096,
-        "maximum_relevant_phase_error_deg": 1.8563725822689963,
+        "scaled_complex_rao_relative_error": 0.012544409373125892,
+        "maximum_relevant_phase_error_deg": 1.4807895857250362,
         "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
       }
     ],
     "free_response": {
       "maximum_body_energy_over_initial": 1.0,
-      "final_body_energy_over_initial": 1.4125462916869395e-07,
+      "final_body_energy_over_initial": 1.1365470703790507e-07,
       "duration_s": 30.0
     },
     "minimum_normalized_damping_eigenvalue": -1.710177958528156e-06,
     "minimum_complete_impedance_Hermitian_eigenvalue_over_damping_norm": -0.0005121012957795453,
     "infinite_frequency_mass_reciprocity_residual": 0.0007759925184849432,
-    "tail_damping_norm_fraction": 0.08770028139157149,
+    "tail_damping_norm_fraction": 0.07864806752944542,
     "gates": {
       "radiation_impedance_error_below_2_percent": true,
       "rao_error_below_2_percent": false,
@@ -82,7 +82,7 @@
       "complete_radiation_impedance_screen_within_1e_minus3": true,
       "tail_damping_below_1_percent": false,
       "free_response_energy_bounded_within_1_percent": true,
-      "regular_wave_complex_error_below_2_percent": false,
+      "regular_wave_complex_error_below_2_percent": true,
       "coupled_mesh_convergence_established": false,
       "BEM_frequency_sampling_convergence_established": false
     },
@@ -97,7 +97,7 @@
     ]
   },
   "finite_band_causality": {
-    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "case": "graded_holdout2",
     "formula_verification": {
       "status": "passed",
       "maximum_absolute_error": 2.9976021664879227e-15,
@@ -111,119 +111,119 @@
       ],
       "reference": "Independent adaptive vector quadrature after singularity subtraction"
     },
-    "finite_band_scaled_impedance_error": 0.010179730087319185,
-    "finite_band_scaled_rao_error": 0.02031826175569167,
+    "finite_band_scaled_impedance_error": 0.01039018302574909,
+    "finite_band_scaled_rao_error": 0.020948565836017664,
     "frequency_checks": [
       {
         "omega_rad_s": 0.5,
-        "scaled_rao_error": 0.0016430914623301687,
-        "FCS_heave_added_mass_residual_kg": -0.02852931539216641,
-        "minimum_scaled_mass_residual_eigenvalue": -0.0532660648374686
+        "scaled_rao_error": 0.0017248438107626293,
+        "FCS_heave_added_mass_residual_kg": -0.03149924998211873,
+        "minimum_scaled_mass_residual_eigenvalue": -0.054211344530392974
       },
       {
         "omega_rad_s": 1.0,
-        "scaled_rao_error": 0.001577000822310698,
-        "FCS_heave_added_mass_residual_kg": -0.02377257472476657,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05279584501819954
+        "scaled_rao_error": 0.0016524174418460606,
+        "FCS_heave_added_mass_residual_kg": -0.02675009390023675,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05376531388249311
       },
       {
         "omega_rad_s": 2.0,
-        "scaled_rao_error": 0.0014669283945124823,
-        "FCS_heave_added_mass_residual_kg": -0.02278205084708418,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05276133267136123
+        "scaled_rao_error": 0.0015396836811415278,
+        "FCS_heave_added_mass_residual_kg": -0.025790313349775218,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053748759163377485
       },
       {
         "omega_rad_s": 3.14,
-        "scaled_rao_error": 0.0018478773749880753,
-        "FCS_heave_added_mass_residual_kg": -0.02002131933910789,
-        "minimum_scaled_mass_residual_eigenvalue": -0.052457434573950315
+        "scaled_rao_error": 0.0019257289373204557,
+        "FCS_heave_added_mass_residual_kg": -0.02309156355980413,
+        "minimum_scaled_mass_residual_eigenvalue": -0.0534761323221226
       },
       {
         "omega_rad_s": 3.5,
-        "scaled_rao_error": 0.002161804733935699,
-        "FCS_heave_added_mass_residual_kg": -0.020201787055940557,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05266830941965387
+        "scaled_rao_error": 0.002244412762809768,
+        "FCS_heave_added_mass_residual_kg": -0.02329808120786936,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05370013440104597
       },
       {
         "omega_rad_s": 4.0,
-        "scaled_rao_error": 0.002738819633760309,
-        "FCS_heave_added_mass_residual_kg": -0.01781650811894231,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05224711727522169
+        "scaled_rao_error": 0.002828077950054943,
+        "FCS_heave_added_mass_residual_kg": -0.020954601147737506,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05329360739268112
       },
       {
         "omega_rad_s": 4.5,
-        "scaled_rao_error": 0.003452157862982025,
-        "FCS_heave_added_mass_residual_kg": -0.01717183867272709,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05202187768380291
+        "scaled_rao_error": 0.0035468381312154153,
+        "FCS_heave_added_mass_residual_kg": -0.020358733806986606,
+        "minimum_scaled_mass_residual_eigenvalue": -0.0530843954103352
       },
       {
         "omega_rad_s": 5.0,
-        "scaled_rao_error": 0.00425149776392612,
-        "FCS_heave_added_mass_residual_kg": -0.016007392691154365,
-        "minimum_scaled_mass_residual_eigenvalue": -0.051876890455312644
+        "scaled_rao_error": 0.00435084153348378,
+        "FCS_heave_added_mass_residual_kg": -0.0192507160345583,
+        "minimum_scaled_mass_residual_eigenvalue": -0.052958972470096025
       },
       {
         "omega_rad_s": 5.5,
-        "scaled_rao_error": 0.005125304094366774,
-        "FCS_heave_added_mass_residual_kg": -0.01587988545683583,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05211960065005832
+        "scaled_rao_error": 0.005227489184434817,
+        "FCS_heave_added_mass_residual_kg": -0.019188017721405437,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053222391580755715
       },
       {
         "omega_rad_s": 6.0,
-        "scaled_rao_error": 0.00607739620745335,
-        "FCS_heave_added_mass_residual_kg": -0.018162254823858248,
-        "minimum_scaled_mass_residual_eigenvalue": -0.05279223826195657
+        "scaled_rao_error": 0.006180662477382383,
+        "FCS_heave_added_mass_residual_kg": -0.021544489079351692,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053922390354018315
       },
       {
         "omega_rad_s": 6.5,
-        "scaled_rao_error": 0.007150067524195942,
-        "FCS_heave_added_mass_residual_kg": -0.018782580478904354,
-        "minimum_scaled_mass_residual_eigenvalue": -0.053509284482503576
+        "scaled_rao_error": 0.007252812209612784,
+        "FCS_heave_added_mass_residual_kg": -0.02224931271941566,
+        "minimum_scaled_mass_residual_eigenvalue": -0.054676051957851954
       },
       {
         "omega_rad_s": 7.0,
-        "scaled_rao_error": 0.008531527805867842,
-        "FCS_heave_added_mass_residual_kg": -0.020481277923499963,
-        "minimum_scaled_mass_residual_eigenvalue": -0.054041533811947616
+        "scaled_rao_error": 0.008612076351976587,
+        "FCS_heave_added_mass_residual_kg": -0.024044238777567006,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05524923628552219
       },
       {
         "omega_rad_s": 7.5,
-        "scaled_rao_error": 0.011550124934154624,
-        "FCS_heave_added_mass_residual_kg": -0.020982848861933023,
-        "minimum_scaled_mass_residual_eigenvalue": -0.053952730767064805
+        "scaled_rao_error": 0.011509790156577056,
+        "FCS_heave_added_mass_residual_kg": -0.024655386262285806,
+        "minimum_scaled_mass_residual_eigenvalue": -0.0552153012567006
       },
       {
         "omega_rad_s": 7.85,
-        "scaled_rao_error": 0.015093047325468328,
-        "FCS_heave_added_mass_residual_kg": -0.019601200860297433,
-        "minimum_scaled_mass_residual_eigenvalue": -0.0533342522887276
+        "scaled_rao_error": 0.015097451531019499,
+        "FCS_heave_added_mass_residual_kg": -0.023359418374152494,
+        "minimum_scaled_mass_residual_eigenvalue": -0.05464446567415754
       },
       {
         "omega_rad_s": 8.5,
-        "scaled_rao_error": 0.02145688342081918,
-        "FCS_heave_added_mass_residual_kg": -0.01944161830178892,
-        "minimum_scaled_mass_residual_eigenvalue": -0.051728221528955634
+        "scaled_rao_error": 0.022520684355317174,
+        "FCS_heave_added_mass_residual_kg": -0.023381613221302944,
+        "minimum_scaled_mass_residual_eigenvalue": -0.053130414596204364
       },
       {
         "omega_rad_s": 9.25,
-        "scaled_rao_error": 0.02678241327721861,
-        "FCS_heave_added_mass_residual_kg": -0.04815700140456869,
-        "minimum_scaled_mass_residual_eigenvalue": -0.06439888169078745
+        "scaled_rao_error": 0.02798100115189952,
+        "FCS_heave_added_mass_residual_kg": -0.05235041579577748,
+        "minimum_scaled_mass_residual_eigenvalue": -0.06562600796507848
       },
       {
         "omega_rad_s": 10.0,
-        "scaled_rao_error": 0.027292240816046632,
-        "FCS_heave_added_mass_residual_kg": -0.03219759134561562,
-        "minimum_scaled_mass_residual_eigenvalue": -0.06405910574395632
+        "scaled_rao_error": 0.02756271936953892,
+        "FCS_heave_added_mass_residual_kg": -0.036702577443924245,
+        "minimum_scaled_mass_residual_eigenvalue": -0.06556707618230717
       }
     ],
-    "minimum_work_scaled_diagonal_mass_residual_kg_m2": -0.062098052944669385,
+    "minimum_work_scaled_diagonal_mass_residual_kg_m2": -0.06380924461677646,
     "interpretation": "Negative diagonal residuals cannot be repaired by simply adding a positive diagonal damping tail above the cutoff.",
     "correction_applied": false
   },
   "mesh_assembly": {
-    "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
-    "status": "candidate_pending_acceptance",
+    "case": "graded_holdout2",
+    "status": "phase_corrected_pending_radiation_acceptance",
     "mesh_level": "graded",
     "meshes": {
       "usv": {
@@ -248,7 +248,7 @@
         "maximum_lid_radius_m": 0.00882927926778662
       }
     },
-    "omega_count": 105,
+    "omega_count": 117,
     "omega_range_rad_s": [
       0.5,
       40.0
@@ -587,7 +587,24 @@
       "Internal scalar Green-function approximation is not a radiation-memory fit.",
       "Exact frequency coordinate selection replaces positional assumptions.",
       "Short-wavelength panel warnings are retained; candidate status does not imply convergence."
-    ]
+    ],
+    "parent_radiation_case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+    "time_convention": "exp(+i*omega*t)",
+    "excitation_time_convention": "exp(+i*omega*t)",
+    "native_time_convention": "exp(-i*omega*t)",
+    "BEM_matrices_recomputed": false,
+    "correction": "Complex excitation conjugated exactly once; all A/B and A_infinity arrays unchanged.",
+    "parent_case": "graded_holdout",
+    "new_native_holdouts_rad_s": [
+      15.375,
+      15.125,
+      16.75,
+      21.75,
+      14.875,
+      13.75
+    ],
+    "source_sampling_status": "Six measured holdouts added; a second refinement is required to establish convergence.",
+    "interpolation": "Unchanged piecewise-linear damping; no RAO-fitted tail or coefficients."
   },
   "diagnostics": {
     "complete_mesh_comparison": {
@@ -606,25 +623,25 @@
         }
       ],
       "infinite_frequency_mass_change": 0.002057407155969751,
-      "wave_rao_mesh_change": 0.015586527074441298,
+      "wave_rao_mesh_change": 0.011280370413407062,
       "per_frequency_wave_rao_change": [
-        2.7028092529218682e-05,
-        5.66060648167101e-05,
-        0.00015941980558132251,
-        0.000570525177594634,
-        0.000844158420201964,
-        0.0013998021943284339,
-        0.002187129936555688,
-        0.003167920405941109,
-        0.004230349864006697,
-        0.0052796505355217046,
-        0.006584682094569965,
-        0.009246423163330702,
-        0.016783310337567612,
-        0.02521397998112637,
-        0.017185048078119873,
-        0.013784670493476377,
-        0.01928438102291515
+        2.6924947073886564e-05,
+        5.5275385451592385e-05,
+        0.00012787904531154446,
+        0.0002825416983159294,
+        0.00036215222174474314,
+        0.0005101225361055876,
+        0.0007119411181202507,
+        0.0009719956091949586,
+        0.001276382747412907,
+        0.0015981197550099821,
+        0.0020023219367376207,
+        0.0035297323850150037,
+        0.010695262165859091,
+        0.020936365225945698,
+        0.01992346998382575,
+        0.006957347035983245,
+        0.01186625634422624
       ],
       "per_frequency_twelve_input_admittance_change": [
         0.00013641121831440756,
@@ -1396,26 +1413,26 @@
       "source": "https://capytaine.org/v3.0.0/user_manual/mesh.html#defining-an-integration-quadrature"
     },
     "source_frequency_sampling.json": {
-      "case": "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025",
+      "case": "graded_holdout2",
       "status": "sensitivity_screen_complete",
       "checks": [
         {
           "screen": "low_band_0.5_to_0.25",
-          "scaled_impedance_change": 0.003497895115714837,
-          "scaled_rao_change": 0.0042447933788451854,
-          "maximum_validation_frequency_rao_change": 0.006714234078754236,
-          "frequencies": 83
+          "scaled_impedance_change": 0.0034976671836660987,
+          "scaled_rao_change": 0.004239319508810108,
+          "maximum_validation_frequency_rao_change": 0.006753608305793633,
+          "frequencies": 95
         },
         {
-          "screen": "high_band_1.0_to_0.5",
-          "scaled_impedance_change": 0.002554764961983634,
-          "scaled_rao_change": 0.012325125974696833,
-          "maximum_validation_frequency_rao_change": 0.01855667785709667,
+          "screen": "high_band_integer_nodes_to_candidate_grid",
+          "scaled_impedance_change": 0.0028673745637248877,
+          "scaled_rao_change": 0.013417691880084766,
+          "maximum_validation_frequency_rao_change": 0.0202123289178141,
           "frequencies": 77
         }
       ],
       "refinement_boundary_rad_s": 12.0,
-      "all_response_changes_below_project_2_percent_screen": true,
+      "all_response_changes_below_project_2_percent_screen": false,
       "full_BEM_sampling_convergence_established": false,
       "notes": [
         "Exact finite-band principal value avoids confounding this test with time and quadrature errors.",
@@ -1818,39 +1835,867 @@
         ],
         "scaled_infinite_frequency_mass_difference": 0.0003703996041185013
       }
-    ]
+    ],
+    "convention_audit.json": {
+      "status": "basic_phase_error_confirmed",
+      "historical_baseline": {
+        "corrected_vs_conjugate_native_scaled_error": 0.0,
+        "legacy_vs_corrected_scaled_complex_error": 1.5910621049589786,
+        "legacy_vs_corrected_scaled_magnitude_error": 0.4710421890423492
+      },
+      "graded_candidate": {
+        "corrected_vs_conjugate_native_scaled_error": 0.0,
+        "legacy_vs_corrected_scaled_complex_error": 1.5935557066631754,
+        "legacy_vs_corrected_scaled_magnitude_error": 0.47471043701903387
+      },
+      "independent_spatial_phase_check": {
+        "omega_rad_s": 5.0,
+        "heading_deg": 90.0,
+        "native_FK_heave_phase_difference_deg": -72.43354537273214,
+        "plane_wave_expected_phase_difference_deg": -72.43409224505754,
+        "phase_residual_deg": 0.0005468723254107062,
+        "interpretation": "Two bodies symmetric about their own beam-wise centreline; the FK phase follows exp(i*k*y_cg) in the native convention."
+      },
+      "historical_DOF_order": "Verified against raw labelled NetCDF; no permutation error found.",
+      "frequency_coordinates": "Raw angular frequencies agree exactly; no Hz/rad-s conversion applied.",
+      "error": "Native Capytaine excitation with exp(-iwt) was used directly with exp(+iwt) dynamics.",
+      "fix": "Conjugate excitation at the import boundary; A/B remain real and unchanged.",
+      "source": "https://capytaine.org/v3.0.0/user_manual/conventions.html",
+      "native_reference": "capytaine.post_pro.rao and rao_transfer_function, installed Capytaine 3.0.0",
+      "old_reconstruction_claim": "Internal agreement with a shared wrong excitation does not verify physical wave phase.",
+      "radiation_reconstruction": "This phase fix does not alter the B-to-K transform or prove its frequency/tail convergence."
+    },
+    "rebuilt_baseline_checks.json": {
+      "status": "passed",
+      "phase_convention": "exp(+i*omega*t)",
+      "native_Capytaine_reference_max_absolute_error": 1.7295754492172884e-11,
+      "block_baseline": {
+        "model": "uncoupled 12-DOF integration baseline",
+        "body_order": [
+          "USV",
+          "FCS"
+        ],
+        "dof_order_per_body": [
+          "Surge",
+          "Sway",
+          "Heave",
+          "Roll",
+          "Pitch",
+          "Yaw"
+        ],
+        "reference_point": "each body's centre of gravity, matching the source BEM and inertia matrices",
+        "time_convention": "exp(+i*omega*t)",
+        "reference": "Native negative-time frequency equation, conjugated for the project convention; legacy saved RAOs are superseded.",
+        "frequencies": 17,
+        "headings": 7,
+        "off_diagonal_hydrodynamic_blocks": "zero by construction; not a coupled BEM result",
+        "maximum_complex_rao_error_vs_source": {
+          "USV": 7.273587826386893e-13,
+          "FCS": 7.114303597610951e-14
+        },
+        "status": "passed"
+      },
+      "regular_wave_checks": [
+        {
+          "status": "passed",
+          "model": "12-DOF frequency-local regular-wave time-domain model",
+          "time_convention": "exp(+i*omega*t)",
+          "omega_rad_s": 5.0,
+          "wave_heading_deg": 0.0,
+          "wave_amplitude_m": 0.025,
+          "periods": 12,
+          "maximum_absolute_time_vs_frequency_rao_error": 2.7585490749298947e-11,
+          "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+          "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+        },
+        {
+          "status": "passed",
+          "model": "12-DOF frequency-local regular-wave time-domain model",
+          "time_convention": "exp(+i*omega*t)",
+          "omega_rad_s": 5.0,
+          "wave_heading_deg": 30.0,
+          "wave_amplitude_m": 0.025,
+          "periods": 12,
+          "maximum_absolute_time_vs_frequency_rao_error": 1.604720381099059e-10,
+          "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+          "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+        },
+        {
+          "status": "passed",
+          "model": "12-DOF frequency-local regular-wave time-domain model",
+          "time_convention": "exp(+i*omega*t)",
+          "omega_rad_s": 7.85,
+          "wave_heading_deg": 90.0,
+          "wave_amplitude_m": 0.025,
+          "periods": 12,
+          "maximum_absolute_time_vs_frequency_rao_error": 1.3474535931479181e-09,
+          "effective_mass_minimum_symmetric_eigenvalue": 0.02629247056909325,
+          "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+        }
+      ],
+      "source_coefficients_overwritten": false,
+      "new_BEM_solves": 0
+    },
+    "frequency_representation.json": {
+      "status": "diagnostic_only",
+      "case": "graded_phase_fixed",
+      "validation_omega_rad_s": [
+        0.5,
+        1.0,
+        2.0,
+        3.14,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        7.85,
+        8.5,
+        9.25,
+        10.0
+      ],
+      "interpolation_comparison": {
+        "linear": {
+          "scaled_impedance_error": 0.010179730087319185,
+          "scaled_rao_error": 0.020330166859277764,
+          "per_frequency_rao_error": [
+            0.0016430914620664126,
+            0.0015770008167712147,
+            0.001466928145606795,
+            0.0018478660932167224,
+            0.002161772126070532,
+            0.002738702633938788,
+            0.0034518339144451985,
+            0.004250837652826859,
+            0.005124596061116879,
+            0.0060776306730268735,
+            0.007152083033526933,
+            0.008530771085445756,
+            0.011532721030639851,
+            0.015046068501938164,
+            0.02144356280755926,
+            0.026868144393290924,
+            0.027430029601065116
+          ]
+        },
+        "cubic": {
+          "scaled_impedance_error": 0.009928418624428765,
+          "scaled_rao_error": 0.02100116043014285,
+          "per_frequency_rao_error": [
+            0.0016889074210206256,
+            0.0016140015105763378,
+            0.001497414964876595,
+            0.001868689196275202,
+            0.002181046849542812,
+            0.002767058149362438,
+            0.0034947333560787536,
+            0.004313191708076239,
+            0.005211541414010479,
+            0.006178058581032737,
+            0.007212170944273383,
+            0.008407136886988496,
+            0.010887713306326437,
+            0.01437293680494943,
+            0.021570533209604142,
+            0.028513288339091124,
+            0.027341582001038537
+          ]
+        },
+        "pchip": {
+          "scaled_impedance_error": 0.010024063424316585,
+          "scaled_rao_error": 0.0193512750303313,
+          "per_frequency_rao_error": [
+            0.001693518008193045,
+            0.0016139584642906,
+            0.001495948751423979,
+            0.0018665783577449548,
+            0.0021774478245773494,
+            0.0027623357510157148,
+            0.0034876350663290657,
+            0.004306568348032011,
+            0.005193632207808041,
+            0.006174003730718523,
+            0.007212792904828416,
+            0.008417060994380528,
+            0.010925691147757512,
+            0.014384800328892383,
+            0.021204434064203886,
+            0.024980296071683658,
+            0.02743315642045224
+          ]
+        }
+      },
+      "proposed_native_holdouts": {
+        "15.25": {
+          "bracket_rad_s": [
+            15.0,
+            15.5
+          ],
+          "priority": 0.019714485863766704,
+          "cubic_vs_linear_scaled_damping_change": 0.10031549345381537
+        },
+        "16.25": {
+          "bracket_rad_s": [
+            16.0,
+            16.5
+          ],
+          "priority": 0.009438433881864034,
+          "cubic_vs_linear_scaled_damping_change": 0.14026241417994215
+        },
+        "14.25": {
+          "bracket_rad_s": [
+            14.0,
+            14.5
+          ],
+          "priority": 0.008039759462527319,
+          "cubic_vs_linear_scaled_damping_change": 0.06466808007180996
+        },
+        "15.75": {
+          "bracket_rad_s": [
+            15.5,
+            16.0
+          ],
+          "priority": 0.006410008391719678,
+          "cubic_vs_linear_scaled_damping_change": 0.04593844678323173
+        },
+        "14.75": {
+          "bracket_rad_s": [
+            14.5,
+            15.0
+          ],
+          "priority": 0.005771881829122314,
+          "cubic_vs_linear_scaled_damping_change": 0.03645220175853105
+        },
+        "20.75": {
+          "bracket_rad_s": [
+            20.5,
+            21.0
+          ],
+          "priority": 0.0025568376997116998,
+          "cubic_vs_linear_scaled_damping_change": 0.06491569383205882
+        }
+      },
+      "tail_sensitivity_only": [
+        {
+          "exponent": 1.0,
+          "scaled_impedance_error": 0.013453022994513694,
+          "scaled_rao_error": 0.025436333230834673,
+          "per_frequency_rao_error": [
+            0.0020804881754096756,
+            0.0020325286698638654,
+            0.0019479212852013547,
+            0.00244385332186944,
+            0.0028411908728140233,
+            0.0035593836537807498,
+            0.004441381829784531,
+            0.005423805809932504,
+            0.006498714825982168,
+            0.007680731138887532,
+            0.008910785408371848,
+            0.00977638305473388,
+            0.010694742972967334,
+            0.016476127080279956,
+            0.027100851641760744,
+            0.034796063282356425,
+            0.033171435477581154
+          ]
+        },
+        {
+          "exponent": 2.0,
+          "scaled_impedance_error": 0.012034345865694919,
+          "scaled_rao_error": 0.023413010699450756,
+          "per_frequency_rao_error": [
+            0.0011235624467519213,
+            0.001115295178427396,
+            0.0012034885327604644,
+            0.001973502241192017,
+            0.0024185360700636174,
+            0.0031619566594887566,
+            0.004032257549772741,
+            0.004979326324251066,
+            0.00599962841956921,
+            0.007102267641197832,
+            0.008238316249241066,
+            0.009074640241638818,
+            0.009788011509084371,
+            0.013950677247584458,
+            0.024643720156279133,
+            0.03208675706050331,
+            0.03121791058647776
+          ]
+        },
+        {
+          "exponent": 3.0,
+          "scaled_impedance_error": 0.0114287720964815,
+          "scaled_rao_error": 0.02250816582459935,
+          "per_frequency_rao_error": [
+            0.0008189974965362628,
+            0.0008202707827944638,
+            0.0009725575325899986,
+            0.0018199660181057533,
+            0.0022680184138435173,
+            0.0030026492357995834,
+            0.0038533159347659035,
+            0.004774587791663662,
+            0.005763671469407183,
+            0.006827737221413853,
+            0.007930899927585902,
+            0.008822787457314456,
+            0.009787198561827698,
+            0.013388629545922485,
+            0.023599087530792144,
+            0.030755457552533696,
+            0.03025628593329647
+          ]
+        }
+      ],
+      "changes_applied_to_production": false,
+      "interpretation": "Quadrature refinement does not add BEM samples. Validate high-curvature intervals with independent BEM holdouts before changing interpolation.",
+      "sources": [
+        "https://www.mdpi.com/2077-1312/9/7/768",
+        "https://wec-sim.github.io/bemio/_modules/bemio/data_structures/bem.html"
+      ]
+    },
+    "native_holdouts.json": {
+      "case": "graded_phase_fixed",
+      "status": "native_holdouts_completed",
+      "omega_rad_s": [
+        15.25,
+        16.25,
+        14.25,
+        15.75,
+        14.75,
+        20.75
+      ],
+      "scaled_damping_prediction_relative_error": {
+        "linear": [
+          0.1836812590833828,
+          0.0771352584332702,
+          0.03907305338443331,
+          0.08414623947167388,
+          0.09680383228535841,
+          0.12492158153219468
+        ],
+        "cubic": [
+          0.1009288296680524,
+          0.0702277185301047,
+          0.027357029952334605,
+          0.12122781341460359,
+          0.06487081151399397,
+          0.06975144302219989
+        ],
+        "pchip": [
+          0.15806920352702153,
+          0.00972857496740653,
+          0.0031183456659164828,
+          0.1405191714809124,
+          0.09058846510684389,
+          0.11521318222148613
+        ]
+      },
+      "frequency_cache_key": "e680a30dc6f5f5da8cba49c811faeb8c67e86d471028c3bdb21cf7e6f20dfdc6",
+      "meshes": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 2880,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.016003618940469696,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "timings": [
+        {
+          "omega_rad_s": 15.25,
+          "elapsed_s": 21.246850300114602,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 16.25,
+          "elapsed_s": 17.618575799977407,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 14.25,
+          "elapsed_s": 18.330072999931872,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 15.75,
+          "elapsed_s": 18.736880599986762,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 14.75,
+          "elapsed_s": 19.398145399987698,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 20.75,
+          "elapsed_s": 19.881592999910936,
+          "origin": "new_BEM_solve"
+        }
+      ],
+      "note": "Independent frequencies validate interpolation of the same discrete BEM mesh, not mesh convergence or experimental validity."
+    },
+    "frequency_representation2.json": {
+      "status": "diagnostic_only",
+      "case": "graded_holdout",
+      "validation_omega_rad_s": [
+        0.5,
+        1.0,
+        2.0,
+        3.14,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        7.85,
+        8.5,
+        9.25,
+        10.0
+      ],
+      "interpolation_comparison": {
+        "linear": {
+          "scaled_impedance_error": 0.010357014390285045,
+          "scaled_rao_error": 0.021025399202708253,
+          "per_frequency_rao_error": [
+            0.001563896615386429,
+            0.0014954645136311911,
+            0.0013961603383264138,
+            0.0018469635763315782,
+            0.0021904069642168355,
+            0.0028030089596997724,
+            0.0035463604031620386,
+            0.0043711894472321725,
+            0.005266179675541847,
+            0.006234046424305579,
+            0.007312509133850566,
+            0.008661196787102421,
+            0.011551171208563556,
+            0.01516452300347115,
+            0.02277268098024856,
+            0.028069304805435125,
+            0.027627961938744207
+          ]
+        },
+        "cubic": {
+          "scaled_impedance_error": 0.00999998957983933,
+          "scaled_rao_error": 0.021164894609739922,
+          "per_frequency_rao_error": [
+            0.00170331456633059,
+            0.001625222296504192,
+            0.0015066581228322623,
+            0.0018797195290702299,
+            0.002193498841301743,
+            0.002781577835999736,
+            0.0035103664794426666,
+            0.0043292408023942255,
+            0.005227407205384765,
+            0.006193998514988266,
+            0.00723000270675723,
+            0.008426330111897522,
+            0.010885192845548477,
+            0.01440137059141929,
+            0.02185902873083579,
+            0.028805225754791407,
+            0.027359681278169744
+          ]
+        },
+        "pchip": {
+          "scaled_impedance_error": 0.010146414700710607,
+          "scaled_rao_error": 0.019631702836012167,
+          "per_frequency_rao_error": [
+            0.0016855843209042493,
+            0.0016002232497217075,
+            0.0014763370824552751,
+            0.0018672018324013353,
+            0.0021888178390290195,
+            0.0027897804602016554,
+            0.0035280815475950676,
+            0.004357937236990406,
+            0.0052516905260823815,
+            0.006237679459860532,
+            0.007280036906981728,
+            0.008477436825091247,
+            0.010947079626958473,
+            0.014457954464623926,
+            0.021681546875879785,
+            0.02549115827564021,
+            0.027463218365874984
+          ]
+        }
+      },
+      "proposed_native_holdouts": {
+        "15.375": {
+          "bracket_rad_s": [
+            15.25,
+            15.5
+          ],
+          "priority": 0.005448814600759066,
+          "cubic_vs_linear_scaled_damping_change": 0.04963768598664185
+        },
+        "15.125": {
+          "bracket_rad_s": [
+            15.0,
+            15.25
+          ],
+          "priority": 0.0030787103418701755,
+          "cubic_vs_linear_scaled_damping_change": 0.028693425221369376
+        },
+        "16.75": {
+          "bracket_rad_s": [
+            16.5,
+            17.0
+          ],
+          "priority": 0.0021180254578246306,
+          "cubic_vs_linear_scaled_damping_change": 0.04507803373626979
+        },
+        "21.75": {
+          "bracket_rad_s": [
+            21.5,
+            22.0
+          ],
+          "priority": 0.0020674089464395055,
+          "cubic_vs_linear_scaled_damping_change": 0.1272314478714008
+        },
+        "14.875": {
+          "bracket_rad_s": [
+            14.75,
+            15.0
+          ],
+          "priority": 0.0020355826169972053,
+          "cubic_vs_linear_scaled_damping_change": 0.0241433850375457
+        },
+        "13.75": {
+          "bracket_rad_s": [
+            13.5,
+            14.0
+          ],
+          "priority": 0.0017663946434692186,
+          "cubic_vs_linear_scaled_damping_change": 0.013499986527148223
+        }
+      },
+      "tail_sensitivity_only": [
+        {
+          "exponent": 1.0,
+          "scaled_impedance_error": 0.013723585269735343,
+          "scaled_rao_error": 0.02629509608884149,
+          "per_frequency_rao_error": [
+            0.002258213586952894,
+            0.0022368947796824134,
+            0.0022203930063639317,
+            0.0027113049629275514,
+            0.0030893421216992337,
+            0.0037818669859860073,
+            0.004645928138170864,
+            0.005618938952300445,
+            0.006688735893084283,
+            0.007865793588521753,
+            0.009090057986612972,
+            0.00994593256735743,
+            0.010932377575002318,
+            0.017217773203507866,
+            0.028696434282094188,
+            0.03611364462505253,
+            0.03341541557496385
+          ]
+        },
+        {
+          "exponent": 2.0,
+          "scaled_impedance_error": 0.012286214248175137,
+          "scaled_rao_error": 0.02423698203606366,
+          "per_frequency_rao_error": [
+            0.001302055798510468,
+            0.0013213089612784624,
+            0.0014636618884018271,
+            0.0021947470520344166,
+            0.002622187614137235,
+            0.00334799334316399,
+            0.004209710365305086,
+            0.0051554250317628544,
+            0.0061772376934399915,
+            0.007280347485185717,
+            0.00841402053197458,
+            0.00923724992399068,
+            0.009967885939403592,
+            0.01457500085161281,
+            0.02619976875453632,
+            0.033376606474629165,
+            0.03144909639889199
+          ]
+        },
+        {
+          "exponent": 3.0,
+          "scaled_impedance_error": 0.011667315479644348,
+          "scaled_rao_error": 0.02330841089575309,
+          "per_frequency_rao_error": [
+            0.0009660852657349235,
+            0.000994048760689638,
+            0.0011905054980099088,
+            0.0020011822160153512,
+            0.0024385515564805003,
+            0.00316460310086066,
+            0.004013920005993634,
+            0.004939195827183398,
+            0.005933849075775938,
+            0.0070015025365437675,
+            0.008103968068501105,
+            0.008979759106078273,
+            0.009927579764331586,
+            0.013910336740466765,
+            0.025120156918239784,
+            0.03202803900496311,
+            0.030480243531707495
+          ]
+        }
+      ],
+      "changes_applied_to_production": false,
+      "interpretation": "Quadrature refinement does not add BEM samples. Validate high-curvature intervals with independent BEM holdouts before changing interpolation.",
+      "sources": [
+        "https://www.mdpi.com/2077-1312/9/7/768",
+        "https://wec-sim.github.io/bemio/_modules/bemio/data_structures/bem.html"
+      ]
+    },
+    "native_holdouts2.json": {
+      "parent_sampling_tag": "2",
+      "status": "native_holdouts_completed",
+      "omega_rad_s": [
+        15.375,
+        15.125,
+        16.75,
+        21.75,
+        14.875,
+        13.75
+      ],
+      "scaled_damping_prediction_relative_error": {
+        "linear": [
+          0.05761559149836222,
+          0.022449572091474298,
+          0.04557985704389851,
+          0.05313712022422971,
+          0.02376502326216017,
+          0.01298105403216099
+        ],
+        "cubic": [
+          0.010720675968197094,
+          0.0064640255976734,
+          0.0019020427275002478,
+          0.07945198657332692,
+          0.0011176955589593106,
+          0.0006124151611649815
+        ],
+        "pchip": [
+          0.04013308137238076,
+          0.016463071865212377,
+          0.009217108391724129,
+          0.011468837998718685,
+          0.008565529989684332,
+          0.003793618464017125
+        ]
+      },
+      "frequency_cache_key": "e680a30dc6f5f5da8cba49c811faeb8c67e86d471028c3bdb21cf7e6f20dfdc6",
+      "meshes": {
+        "usv": {
+          "hull_faces": 1780,
+          "lid_faces": 728,
+          "maximum_hull_radius_m": 0.019666640621341876,
+          "maximum_lid_radius_m": 0.0073145081510344765,
+          "cap_refinement": {
+            "original_faces": 930,
+            "refined_faces": 1780,
+            "target_cap_radius_m": 0.005,
+            "bisections": 441,
+            "relative_volume_change": 5.826222669029343e-16,
+            "relative_surface_area_change": 1.1737348127572856e-16,
+            "edge_conformity_check": "passed"
+          }
+        },
+        "fcs": {
+          "hull_faces": 2880,
+          "lid_faces": 1041,
+          "maximum_hull_radius_m": 0.016003618940469696,
+          "maximum_lid_radius_m": 0.00882927926778662
+        }
+      },
+      "timings": [
+        {
+          "omega_rad_s": 15.375,
+          "elapsed_s": 18.359314299887046,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 15.125,
+          "elapsed_s": 16.253715900005773,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 16.75,
+          "elapsed_s": 17.13023420004174,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 21.75,
+          "elapsed_s": 20.37967609986663,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 14.875,
+          "elapsed_s": 20.622064600000158,
+          "origin": "new_BEM_solve"
+        },
+        {
+          "omega_rad_s": 13.75,
+          "elapsed_s": 17.499932400183752,
+          "origin": "new_BEM_solve"
+        }
+      ],
+      "note": "Independent frequencies validate interpolation of the same discrete BEM mesh, not mesh convergence or experimental validity."
+    },
+    "sampling_progress.json": {
+      "status": "targeted_sampling_investigation_completed",
+      "successive_measured_grids": [
+        {
+          "case": "graded_phase_fixed",
+          "finite_BEM_frequencies": 105,
+          "finite_band_scaled_impedance_error": 0.010179730087319185,
+          "finite_band_scaled_rao_error": 0.020330166859277764
+        },
+        {
+          "case": "graded_holdout",
+          "finite_BEM_frequencies": 111,
+          "finite_band_scaled_impedance_error": 0.010357014390285045,
+          "finite_band_scaled_rao_error": 0.021025399202708253,
+          "aggregate_rao_change_from_previous": 0.0013464080460836862,
+          "maximum_frequency_rao_change_from_previous": 0.0020757236025173223
+        },
+        {
+          "case": "graded_holdout2",
+          "finite_BEM_frequencies": 117,
+          "finite_band_scaled_impedance_error": 0.01039018302574909,
+          "finite_band_scaled_rao_error": 0.020948565836017664,
+          "aggregate_rao_change_from_previous": 0.0006359098398150792,
+          "maximum_frequency_rao_change_from_previous": 0.0008723620505716863
+        }
+      ],
+      "all_meshes_identical": true,
+      "forcing_and_infinite_frequency_mass_identical": true,
+      "interpolation_unchanged": "Piecewise linear, zero damping above 40 rad/s.",
+      "native_prediction_errors": {
+        "native_holdouts.json": {
+          "linear": [
+            0.1836812590833828,
+            0.0771352584332702,
+            0.03907305338443331,
+            0.08414623947167388,
+            0.09680383228535841,
+            0.12492158153219468
+          ],
+          "cubic": [
+            0.1009288296680524,
+            0.0702277185301047,
+            0.027357029952334605,
+            0.12122781341460359,
+            0.06487081151399397,
+            0.06975144302219989
+          ],
+          "pchip": [
+            0.15806920352702153,
+            0.00972857496740653,
+            0.0031183456659164828,
+            0.1405191714809124,
+            0.09058846510684389,
+            0.11521318222148613
+          ]
+        },
+        "native_holdouts2.json": {
+          "linear": [
+            0.05761559149836222,
+            0.022449572091474298,
+            0.04557985704389851,
+            0.05313712022422971,
+            0.02376502326216017,
+            0.01298105403216099
+          ],
+          "cubic": [
+            0.010720675968197094,
+            0.0064640255976734,
+            0.0019020427275002478,
+            0.07945198657332692,
+            0.0011176955589593106,
+            0.0006124151611649815
+          ],
+          "pchip": [
+            0.04013308137238076,
+            0.016463071865212377,
+            0.009217108391724129,
+            0.011468837998718685,
+            0.008565529989684332,
+            0.003793618464017125
+          ]
+        }
+      },
+      "conclusions": [
+        "The original half-rad/s grid missed local high-curvature damping features.",
+        "Adding actual BEM samples does not remove the approximately 2.1% finite-band RAO discrepancy.",
+        "The small second aggregate change is a targeted sampling check, not proof of whole-band mesh, tail or source-grid convergence.",
+        "No interpolation or high-frequency exponent was chosen to force an RAO acceptance result."
+      ]
+    }
   },
   "physical_time_step_study": {
-    "case": "fine_w40_dw0.5_tol1e-08_accurate_caps_matrix",
+    "case": "graded_holdout2",
     "omega_rad_s": 7.85,
     "heading_deg": 90.0,
     "duration_periods": 40,
     "checks": [
       {
         "dt_s": 0.02,
-        "error_vs_continuous_kernel_frequency_model": 0.03535274634158979,
-        "error_vs_BEM_frequency_model": 0.045916322030465355
+        "error_vs_continuous_kernel_frequency_model": 0.04723927706635175,
+        "error_vs_BEM_frequency_model": 0.05275027813427908
       },
       {
         "dt_s": 0.01,
-        "error_vs_continuous_kernel_frequency_model": 0.008901058083910505,
-        "error_vs_BEM_frequency_model": 0.029152442823180708
+        "error_vs_continuous_kernel_frequency_model": 0.011721110339947166,
+        "error_vs_BEM_frequency_model": 0.019062132529536292
       },
       {
         "dt_s": 0.005,
-        "error_vs_continuous_kernel_frequency_model": 0.0024065687219203937,
-        "error_vs_BEM_frequency_model": 0.02743422145778905
+        "error_vs_continuous_kernel_frequency_model": 0.002988424524890079,
+        "error_vs_BEM_frequency_model": 0.012544409373125892
       }
     ],
     "note": "Both errors are retained: a converged integrator does not establish a converged BEM spectrum."
   },
-  "source_grid_count": 105,
+  "source_grid_count": 117,
   "source_files_sha256": {
-    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025.npz": "6ca8611d2fca57edf04bd4f5c022f53ca0ee43865e1c400f5512473af9eb31cd",
-    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025_excitation.npz": "a38f7a70cc2be8e43a69fa4bd18f3eed4315d0034a6669f14b1e4cb5888d68f7",
-    "graded_w40_dw0.5_tol1e-08_accurate_caps_matrix_low025_assessment.json": "b606348af963af9e32dd0d67e6284b999d8c9a1e87d04908ea907e6fd7e061e2"
+    "graded_holdout2.npz": "da2b56a8a388fb1f2caaa22029ea79a8fd7a3a66f61a330a90be045e97b7cff4",
+    "graded_holdout2_excitation.npz": "d2e9f4b6e16b00f5eb07487cd072c6a88ca7cdaeb2292142d87dfd8432d8030b",
+    "graded_holdout2_assessment.json": "6f2bbd49afe61e04037a3456655488fb44b9a3f799606c977425069690f159fd"
   },
-  "plot_data_sha256": "fde264cc39f726e5f0e6ffb56841595c79c78a2d2feb168866e609173a4fbc4f",
-  "coefficient_MAT_sha256": "4968e4be30885a839fa236baa139423a426406d02f02c693c0787c692abab911",
+  "plot_data_sha256": "a75ab1a72b97b6f550eb25a2cccd8084aa545789dc00c4fba6af4e24f88b0d85",
+  "coefficient_MAT_sha256": "2d3e3c0fa7efe6696b38c9bd779012b1d5e572f0a02ecd3cca57296932b82123",
   "experimental_validation": false
 }

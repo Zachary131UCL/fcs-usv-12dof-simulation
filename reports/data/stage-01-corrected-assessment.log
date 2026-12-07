@@ -1,0 +1,42 @@
+{
+  "case": "graded_holdout2",
+  "final_reconstruction": {
+    "cutoff_rad_s": 40.0,
+    "memory_s": 60.0,
+    "dt_s": 0.01,
+    "quadrature_dw_rad_s": 0.0125,
+    "scaled_impedance_relative_l2_error": 0.010395509797365554,
+    "scaled_rao_relative_l2_error": 0.020926765155110928
+  },
+  "waves": [
+    {
+      "omega_rad_s": 5.0,
+      "heading_deg": 0.0,
+      "duration_s": 50.27,
+      "dt_s": 0.005,
+      "scaled_complex_rao_relative_error": 0.004584947983160759,
+      "maximum_relevant_phase_error_deg": 2.8203690110450195,
+      "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
+    },
+    {
+      "omega_rad_s": 7.85,
+      "heading_deg": 90.0,
+      "duration_s": 32.02,
+      "dt_s": 0.005,
+      "scaled_complex_rao_relative_error": 0.012544409373125892,
+      "maximum_relevant_phase_error_deg": 1.4807895857250362,
+      "fit_note": "Final ten cycles, sinusoid plus offset and linear drift; raw trajectory retained."
+    }
+  ],
+  "gates": {
+    "radiation_impedance_error_below_2_percent": true,
+    "rao_error_below_2_percent": false,
+    "symmetric_damping_screen_within_1e_minus3": true,
+    "complete_radiation_impedance_screen_within_1e_minus3": true,
+    "tail_damping_below_1_percent": false,
+    "free_response_energy_bounded_within_1_percent": true,
+    "regular_wave_complex_error_below_2_percent": true,
+    "coupled_mesh_convergence_established": false,
+    "BEM_frequency_sampling_convergence_established": false
+  }
+}

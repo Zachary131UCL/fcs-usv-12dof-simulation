@@ -1,0 +1,102 @@
+{
+  "correction": {
+    "status": "basic_phase_error_confirmed",
+    "historical_baseline": {
+      "corrected_vs_conjugate_native_scaled_error": 0.0,
+      "legacy_vs_corrected_scaled_complex_error": 1.5910621049589786,
+      "legacy_vs_corrected_scaled_magnitude_error": 0.4710421890423492
+    },
+    "graded_candidate": {
+      "corrected_vs_conjugate_native_scaled_error": 0.0,
+      "legacy_vs_corrected_scaled_complex_error": 1.5935557066631754,
+      "legacy_vs_corrected_scaled_magnitude_error": 0.47471043701903387
+    },
+    "independent_spatial_phase_check": {
+      "omega_rad_s": 5.0,
+      "heading_deg": 90.0,
+      "native_FK_heave_phase_difference_deg": -72.43354537273214,
+      "plane_wave_expected_phase_difference_deg": -72.43409224505754,
+      "phase_residual_deg": 0.0005468723254107062,
+      "interpretation": "Two bodies symmetric about their own beam-wise centreline; the FK phase follows exp(i*k*y_cg) in the native convention."
+    },
+    "historical_DOF_order": "Verified against raw labelled NetCDF; no permutation error found.",
+    "frequency_coordinates": "Raw angular frequencies agree exactly; no Hz/rad-s conversion applied.",
+    "error": "Native Capytaine excitation with exp(-iwt) was used directly with exp(+iwt) dynamics.",
+    "fix": "Conjugate excitation at the import boundary; A/B remain real and unchanged.",
+    "source": "https://capytaine.org/v3.0.0/user_manual/conventions.html",
+    "native_reference": "capytaine.post_pro.rao and rao_transfer_function, installed Capytaine 3.0.0",
+    "old_reconstruction_claim": "Internal agreement with a shared wrong excitation does not verify physical wave phase.",
+    "radiation_reconstruction": "This phase fix does not alter the B-to-K transform or prove its frequency/tail convergence."
+  },
+  "rebuilt_baseline": {
+    "status": "passed",
+    "phase_convention": "exp(+i*omega*t)",
+    "native_Capytaine_reference_max_absolute_error": 1.7295754492172884e-11,
+    "block_baseline": {
+      "model": "uncoupled 12-DOF integration baseline",
+      "body_order": [
+        "USV",
+        "FCS"
+      ],
+      "dof_order_per_body": [
+        "Surge",
+        "Sway",
+        "Heave",
+        "Roll",
+        "Pitch",
+        "Yaw"
+      ],
+      "reference_point": "each body's centre of gravity, matching the source BEM and inertia matrices",
+      "time_convention": "exp(+i*omega*t)",
+      "reference": "Native negative-time frequency equation, conjugated for the project convention; legacy saved RAOs are superseded.",
+      "frequencies": 17,
+      "headings": 7,
+      "off_diagonal_hydrodynamic_blocks": "zero by construction; not a coupled BEM result",
+      "maximum_complex_rao_error_vs_source": {
+        "USV": 7.273587826386893e-13,
+        "FCS": 7.114303597610951e-14
+      },
+      "status": "passed"
+    },
+    "regular_wave_checks": [
+      {
+        "status": "passed",
+        "model": "12-DOF frequency-local regular-wave time-domain model",
+        "time_convention": "exp(+i*omega*t)",
+        "omega_rad_s": 5.0,
+        "wave_heading_deg": 0.0,
+        "wave_amplitude_m": 0.025,
+        "periods": 12,
+        "maximum_absolute_time_vs_frequency_rao_error": 2.7585490749298947e-11,
+        "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+        "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+      },
+      {
+        "status": "passed",
+        "model": "12-DOF frequency-local regular-wave time-domain model",
+        "time_convention": "exp(+i*omega*t)",
+        "omega_rad_s": 5.0,
+        "wave_heading_deg": 30.0,
+        "wave_amplitude_m": 0.025,
+        "periods": 12,
+        "maximum_absolute_time_vs_frequency_rao_error": 1.604720381099059e-10,
+        "effective_mass_minimum_symmetric_eigenvalue": 0.025735179076576742,
+        "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+      },
+      {
+        "status": "passed",
+        "model": "12-DOF frequency-local regular-wave time-domain model",
+        "time_convention": "exp(+i*omega*t)",
+        "omega_rad_s": 7.85,
+        "wave_heading_deg": 90.0,
+        "wave_amplitude_m": 0.025,
+        "periods": 12,
+        "maximum_absolute_time_vs_frequency_rao_error": 1.3474535931479181e-09,
+        "effective_mass_minimum_symmetric_eigenvalue": 0.02629247056909325,
+        "limitation": "A(omega) and B(omega) are fixed at this wave frequency; this is not a broadband radiation-memory model."
+      }
+    ],
+    "source_coefficients_overwritten": false,
+    "new_BEM_solves": 0
+  }
+}

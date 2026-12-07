@@ -131,5 +131,7 @@
     "Positive semidefiniteness at sampled frequencies does not establish continuum passivity.",
     "The wave-excitation forcing is a common historical probe, not recomputed lid-consistent wave data.",
     "No mechanical/contact/experimental validation is implied."
-  ]
+  ],
+  "legacy_wave_response_status": "Superseded: native exp(-iwt) excitation was used with exp(+iwt) dynamics. Independent synthetic integration checks remain valid.",
+  "current_wave_evidence": "stage-00-phase-correction.json and stage-01-followup.json"
 }
